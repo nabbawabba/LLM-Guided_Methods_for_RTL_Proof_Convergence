@@ -1,0 +1,21 @@
+# Default experiment configuration. Copy and edit for specific runs.
+
+budget:
+  wall_clock_s: 1800        # per property, including LLM time
+  llm_tokens: 200000        # per property
+  jasper_prove_s: 600       # per unbounded Jasper call
+  bmc_bound: 20             # for helper filtering and counterexample replay
+
+repeats: 3                  # runs per LLM configuration (report median and range)
+
+configs: [monolithic, helper_only, decomp_only, loop1, loop2]
+
+benchmarks:
+  credit_fifo:
+    params:
+      DEPTH: [4, 16, 64, 256]
+      LAT: [1, 2, 4, 8]
+
+llm:
+  model: null               # set in .env or here
+  temperature: 0.2

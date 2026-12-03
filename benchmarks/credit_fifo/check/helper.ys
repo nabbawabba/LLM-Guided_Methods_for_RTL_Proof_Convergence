@@ -1,0 +1,8 @@
+read_verilog -sv -DYOSYS_CHECK check/dbg_rtl/credit_src.sv check/dbg_rtl/credit_fifo.sv check/dbg_rtl/credit_ret_pipe.sv check/helper_top.sv
+chparam -set DEPTH 4 -set LAT 2 helper_top
+prep -top helper_top
+flatten
+memory_map
+chformal -lower
+opt -fast
+sat -tempinduct -prove-asserts -set-at 1 rst 1 -seq 1 -maxsteps 3

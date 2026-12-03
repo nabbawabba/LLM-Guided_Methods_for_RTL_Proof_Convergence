@@ -1,0 +1,8 @@
+# Harness
+python-dotenv
+pyyaml
+# Add your LLM provider's SDK here once chosen
+
+# Analysis
+pandas
+matplotlib
