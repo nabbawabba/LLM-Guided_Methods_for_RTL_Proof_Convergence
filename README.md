@@ -1,6 +1,6 @@
 # LLM-Guided Methods for RTL Proof Convergence
 
-Members: Aparna Bhaskar & Jennifer Ren
+Members: Aparna Bhaskar, Jennifer Ren, Wei Hsu Chen
 
 We test whether LLM-written **helper invariants** (facts about registers) and
 **module contracts** (promises at module boundaries) help Cadence Jasper prove
