@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450">
+<rect x="0" y="0" width="1000" height="450" fill="#ffffff"/>
+<defs><marker id="a_555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555555"/></marker></defs>
+<text x="170.0" y="66.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" text-anchor="end" font-weight="bold" fill="#222222">clk</text>
+<text x="170.0" y="146.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" text-anchor="end" font-weight="bold" fill="#222222">i_rreq</text>
+<text x="170.0" y="256.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" text-anchor="end" font-weight="bold" fill="#222222">o_ready</text>
+<text x="170.0" y="356.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="18" text-anchor="end" font-weight="bold" fill="#222222">o_rdata0</text>
+<line x1="190.0" y1="28.0" x2="190.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="315.0" y1="28.0" x2="315.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="440.0" y1="28.0" x2="440.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="565.0" y1="28.0" x2="565.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="690.0" y1="28.0" x2="690.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="815.0" y1="28.0" x2="815.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="940.0" y1="28.0" x2="940.0" y2="385.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<text x="252.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t</text>
+<text x="377.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t+1</text>
+<text x="502.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t+2</text>
+<text x="627.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t+3</text>
+<text x="752.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t+4</text>
+<text x="877.5" y="415.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="17" text-anchor="middle" font-weight="normal" fill="#222222">t+5</text>
+<text x="170.0" y="415.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="end" font-weight="normal" fill="#555555">cycle</text>
+<path d="M190,82 L190,38 L252.5,38 L252.5,82 L315,82 L315,38 L377.5,38 L377.5,82 L440,82 L440,38 L502.5,38 L502.5,82 L565,82 L565,38 L627.5,38 L627.5,82 L690,82 L690,38 L752.5,38 L752.5,82 L815,82 L815,38 L877.5,38 L877.5,82 L940,82" fill="none" stroke="#333333" stroke-width="2.4"/>
+<path d="M190,162 L190,162 L190,118 L315,118 L315,162 L940,162" fill="none" stroke="#333333" stroke-width="3"/>
+<path d="M190,272 L440,272 L440,228 L565,228 L565,272 L940,272" fill="none" stroke="#7B3294" stroke-width="3"/>
+<polygon points="190.0,350.0 198.0,328.0 557.0,328.0 565.0,350.0 557.0,372.0 198.0,372.0" fill="#EFEFEF" stroke="#888888" stroke-width="2.4"/>
+<text x="377.5" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">no data yet</text>
+<polygon points="565.0,350.0 573.0,328.0 682.0,328.0 690.0,350.0 682.0,372.0 573.0,372.0" fill="#EADCF0" stroke="#7B3294" stroke-width="2.4"/>
+<text x="627.5" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">bit 0</text>
+<polygon points="690.0,350.0 698.0,328.0 807.0,328.0 815.0,350.0 807.0,372.0 698.0,372.0" fill="#EADCF0" stroke="#7B3294" stroke-width="2.4"/>
+<text x="752.5" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">bit 1</text>
+<polygon points="815.0,350.0 823.0,328.0 932.0,328.0 940.0,350.0 932.0,372.0 823.0,372.0" fill="#EADCF0" stroke="#7B3294" stroke-width="2.4"/>
+<text x="877.5" y="356.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">bit 2 …</text>
+<line x1="192.0" y1="199.0" x2="438.0" y2="199.0" stroke="#555555" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#a_555555)" marker-start="url(#a_555555)"/>
+<text x="315.0" y="191.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">2 cycles from request to ready</text>
+<text x="571.0" y="318.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555">then one data bit per cycle</text>
+</svg>

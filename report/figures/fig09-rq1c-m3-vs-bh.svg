@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+<rect x="0" y="0" width="1000" height="760" fill="#ffffff"/>
+<polygon points="100.0,556.7 616.7,40.0 700.0,40.0 700.0,123.3 183.3,640.0 100.0,640.0" fill="#E9E9E9" stroke="none" stroke-width="1.0"/>
+<line x1="100.0" y1="640.0" x2="700.0" y2="640.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="640.0" x2="100.0" y2="640.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="645.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="100.0" y1="540.0" x2="700.0" y2="540.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="540.0" x2="100.0" y2="540.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="545.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">300</text>
+<line x1="100.0" y1="440.0" x2="700.0" y2="440.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="440.0" x2="100.0" y2="440.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="445.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">600</text>
+<line x1="100.0" y1="340.0" x2="700.0" y2="340.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="340.0" x2="100.0" y2="340.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="345.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">900</text>
+<line x1="100.0" y1="240.0" x2="700.0" y2="240.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="240.0" x2="100.0" y2="240.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="245.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,200</text>
+<line x1="100.0" y1="140.0" x2="700.0" y2="140.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="140.0" x2="100.0" y2="140.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="145.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,500</text>
+<line x1="100.0" y1="40.0" x2="700.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="40.0" x2="100.0" y2="40.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="45.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,800</text>
+<line x1="100.0" y1="640.0" x2="100.0" y2="40.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="36.0" y="340.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 36.0 340.0)">M3: PC proved at (s)</text>
+<line x1="100.0" y1="640.0" x2="100.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="100.0" y1="640.0" x2="100.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="100.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">0</text>
+<line x1="200.0" y1="640.0" x2="200.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="200.0" y1="640.0" x2="200.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="200.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">300</text>
+<line x1="300.0" y1="640.0" x2="300.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="300.0" y1="640.0" x2="300.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="300.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">600</text>
+<line x1="400.0" y1="640.0" x2="400.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="400.0" y1="640.0" x2="400.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="400.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">900</text>
+<line x1="500.0" y1="640.0" x2="500.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="500.0" y1="640.0" x2="500.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="500.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">1,200</text>
+<line x1="600.0" y1="640.0" x2="600.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="600.0" y1="640.0" x2="600.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="600.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">1,500</text>
+<line x1="700.0" y1="640.0" x2="700.0" y2="40.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="700.0" y1="640.0" x2="700.0" y2="645.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="700.0" y="662.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">1,800</text>
+<line x1="100.0" y1="640.0" x2="700.0" y2="640.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="400.0" y="686.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">BH: PC proved at (s, case clock)</text>
+<line x1="100.0" y1="640.0" x2="700.0" y2="40.0" stroke="#333333" stroke-width="1.6" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<text x="136.7" y="576.7" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555" transform="rotate(-45 136.7 576.7)">y = x</text>
+<text x="433.3" y="263.3" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555" transform="rotate(-45 433.3 263.3)">within ±250 s: not a ranking</text>
+<text x="693.3" y="610.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#222222" font-style="italic">below the diagonal: M3 earlier</text>
+<text x="110.0" y="66.7" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222" font-style="italic">above: BH earlier</text>
+<line x1="658.3" y1="189.3" x2="658.3" y2="118.0" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="616.3" y1="416.3" x2="616.3" y2="343.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="599.7" y1="194.0" x2="599.7" y2="123.7" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="551.0" y1="236.3" x2="551.0" y2="163.0" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="556.0" y1="423.7" x2="556.0" y2="351.7" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="246.0" y1="497.0" x2="246.0" y2="444.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="272.7" y1="471.3" x2="272.7" y2="415.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="260.3" y1="468.7" x2="260.3" y2="414.7" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="306.3" y1="432.0" x2="306.3" y2="380.7" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="396.3" y1="416.7" x2="396.3" y2="346.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="413.3" y1="390.3" x2="413.3" y2="321.0" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="262.3" y1="492.0" x2="262.3" y2="464.7" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="186.0" y1="554.0" x2="186.0" y2="527.0" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="382.7" y1="417.0" x2="382.7" y2="344.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="357.7" y1="302.7" x2="357.7" y2="233.3" stroke="#9CCFBF" stroke-width="1.6" stroke-linecap="butt"/>
+<rect x="652.3" y="112.0" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="658.3" cy="189.3" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="610.3" y="337.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="616.3" cy="416.3" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="593.7" y="117.7" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="599.7" cy="194.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="545.0" y="157.0" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="551.0" cy="236.3" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="550.0" y="345.7" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="556.0" cy="423.7" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="240.0" y="438.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="246.0" cy="497.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="266.7" y="409.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="272.7" cy="471.3" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="254.3" y="408.7" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="260.3" cy="468.7" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="300.3" y="374.7" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="306.3" cy="432.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="390.3" y="340.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="396.3" cy="416.7" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="407.3" y="315.0" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="413.3" cy="390.3" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="256.3" y="458.7" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="262.3" cy="492.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="180.0" y="521.0" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="186.0" cy="554.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="376.7" y="338.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="382.7" cy="417.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<rect x="351.7" y="227.3" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<circle cx="357.7" cy="302.7" r="7" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="670.3" y="194.3" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#222222">add-1 (+323)</text>
+<text x="628.3" y="421.3" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#222222">add-2 (+878)</text>
+<text x="628.3" y="348.3" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#222222">add-2 (+659)</text>
+<text x="544.0" y="428.7" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#222222">srai-2 (+719)</text>
+<text x="544.0" y="356.7" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#222222">srai-2 (+503)</text>
+<text x="369.7" y="238.3" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#222222">slt-2 (-447)</text>
+<circle cx="740.0" cy="80.0" r="7" fill="#009E73" stroke="#009E73" stroke-width="2.4"/>
+<text x="758.0" y="86.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">M3 clock time</text>
+<rect x="734.0" y="110.0" width="12.0" height="12.0" rx="0" fill="#ffffff" stroke="#009E73" stroke-width="2.4"/>
+<text x="758.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">M3 work time added</text>
+<text x="758.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#555555">(clock + contract job C)</text>
+<rect x="730.0" y="166.0" width="22.0" height="16.0" rx="0" fill="#E9E9E9" stroke="none" stroke-width="1.0"/>
+<text x="758.0" y="180.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">difference under 250 s</text>
+<text x="730.0" y="230.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555"><tspan x="730.0" dy="0.0">15 draws with PC proved</tspan><tspan x="730.0" dy="18.8">by both (table 2-2).</tspan><tspan x="730.0" dy="18.8">Labels: BH − M3 (s) for</tspan><tspan x="730.0" dy="18.8">points outside the band.</tspan></text>
+<text x="730.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222"><tspan x="730.0" dy="0.0">Clock: M3 clearly earlier 3,</tspan><tspan x="730.0" dy="18.8">clearly later 0.</tspan><tspan x="730.0" dy="18.8">Added: clearly earlier 2,</tspan><tspan x="730.0" dy="18.8">clearly later 1.</tspan></text>
+</svg>

@@ -1,0 +1,24 @@
+{
+  "source": "Project result notes of 2026-12-02 (project archive), table 2-2 (M3 clock time versus work time added; PC seconds; main-table draws 1 and 2). C = length of the concurrent contract-learning job; added = clock + C. null = not proved.",
+  "noise_threshold_s": 250,
+  "rows": [
+    {"draw": "add-1",  "C": 214, "m3_clock": 1352, "m3_added": 1566, "bh": 1675},
+    {"draw": "add-2",  "C": 219, "m3_clock": 671,  "m3_added": 890,  "bh": 1549},
+    {"draw": "xori-1", "C": 204, "m3_clock": null, "m3_added": null, "bh": null},
+    {"draw": "xori-2", "C": 211, "m3_clock": 1338, "m3_added": 1549, "bh": 1499},
+    {"draw": "srai-1", "C": 220, "m3_clock": 1211, "m3_added": 1431, "bh": 1353},
+    {"draw": "srai-2", "C": 216, "m3_clock": 649,  "m3_added": 865,  "bh": 1368},
+    {"draw": "jalr-1", "C": 158, "m3_clock": 429,  "m3_added": 587,  "bh": 438},
+    {"draw": "jalr-2", "C": 168, "m3_clock": 506,  "m3_added": 674,  "bh": 518},
+    {"draw": "sw-1",   "C": 162, "m3_clock": 514,  "m3_added": 676,  "bh": 481},
+    {"draw": "sw-2",   "C": 154, "m3_clock": 624,  "m3_added": 778,  "bh": 619},
+    {"draw": "bge-1",  "C": 163, "m3_clock": null, "m3_added": null, "bh": null},
+    {"draw": "bge-2",  "C": 158, "m3_clock": null, "m3_added": null, "bh": null},
+    {"draw": "andi-1", "C": 211, "m3_clock": 670,  "m3_added": 881,  "bh": 889},
+    {"draw": "andi-2", "C": 208, "m3_clock": 749,  "m3_added": 957,  "bh": 940},
+    {"draw": "sb-1",   "C": 82,  "m3_clock": 444,  "m3_added": 526,  "bh": 487},
+    {"draw": "sb-2",   "C": 81,  "m3_clock": 258,  "m3_added": 339,  "bh": 258},
+    {"draw": "slt-1",  "C": 218, "m3_clock": 669,  "m3_added": 887,  "bh": 848},
+    {"draw": "slt-2",  "C": 208, "m3_clock": 1012, "m3_added": 1220, "bh": 773}
+  ]
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect x="0" y="0" width="1000" height="560" fill="#ffffff"/>
+<defs><pattern id="h_009E73_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#009E73" stroke-width="3.4"/></pattern></defs>
+<line x1="100.0" y1="450.0" x2="980.0" y2="450.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="450.0" x2="100.0" y2="450.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="455.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="100.0" y1="393.3" x2="980.0" y2="393.3" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="393.3" x2="100.0" y2="393.3" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="398.6" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">300</text>
+<line x1="100.0" y1="336.7" x2="980.0" y2="336.7" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="336.7" x2="100.0" y2="336.7" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="341.9" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">600</text>
+<line x1="100.0" y1="280.0" x2="980.0" y2="280.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="280.0" x2="100.0" y2="280.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="285.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">900</text>
+<line x1="100.0" y1="223.3" x2="980.0" y2="223.3" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="223.3" x2="100.0" y2="223.3" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="228.6" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,200</text>
+<line x1="100.0" y1="166.7" x2="980.0" y2="166.7" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="166.7" x2="100.0" y2="166.7" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="171.9" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,500</text>
+<line x1="100.0" y1="110.0" x2="980.0" y2="110.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="110.0" x2="100.0" y2="110.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="115.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,800</text>
+<line x1="100.0" y1="450.0" x2="100.0" y2="110.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="36.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 36.0 280.0)">PC proved at (s, case clock)</text>
+<rect x="115.0" y="272.8" width="46.0" height="177.2" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="138.0" y="265.8" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">938</text>
+<rect x="165.0" y="307.4" width="46.0" height="142.6" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="188.0" y="300.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">755</text>
+<rect x="215.0" y="209.2" width="46.0" height="240.8" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="238.0" y="202.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">1,275</text>
+<text x="188.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">XORI</text>
+<rect x="291.0" y="192.4" width="46.0" height="257.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="314.0" y="185.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">1,364</text>
+<rect x="341.0" y="335.3" width="46.0" height="114.7" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="364.0" y="328.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">607</text>
+<rect x="391.0" y="134.2" width="46.0" height="315.8" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="414.0" y="127.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">1,672</text>
+<text x="364.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">SRAI</text>
+<rect x="467.0" y="367.8" width="46.0" height="82.2" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="490.0" y="360.8" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">435</text>
+<rect x="517.0" y="369.3" width="46.0" height="80.7" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="540.0" y="362.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">427</text>
+<rect x="567.0" y="366.1" width="46.0" height="83.9" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="590.0" y="359.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">444</text>
+<text x="540.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">JALR</text>
+<rect x="643.0" y="350.8" width="46.0" height="99.2" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="666.0" y="343.8" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">525</text>
+<rect x="693.0" y="350.3" width="46.0" height="99.7" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="716.0" y="343.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">528</text>
+<rect x="743.0" y="349.7" width="46.0" height="100.3" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="766.0" y="342.7" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">531</text>
+<text x="716.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">SB</text>
+<rect x="819.0" y="277.0" width="46.0" height="173.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="842.0" y="270.0" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">916</text>
+<rect x="869.0" y="263.6" width="46.0" height="186.4" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="892.0" y="256.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">987</text>
+<rect x="919.0" y="237.5" width="46.0" height="212.5" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="942.0" y="230.5" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">1,125</text>
+<text x="892.0" y="478.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">SLT</text>
+<line x1="100.0" y1="450.0" x2="980.0" y2="450.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<rect x="100.0" y="22.0" width="28.0" height="20.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="136.0" y="38.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">BH (full design)</text>
+<rect x="310.8" y="22.0" width="28.0" height="20.0" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="346.8" y="38.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">M3 at Cut 1 (rf_ram)</text>
+<rect x="556.8" y="22.0" width="28.0" height="20.0" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="592.8" y="38.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">M3 at Cut 2 (rf_ram_if)</text>
+<text x="100.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555">Same global helpers in all three finals (fresh draw). Differences under 250 s are within run-to-run noise.</text>
+<text x="100.0" y="512.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#555555">Cases where all three finals ran and PC was proved at both cuts.</text>
+</svg>

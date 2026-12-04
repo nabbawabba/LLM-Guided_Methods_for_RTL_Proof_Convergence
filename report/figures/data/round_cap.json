@@ -1,0 +1,13 @@
+{
+  "source": "Cap 4: project result notes of 2026-12-02, section 4 batch-cap table = stage W result notes (project archive). Cap 2: stock M1 PC from table 1-1 (draw 1 / draw 2). M1 arm, Cut 1, 1,800 s. The cap-2 and cap-4 draws are independent; pairing by draw number is for display only. null = not proved.",
+  "rows": [
+    {"cell": "ADD-1",  "cap2_pc": 876,  "cap4_pc": 1420, "cap4_rounds": 3, "cap4_helpers": 6},
+    {"cell": "ADD-2",  "cap2_pc": 903,  "cap4_pc": 913,  "cap4_rounds": 2, "cap4_helpers": 4},
+    {"cell": "XORI-1", "cap2_pc": 1080, "cap4_pc": 1204, "cap4_rounds": 2, "cap4_helpers": 4},
+    {"cell": "XORI-2", "cap2_pc": 1752, "cap4_pc": 1249, "cap4_rounds": 2, "cap4_helpers": 3},
+    {"cell": "SW-1",   "cap2_pc": null, "cap4_pc": 894,  "cap4_rounds": 3, "cap4_helpers": 5},
+    {"cell": "SW-2",   "cap2_pc": null, "cap4_pc": null, "cap4_rounds": 4, "cap4_helpers": 8},
+    {"cell": "BGE-1",  "cap2_pc": null, "cap4_pc": null, "cap4_rounds": 4, "cap4_helpers": 7},
+    {"cell": "BGE-2",  "cap2_pc": null, "cap4_pc": null, "cap4_rounds": 4, "cap4_helpers": 8}
+  ]
+}

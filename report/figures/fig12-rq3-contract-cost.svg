@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect x="0" y="0" width="1000" height="600" fill="#ffffff"/>
+<defs><pattern id="h_7B3294_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#7B3294" stroke-width="3"/></pattern></defs>
+<line x1="100.0" y1="470.0" x2="980.0" y2="470.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="470.0" x2="100.0" y2="470.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="475.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="100.0" y1="410.0" x2="980.0" y2="410.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="410.0" x2="100.0" y2="410.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="415.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">400</text>
+<line x1="100.0" y1="350.0" x2="980.0" y2="350.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="350.0" x2="100.0" y2="350.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="355.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">800</text>
+<line x1="100.0" y1="290.0" x2="980.0" y2="290.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="290.0" x2="100.0" y2="290.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="295.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,200</text>
+<line x1="100.0" y1="230.0" x2="980.0" y2="230.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="230.0" x2="100.0" y2="230.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="235.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,600</text>
+<line x1="100.0" y1="170.0" x2="980.0" y2="170.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="170.0" x2="100.0" y2="170.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="175.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">2,000</text>
+<line x1="100.0" y1="470.0" x2="100.0" y2="170.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="36.0" y="320.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 36.0 320.0)">Time to a complete contract (s)</text>
+<rect x="100.0" y="70.0" width="880.0" height="44.0" rx="0" fill="#FBEAEA" stroke="#E3B5B5" stroke-width="1"/>
+<text x="91.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#B00020">did not</text>
+<text x="91.0" y="107.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="bold" fill="#B00020">complete</text>
+<line x1="100.0" y1="200.0" x2="980.0" y2="200.0" stroke="#B00020" stroke-width="2" stroke-linecap="butt" stroke-dasharray="9 5"/>
+<text x="976.0" y="192.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#B00020">1,800 s case budget</text>
+<rect x="97.3" y="437.9" width="34.0" height="32.1" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="114.3" y="431.9" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">214</text>
+<rect x="133.3" y="437.1" width="34.0" height="32.9" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="150.3" y="431.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">219</text>
+<rect x="185.3" y="274.2" width="44.0" height="195.8" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="207.3" y="250.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">1,305</text>
+<text x="207.3" y="266.2" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#7B3294">5 rounds</text>
+<text x="173.3" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">ADD</text>
+<rect x="244.0" y="439.4" width="34.0" height="30.6" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="261.0" y="433.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">204</text>
+<rect x="280.0" y="438.4" width="34.0" height="31.6" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="297.0" y="432.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">211</text>
+<rect x="332.0" y="156.6" width="44.0" height="313.4" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="354.0" y="132.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">2,089</text>
+<text x="354.0" y="148.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#7B3294">9 rounds</text>
+<text x="320.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">XORI</text>
+<rect x="390.7" y="437.0" width="34.0" height="33.0" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="407.7" y="431.0" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">220</text>
+<rect x="426.7" y="437.6" width="34.0" height="32.4" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="443.7" y="431.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">216</text>
+<rect x="478.7" y="78.0" width="44.0" height="28.0" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="500.7" y="128.0" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#7B3294">10 rounds</text>
+<text x="466.7" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">SRAI</text>
+<rect x="537.3" y="446.3" width="34.0" height="23.7" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="554.3" y="440.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">158</text>
+<rect x="573.3" y="444.8" width="34.0" height="25.2" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="590.3" y="438.8" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">168</text>
+<rect x="625.3" y="260.4" width="44.0" height="209.6" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="647.3" y="236.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">1,397</text>
+<text x="647.3" y="252.4" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#7B3294">7 rounds</text>
+<text x="613.3" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">JALR</text>
+<rect x="684.0" y="445.7" width="34.0" height="24.3" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="701.0" y="439.7" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">162</text>
+<rect x="720.0" y="446.9" width="34.0" height="23.1" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="737.0" y="440.9" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">154</text>
+<rect x="772.0" y="320.9" width="44.0" height="149.1" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="794.0" y="296.9" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">994</text>
+<text x="794.0" y="312.9" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#7B3294">5 rounds</text>
+<text x="760.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">SW</text>
+<rect x="830.7" y="445.6" width="34.0" height="24.4" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="847.7" y="439.6" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">163</text>
+<rect x="866.7" y="446.3" width="34.0" height="23.7" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.5"/>
+<text x="883.7" y="440.3" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#222222">158</text>
+<rect x="918.7" y="239.1" width="44.0" height="230.9" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="940.7" y="215.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">1,539</text>
+<text x="940.7" y="231.1" font-family="Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#7B3294">8 rounds</text>
+<text x="906.7" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">BGE</text>
+<line x1="100.0" y1="470.0" x2="980.0" y2="470.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<rect x="100.0" y="16.0" width="26.0" height="18.0" rx="0" fill="#D55E00" stroke="#D55E00" stroke-width="1.0"/>
+<text x="134.0" y="31.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222">Cut 1 (rf_ram): one round; draws 1 and 2 (contract job in M3)</text>
+<rect x="100.0" y="44.0" width="26.0" height="18.0" rx="0" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2"/>
+<text x="134.0" y="59.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222">Cut 2 (rf_ram_if): rounds to a clean cut, one draw (ten-round diagnostic, 3,600 s window)</text>
+<text x="100.0" y="540.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#555555">Cut 2 times come from an uncredited diagnostic with a 3,600 s window; in the timed 1,800 s cells the round cap was 4.</text>
+</svg>

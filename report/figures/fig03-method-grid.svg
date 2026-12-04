@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect x="0" y="0" width="1100" height="680" fill="#ffffff"/>
+<defs><marker id="a_222222" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222222"/></marker></defs>
+<text x="490.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222"><tspan x="490.0" dy="0.0">Final proof on</tspan><tspan x="490.0" dy="21.2">the full design</tspan></text>
+<text x="890.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222"><tspan x="890.0" dy="0.0">Final proof on the cut</tspan><tspan x="890.0" dy="21.2">model with contract</tspan></text>
+<text x="25.0" y="70.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">Helpers</text>
+<text x="25.0" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">No helpers</text>
+<text x="25.0" y="366.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222"><tspan x="25.0" dy="0.0">Helpers learned on</tspan><tspan x="25.0" dy="21.2">the cut (local)</tspan></text>
+<text x="25.0" y="566.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222"><tspan x="25.0" dy="0.0">Helpers learned on the</tspan><tspan x="25.0" dy="21.2">full design (global)</tspan></text>
+<rect x="360.0" y="110.0" width="260.0" height="120.0" rx="10" fill="#ffffff" stroke="#8C8C8C" stroke-width="3.2"/>
+<rect x="360.0" y="110.0" width="12.0" height="120.0" rx="0" fill="#8C8C8C" stroke="none" stroke-width="1.0"/>
+<text x="496.0" y="154.0" font-family="Helvetica, Arial, sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">B0</text>
+<text x="496.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">direct proof</text>
+<rect x="760.0" y="110.0" width="260.0" height="120.0" rx="10" fill="#ffffff" stroke="#56B4E9" stroke-width="3.2"/>
+<rect x="760.0" y="110.0" width="12.0" height="120.0" rx="0" fill="#56B4E9" stroke="none" stroke-width="1.0"/>
+<text x="896.0" y="154.0" font-family="Helvetica, Arial, sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">BC</text>
+<text x="896.0" y="186.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">cut + contract</text>
+<rect x="360.0" y="310.0" width="260.0" height="120.0" rx="10" fill="#F2F2F2" stroke="#BBBBBB" stroke-width="1.5"/>
+<text x="490.0" y="382.0" font-family="Helvetica, Arial, sans-serif" font-size="34" text-anchor="middle" font-weight="normal" fill="#999999">—</text>
+<rect x="760.0" y="310.0" width="260.0" height="120.0" rx="10" fill="#ffffff" stroke="#E69F00" stroke-width="3.2"/>
+<rect x="760.0" y="310.0" width="12.0" height="120.0" rx="0" fill="#E69F00" stroke="none" stroke-width="1.0"/>
+<text x="896.0" y="354.0" font-family="Helvetica, Arial, sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">M1</text>
+<text x="896.0" y="386.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="896.0" dy="0.0">cut + contract</tspan><tspan x="896.0" dy="18.8">+ local helpers</tspan></text>
+<rect x="360.0" y="510.0" width="260.0" height="120.0" rx="10" fill="#ffffff" stroke="#1F4E8C" stroke-width="3.2"/>
+<rect x="360.0" y="510.0" width="12.0" height="120.0" rx="0" fill="#1F4E8C" stroke="none" stroke-width="1.0"/>
+<text x="496.0" y="554.0" font-family="Helvetica, Arial, sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">BH (= M2)</text>
+<text x="496.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="496.0" dy="0.0">M2 adds a cut step that</tspan><tspan x="496.0" dy="18.8">almost never triggers</tspan></text>
+<rect x="760.0" y="510.0" width="260.0" height="120.0" rx="10" fill="#ffffff" stroke="#009E73" stroke-width="3.2"/>
+<rect x="760.0" y="510.0" width="12.0" height="120.0" rx="0" fill="#009E73" stroke="none" stroke-width="1.0"/>
+<text x="896.0" y="554.0" font-family="Helvetica, Arial, sans-serif" font-size="30" text-anchor="middle" font-weight="bold" fill="#222222">M3</text>
+<text x="896.0" y="586.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="896.0" dy="0.0">global helpers</tspan><tspan x="896.0" dy="18.8">+ contract</tspan></text>
+<line x1="626.0" y1="170.0" x2="754.0" y2="170.0" stroke="#222222" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_222222)"/>
+<text x="690.0" y="139.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="690.0" dy="0.0">cuts, learns</tspan><tspan x="690.0" dy="18.8">a contract</tspan></text>
+<line x1="626.0" y1="570.0" x2="754.0" y2="570.0" stroke="#222222" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_222222)"/>
+<text x="690.0" y="539.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="690.0" dy="0.0">moves the final</tspan><tspan x="690.0" dy="18.8">proof to the cut</tspan></text>
+<line x1="890.0" y1="236.0" x2="890.0" y2="304.0" stroke="#222222" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_222222)"/>
+<text x="904.0" y="276.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222">adds helpers</text>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect x="0" y="0" width="1000" height="600" fill="#ffffff"/>
+<line x1="100.0" y1="440.0" x2="980.0" y2="440.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="440.0" x2="100.0" y2="440.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="445.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="100.0" y1="386.7" x2="980.0" y2="386.7" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="386.7" x2="100.0" y2="386.7" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="391.9" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">300</text>
+<line x1="100.0" y1="333.3" x2="980.0" y2="333.3" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="333.3" x2="100.0" y2="333.3" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="338.6" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">600</text>
+<line x1="100.0" y1="280.0" x2="980.0" y2="280.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="280.0" x2="100.0" y2="280.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="285.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">900</text>
+<line x1="100.0" y1="226.7" x2="980.0" y2="226.7" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="226.7" x2="100.0" y2="226.7" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="231.9" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,200</text>
+<line x1="100.0" y1="173.3" x2="980.0" y2="173.3" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="173.3" x2="100.0" y2="173.3" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="178.6" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,500</text>
+<line x1="100.0" y1="120.0" x2="980.0" y2="120.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="120.0" x2="100.0" y2="120.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="125.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">1,800</text>
+<line x1="100.0" y1="440.0" x2="100.0" y2="120.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="36.0" y="280.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 36.0 280.0)">M1: PC proved at (s, case clock)</text>
+<rect x="100.0" y="58.0" width="880.0" height="44.0" rx="0" fill="#FBEAEA" stroke="#E3B5B5" stroke-width="1"/>
+<text x="91.0" y="85.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="bold" fill="#B00020">not proved</text>
+<line x1="139.0" y1="284.3" x2="171.0" y2="187.6" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="139.0" cy="284.3" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="171.0,177.6 180.2,194.4 161.8,194.4" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="155.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">ADD-1</text>
+<text x="155.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 3 rounds</text>
+<line x1="249.0" y1="279.5" x2="281.0" y2="277.7" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="249.0" cy="279.5" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="281.0,267.7 290.2,284.5 271.8,284.5" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="265.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">ADD-2</text>
+<text x="265.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 2 rounds</text>
+<line x1="320.0" y1="58.0" x2="320.0" y2="492.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt"/>
+<line x1="359.0" y1="248.0" x2="391.0" y2="226.0" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="359.0" cy="248.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="391.0,216.0 400.2,232.8 381.8,232.8" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="375.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">XORI-1</text>
+<text x="375.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 2 rounds</text>
+<line x1="469.0" y1="128.5" x2="501.0" y2="218.0" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="469.0" cy="128.5" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="501.0,208.0 510.2,224.8 491.8,224.8" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="485.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">XORI-2</text>
+<text x="485.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 2 rounds</text>
+<line x1="540.0" y1="58.0" x2="540.0" y2="492.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt"/>
+<line x1="579.0" y1="80.0" x2="611.0" y2="281.1" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="579.0" cy="80.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="611.0,271.1 620.2,287.9 601.8,287.9" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="595.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">SW-1</text>
+<text x="595.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 3 rounds</text>
+<line x1="689.0" y1="80.0" x2="721.0" y2="80.0" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="689.0" cy="80.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="721.0,70.0 730.2,86.8 711.8,86.8" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="705.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">SW-2</text>
+<text x="705.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 4 rounds</text>
+<line x1="760.0" y1="58.0" x2="760.0" y2="492.0" stroke="#CCCCCC" stroke-width="1" stroke-linecap="butt"/>
+<line x1="799.0" y1="80.0" x2="831.0" y2="80.0" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="799.0" cy="80.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="831.0,70.0 840.2,86.8 821.8,86.8" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="815.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">BGE-1</text>
+<text x="815.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 4 rounds</text>
+<line x1="909.0" y1="80.0" x2="941.0" y2="80.0" stroke="#B07A00" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="909.0" cy="80.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<polygon points="941.0,70.0 950.2,86.8 931.8,86.8" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="925.0" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">BGE-2</text>
+<text x="925.0" y="488.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">cap 4: 4 rounds</text>
+<line x1="100.0" y1="440.0" x2="980.0" y2="440.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<circle cx="110.0" cy="24.0" r="8" fill="#ffffff" stroke="#E69F00" stroke-width="2.6"/>
+<text x="128.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">cap 2 rounds (stock M1, main table)</text>
+<polygon points="500.0,14.0 509.2,30.8 490.8,30.8" fill="#E69F00" stroke="#E69F00" stroke-width="2.4"/>
+<text x="518.0" y="30.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">cap 4 rounds</text>
+<text x="100.0" y="530.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#555555">Cut 1, 1,800 s. Cap-2 and cap-4 draws are independent; they are paired by draw number only for display.</text>
+</svg>

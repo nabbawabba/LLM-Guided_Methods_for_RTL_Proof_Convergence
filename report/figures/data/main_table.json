@@ -1,0 +1,26 @@
+{
+  "source": "Project result notes of 2026-12-02 (project archive), table 1-1 (main table: Cut 1 = rf_ram, 1,800 s, nine cases x five arms x two draws). Values are case-clock seconds; null = not proved within 1,800 s. Each pair is [draw 1, draw 2].",
+  "budget_s": 1800,
+  "arms": ["B0", "BC", "M1", "BH", "M3"],
+  "expected_proved_of_18": {"B0": [9, 10], "BC": [10, 10], "M1": [14, 14], "BH": [13, 15], "M3": [13, 15]},
+  "rows": [
+    {"case": "ADD",  "prop": "RD", "B0": [null, null], "BC": [null, null], "M1": [605, 621],   "BH": [479, 427],   "M3": [508, 429]},
+    {"case": "ADD",  "prop": "PC", "B0": [null, null], "BC": [null, null], "M1": [876, 903],   "BH": [1675, 1549], "M3": [1352, 671]},
+    {"case": "XORI", "prop": "RD", "B0": [null, null], "BC": [null, null], "M1": [617, 1146],  "BH": [null, 525],   "M3": [null, 528]},
+    {"case": "XORI", "prop": "PC", "B0": [null, null], "BC": [null, null], "M1": [1080, 1752], "BH": [null, 1499],  "M3": [null, 1338]},
+    {"case": "SRAI", "prop": "RD", "B0": [183, 224],   "BC": [211, 208],   "M1": [192, 197],   "BH": [557, 579],   "M3": [212, 208]},
+    {"case": "SRAI", "prop": "PC", "B0": [981, 1493],  "BC": [1155, 1068], "M1": [1180, 1146], "BH": [1353, 1368], "M3": [1211, 649]},
+    {"case": "JALR", "prop": "RD", "B0": [null, null], "BC": [null, null], "M1": [null, null], "BH": [null, null], "M3": [null, null]},
+    {"case": "JALR", "prop": "PC", "B0": [444, 846],   "BC": [582, 593],   "M1": [546, 707],   "BH": [438, 518],   "M3": [429, 506]},
+    {"case": "SW",   "prop": "RD", "B0": [34, 32],     "BC": [145, 144],   "M1": [158, 155],   "BH": [68, 68],     "M3": [68, 68]},
+    {"case": "SW",   "prop": "PC", "B0": [null, null], "BC": [null, null], "M1": [null, null], "BH": [481, 619],   "M3": [514, 624]},
+    {"case": "BGE",  "prop": "RD", "B0": [null, null], "BC": [null, null], "M1": [null, null], "BH": [null, null], "M3": [null, null]},
+    {"case": "BGE",  "prop": "PC", "B0": [null, null], "BC": [null, null], "M1": [null, null], "BH": [null, null], "M3": [null, null]},
+    {"case": "ANDI", "prop": "RD", "B0": [777, 782],   "BC": [908, 913],   "M1": [625, 619],   "BH": [448, 507],   "M3": [449, 508]},
+    {"case": "ANDI", "prop": "PC", "B0": [null, 1404], "BC": [1744, 1504], "M1": [911, 894],   "BH": [889, 940],   "M3": [670, 749]},
+    {"case": "SB",   "prop": "RD", "B0": [7, 7],       "BC": [70, 70],     "M1": [79, 78],     "BH": [67, 72],     "M3": [67, 72]},
+    {"case": "SB",   "prop": "PC", "B0": [943, 939],   "BC": [452, 519],   "M1": [292, 270],   "BH": [487, 258],   "M3": [444, 258]},
+    {"case": "SLT",  "prop": "RD", "B0": [44, 47],     "BC": [209, 197],   "M1": [212, 201],   "BH": [423, 307],   "M3": [210, 199]},
+    {"case": "SLT",  "prop": "PC", "B0": [1017, 1031], "BC": [830, 745],   "M1": [607, 679],   "BH": [848, 773],   "M3": [669, 1012]}
+  ]
+}

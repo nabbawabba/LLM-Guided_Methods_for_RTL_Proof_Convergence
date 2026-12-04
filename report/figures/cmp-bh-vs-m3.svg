@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="750" viewBox="0 0 1640 750">
+<rect x="0" y="0" width="1640" height="750" fill="#ffffff"/>
+<defs><marker id="a_6A6A6A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6A6A6A"/></marker><marker id="a_1B7F5B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1B7F5B"/></marker><marker id="a_D55E00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D55E00"/></marker><pattern id="h_D55E00_ffffff_45" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)"><rect width="12" height="12" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="12" stroke="#D55E00" stroke-width="2.2"/></pattern><pattern id="h_7B3294_ffffff_45" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)"><rect width="12" height="12" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="12" stroke="#7B3294" stroke-width="2.2"/></pattern></defs>
+<rect x="18.0" y="18.0" width="784.0" height="525.0" rx="14" fill="#ffffff" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="38.0" y="56.0" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" font-weight="bold" fill="#222222">BH</text>
+<text x="38.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#555555">final proof on: full design</text>
+<line x1="232.0" y1="205.0" x2="358.0" y2="205.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="295.0" y="195.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">requests</text>
+<line x1="358.0" y1="300.0" x2="232.0" y2="300.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="295.0" y="273.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="295.0" dy="0.0">ready,</tspan><tspan x="295.0" dy="16.8">read data</tspan></text>
+<line x1="532.0" y1="205.0" x2="658.0" y2="205.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="595.0" y="178.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="595.0" dy="0.0">addr, en,</tspan><tspan x="595.0" dy="16.8">wdata</tspan></text>
+<line x1="658.0" y1="300.0" x2="532.0" y2="300.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="595.0" y="290.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">o_rdata</text>
+<rect x="50.0" y="150.0" width="180.0" height="195.0" rx="8" fill="#F7F7F7" stroke="#333333" stroke-width="2.4"/>
+<text x="140.0" y="238.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#222222">cpu</text>
+<text x="140.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="140.0" dy="0.0">decode, ALU,</tspan><tspan x="140.0" dy="18.8">PC</tspan></text>
+<rect x="360.0" y="150.0" width="170.0" height="195.0" rx="8" fill="#F7F7F7" stroke="#333333" stroke-width="2.4"/>
+<text x="445.0" y="238.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#222222">rf_ram_if</text>
+<text x="445.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="445.0" dy="0.0">adapter,</tspan><tspan x="445.0" dy="18.8">11 registers</tspan></text>
+<rect x="660.0" y="150.0" width="130.0" height="195.0" rx="8" fill="#F7F7F7" stroke="#333333" stroke-width="2.4"/>
+<text x="725.0" y="238.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#222222">rf_ram</text>
+<text x="725.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">576 words</text>
+<rect x="30.0" y="400.0" width="300.0" height="104.0" rx="10" fill="#E3F3EC" stroke="#1B7F5B" stroke-width="2.6"/>
+<text x="44.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#0F4D36">global helpers H</text>
+<text x="44.0" y="447.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#0F4D36"><tspan x="44.0" dy="0.0">learned from CTIs of</tspan><tspan x="44.0" dy="20.0">the full design</tspan></text>
+<line x1="140.0" y1="396.0" x2="140.0" y2="351.0" stroke="#1B7F5B" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_1B7F5B)"/>
+<rect x="238.0" y="384.0" width="84.0" height="30.0" rx="15" fill="#1B7F5B" stroke="#1B7F5B" stroke-width="1.0"/>
+<text x="280.0" y="405.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">same H</text>
+<rect x="838.0" y="18.0" width="784.0" height="525.0" rx="14" fill="#ffffff" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="858.0" y="56.0" font-family="Helvetica, Arial, sans-serif" font-size="26" text-anchor="start" font-weight="bold" fill="#222222">M3</text>
+<text x="858.0" y="90.0" font-family="Helvetica, Arial, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#555555">final proof on: cut model (Cut 1)</text>
+<line x1="1052.0" y1="205.0" x2="1178.0" y2="205.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="1115.0" y="195.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">requests</text>
+<line x1="1178.0" y1="300.0" x2="1052.0" y2="300.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="1115.0" y="273.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="1115.0" dy="0.0">ready,</tspan><tspan x="1115.0" dy="16.8">read data</tspan></text>
+<line x1="1352.0" y1="205.0" x2="1478.0" y2="205.0" stroke="#6A6A6A" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_6A6A6A)"/>
+<text x="1415.0" y="178.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="1415.0" dy="0.0">addr, en,</tspan><tspan x="1415.0" dy="16.8">wdata</tspan></text>
+<line x1="1478.0" y1="300.0" x2="1352.0" y2="300.0" stroke="#D55E00" stroke-width="3.6" stroke-linecap="butt" marker-end="url(#a_D55E00)"/>
+<text x="1415.0" y="290.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" text-anchor="middle" font-weight="bold" fill="#D55E00">o_rdata</text>
+<rect x="870.0" y="150.0" width="180.0" height="195.0" rx="8" fill="#F7F7F7" stroke="#333333" stroke-width="2.4"/>
+<text x="960.0" y="238.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#222222">cpu</text>
+<text x="960.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="960.0" dy="0.0">decode, ALU,</tspan><tspan x="960.0" dy="18.8">PC</tspan></text>
+<rect x="1180.0" y="150.0" width="170.0" height="195.0" rx="8" fill="#F7F7F7" stroke="#333333" stroke-width="2.4"/>
+<text x="1265.0" y="238.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#222222">rf_ram_if</text>
+<text x="1265.0" y="266.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555"><tspan x="1265.0" dy="0.0">adapter,</tspan><tspan x="1265.0" dy="18.8">11 registers</tspan></text>
+<rect x="1473.0" y="143.0" width="144.0" height="209.0" rx="16" fill="none" stroke="#FFC20A" stroke-width="8"/>
+<rect x="1480.0" y="150.0" width="130.0" height="195.0" rx="8" fill="url(#h_D55E00_ffffff_45)" stroke="#D55E00" stroke-width="3" stroke-dasharray="10 6"/>
+<rect x="1488.0" y="202.0" width="114.0" height="96.0" rx="6" fill="#ffffff" stroke="none" stroke-width="1.0"/>
+<text x="1545.0" y="230.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="19" text-anchor="middle" font-weight="bold" fill="#D55E00">rf_ram</text>
+<text x="1545.0" y="256.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#D55E00"><tspan x="1545.0" dy="0.0">abstracted</tspan><tspan x="1545.0" dy="18.8">(outputs free)</tspan></text>
+<rect x="850.0" y="400.0" width="300.0" height="104.0" rx="10" fill="#E3F3EC" stroke="#1B7F5B" stroke-width="2.6"/>
+<text x="864.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#0F4D36">global helpers H</text>
+<text x="864.0" y="447.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#0F4D36"><tspan x="864.0" dy="0.0">learned from CTIs of</tspan><tspan x="864.0" dy="20.0">the full design</tspan></text>
+<line x1="960.0" y1="396.0" x2="960.0" y2="351.0" stroke="#1B7F5B" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_1B7F5B)"/>
+<rect x="1058.0" y="384.0" width="84.0" height="30.0" rx="15" fill="#1B7F5B" stroke="#1B7F5B" stroke-width="1.0"/>
+<text x="1100.0" y="405.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#ffffff">same H</text>
+<rect x="1203.0" y="393.0" width="414.0" height="94.0" rx="16" fill="none" stroke="#FFC20A" stroke-width="8"/>
+<rect x="1210.0" y="400.0" width="400.0" height="80.0" rx="10" fill="#ffffff" stroke="#D55E00" stroke-width="2.6"/>
+<text x="1224.0" y="426.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="bold" fill="#222222">contract C added here</text>
+<text x="1224.0" y="447.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">x0 reads zero (on o_rdata)</text>
+<line x1="1415.0" y1="396.0" x2="1415.0" y2="308.0" stroke="#D55E00" stroke-width="2.6" stroke-linecap="butt" marker-end="url(#a_D55E00)"/>
+<text x="820.0" y="592.0" font-family="Helvetica, Arial, sans-serif" font-size="21" text-anchor="middle" font-weight="bold" fill="#222222">Difference: M3 proves the property on the cut model: one module omitted, one contract added; helpers identical</text>
+<rect x="40.0" y="629.0" width="44.0" height="30.0" rx="5" fill="#F7F7F7" stroke="#333333" stroke-width="2.2"/>
+<text x="96.0" y="650.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">module in the proof model</text>
+<rect x="580.0" y="629.0" width="44.0" height="30.0" rx="5" fill="url(#h_D55E00_ffffff_45)" stroke="#D55E00" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="636.0" y="650.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">Cut 1: abstracted (outputs free)</text>
+<rect x="1120.0" y="629.0" width="44.0" height="30.0" rx="5" fill="url(#h_7B3294_ffffff_45)" stroke="#7B3294" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="1176.0" y="650.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">Cut 2: abstracted (outputs free)</text>
+<rect x="40.0" y="671.0" width="44.0" height="30.0" rx="7" fill="#ffffff" stroke="#D55E00" stroke-width="2.5"/>
+<text x="62.0" y="692.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#222222">C</text>
+<text x="96.0" y="692.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">contract C (interface law)</text>
+<rect x="580.0" y="671.0" width="44.0" height="30.0" rx="7" fill="#E3F3EC" stroke="#1B7F5B" stroke-width="2.5"/>
+<text x="602.0" y="692.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0F4D36">H</text>
+<text x="636.0" y="692.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">helpers H (invariants)</text>
+<rect x="1122.0" y="673.0" width="40.0" height="26.0" rx="8" fill="none" stroke="#FFC20A" stroke-width="7"/>
+<text x="1176.0" y="692.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="start" font-weight="normal" fill="#222222">differs between the two panels</text>
+</svg>

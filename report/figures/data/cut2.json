@@ -1,0 +1,41 @@
+{
+  "contract_cost": {
+    "source": "Cut 1: contract-learning time C from the project result notes of 2026-12-02, table 2-2 (draw 1, draw 2), one round. Cut 2: stage X result notes (project archive), 'Ten rounds with scope sources and feedback inputs: variant rcasf, N = 10, 3,600 s' (= table 5-2); time to a clean cut and contract rounds; null = no clean cut within ten rounds.",
+    "budget_s": 1800,
+    "rows": [
+      {"case": "ADD",  "cut1_s": [214, 219], "cut1_rounds": 1, "cut2_s": 1305, "cut2_rounds": 5},
+      {"case": "XORI", "cut1_s": [204, 211], "cut1_rounds": 1, "cut2_s": 2089, "cut2_rounds": 9},
+      {"case": "SRAI", "cut1_s": [220, 216], "cut1_rounds": 1, "cut2_s": null, "cut2_rounds": 10},
+      {"case": "JALR", "cut1_s": [158, 168], "cut1_rounds": 1, "cut2_s": 1397, "cut2_rounds": 7},
+      {"case": "SW",   "cut1_s": [162, 154], "cut1_rounds": 1, "cut2_s": 994,  "cut2_rounds": 5},
+      {"case": "BGE",  "cut1_s": [163, 158], "cut1_rounds": 1, "cut2_s": 1539, "cut2_rounds": 8}
+    ]
+  },
+  "proved_by_cut": {
+    "source": "Cut 1: table 1-1 totals (draw 1 / draw 2). Cut 2 with the reused contract: table 5-6 (= stage X result notes, reused-contract timed cells), one draw.",
+    "expected": {"BC": {"cut1": [10, 10], "cut2": 8}, "M1": {"cut1": [14, 14], "cut2": 11}},
+    "cut2_rows": [
+      {"case": "ADD",  "BC": [null, null], "M1": [554, null]},
+      {"case": "XORI", "BC": [null, null], "M1": [516, 1266]},
+      {"case": "SRAI", "BC": [242, 1401],  "M1": [1115, null]},
+      {"case": "JALR", "BC": [null, 593],  "M1": [null, 329]},
+      {"case": "SW",   "BC": [134, null],  "M1": [140, null]},
+      {"case": "BGE",  "BC": [null, null], "M1": [null, null]},
+      {"case": "ANDI", "BC": [null, null], "M1": [539, 1196]},
+      {"case": "SB",   "BC": [136, 1036],  "M1": [140, null]},
+      {"case": "SLT",  "BC": [134, 1224],  "M1": [135, 1222]}
+    ],
+    "cut2_row_format": "[RD, PC] seconds, null = not proved"
+  },
+  "three_places": {
+    "source": "Project result notes of 2026-12-02, table 5-7 (= stage AE result notes; project archive), fresh draw 5, same global helpers, PC seconds. Cases where all three finals ran and PC was proved on both cuts.",
+    "noise_threshold_s": 250,
+    "rows": [
+      {"case": "XORI", "BH": 938,  "M3_cut1": 755, "M3_cut2": 1275},
+      {"case": "SRAI", "BH": 1364, "M3_cut1": 607, "M3_cut2": 1672},
+      {"case": "JALR", "BH": 435,  "M3_cut1": 427, "M3_cut2": 444},
+      {"case": "SB",   "BH": 525,  "M3_cut1": 528, "M3_cut2": 531},
+      {"case": "SLT",  "BH": 916,  "M3_cut1": 987, "M3_cut2": 1125}
+    ]
+  }
+}

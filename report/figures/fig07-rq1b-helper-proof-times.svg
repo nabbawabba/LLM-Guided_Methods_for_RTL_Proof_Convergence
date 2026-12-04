@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540">
+<rect x="0" y="0" width="1000" height="540" fill="#ffffff"/>
+<line x1="100.0" y1="420.0" x2="960.0" y2="420.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="420.0" x2="100.0" y2="420.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="425.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="100.0" y1="348.0" x2="960.0" y2="348.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="348.0" x2="100.0" y2="348.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="353.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">20</text>
+<line x1="100.0" y1="276.0" x2="960.0" y2="276.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="276.0" x2="100.0" y2="276.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="281.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">40</text>
+<line x1="100.0" y1="204.0" x2="960.0" y2="204.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="204.0" x2="100.0" y2="204.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="209.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">60</text>
+<line x1="100.0" y1="132.0" x2="960.0" y2="132.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="132.0" x2="100.0" y2="132.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="137.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">80</text>
+<line x1="100.0" y1="60.0" x2="960.0" y2="60.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="95.0" y1="60.0" x2="100.0" y2="60.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="91.0" y="65.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">100</text>
+<line x1="100.0" y1="420.0" x2="100.0" y2="60.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="40.0" y="240.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 40.0 240.0)">Helpers proved (count)</text>
+<line x1="100.0" y1="420.0" x2="100.0" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="100.0" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">5</text>
+<line x1="154.8" y1="420.0" x2="154.8" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="154.8" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">6</text>
+<line x1="201.2" y1="420.0" x2="201.2" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="201.2" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">7</text>
+<line x1="241.4" y1="420.0" x2="241.4" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="241.4" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">8</text>
+<line x1="308.5" y1="420.0" x2="308.5" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="308.5" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">10</text>
+<line x1="430.4" y1="420.0" x2="430.4" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="430.4" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">15</text>
+<line x1="517.0" y1="420.0" x2="517.0" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="517.0" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">20</text>
+<line x1="638.9" y1="420.0" x2="638.9" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="638.9" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">30</text>
+<line x1="725.4" y1="420.0" x2="725.4" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="725.4" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">40</text>
+<line x1="847.4" y1="420.0" x2="847.4" y2="425.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="847.4" y="442.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">60</text>
+<line x1="100.0" y1="420.0" x2="847.4" y2="420.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="473.7" y="466.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">Direct proof time per helper (s, call wall time incl. Jasper start-up; log scale)</text>
+<rect x="129.7" y="366.0" width="26.7" height="54.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="143.0" y="360.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">15</text>
+<rect x="158.3" y="92.4" width="26.7" height="327.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="171.7" y="86.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">91</text>
+<rect x="187.0" y="286.8" width="26.7" height="133.2" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="200.3" y="280.8" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">37</text>
+<rect x="215.7" y="402.0" width="26.7" height="18.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="229.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">5</text>
+<rect x="244.3" y="409.2" width="26.7" height="10.8" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="257.7" y="403.2" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">3</text>
+<rect x="273.0" y="412.8" width="26.7" height="7.2" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="286.3" y="406.8" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">2</text>
+<rect x="330.3" y="416.4" width="26.7" height="3.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="343.7" y="410.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">1</text>
+<rect x="359.0" y="405.6" width="26.7" height="14.4" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="372.3" y="399.6" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">4</text>
+<rect x="387.7" y="402.0" width="26.7" height="18.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="401.0" y="396.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">5</text>
+<rect x="674.3" y="416.4" width="26.7" height="3.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="687.7" y="410.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">1</text>
+<rect x="731.7" y="416.4" width="26.7" height="3.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="745.0" y="410.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">1</text>
+<rect x="846.3" y="416.4" width="26.7" height="3.6" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="1"/>
+<text x="859.7" y="410.4" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#222222">1</text>
+<line x1="169.5" y1="95.4" x2="169.5" y2="420.0" stroke="#333333" stroke-width="1.6" stroke-linecap="butt" stroke-dasharray="4 4"/>
+<line x1="169.5" y1="157.9" x2="213.8" y2="157.9" stroke="#333333" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="219.8" y="162.9" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#222222">median 6.3 s</text>
+<line x1="847.4" y1="60.0" x2="847.4" y2="420.0" stroke="#B00020" stroke-width="2.4" stroke-linecap="butt" stroke-dasharray="9 5"/>
+<text x="839.4" y="74.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#B00020">60 s screen limit</text>
+<line x1="874.4" y1="399.0" x2="888.4" y2="413.0" stroke="#B00020" stroke-width="3.0" stroke-linecap="butt"/>
+<line x1="874.4" y1="413.0" x2="888.4" y2="399.0" stroke="#B00020" stroke-width="3.0" stroke-linecap="butt"/>
+<text x="839.4" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="end" font-weight="bold" fill="#B00020">1 of 170 undecided at 60 s (x)</text>
+<text x="839.4" y="166.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">3 refuted (counterexample, 6.0–6.2 s), 166 proved</text>
+<text x="839.4" y="188.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="end" font-weight="normal" fill="#555555">(direct proof on the full design, 47 runs, 8 engine jobs)</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520">
+<rect x="0" y="0" width="1000" height="520" fill="#ffffff"/>
+<defs><pattern id="h_8C8C8C_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#8C8C8C" stroke-width="3.2"/></pattern><pattern id="h_56B4E9_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#56B4E9" stroke-width="3.2"/></pattern><pattern id="h_E69F00_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#E69F00" stroke-width="3.2"/></pattern><pattern id="h_1F4E8C_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1F4E8C" stroke-width="3.2"/></pattern><pattern id="h_009E73_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#009E73" stroke-width="3.2"/></pattern><pattern id="h_777777_ffffff_45" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#777777" stroke-width="3.2"/></pattern></defs>
+<line x1="90.0" y1="430.0" x2="980.0" y2="430.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="430.0" x2="90.0" y2="430.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="435.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">0</text>
+<line x1="90.0" y1="370.0" x2="980.0" y2="370.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="370.0" x2="90.0" y2="370.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="375.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">3</text>
+<line x1="90.0" y1="310.0" x2="980.0" y2="310.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="310.0" x2="90.0" y2="310.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="315.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">6</text>
+<line x1="90.0" y1="250.0" x2="980.0" y2="250.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="250.0" x2="90.0" y2="250.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="255.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">9</text>
+<line x1="90.0" y1="190.0" x2="980.0" y2="190.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="190.0" x2="90.0" y2="190.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="195.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">12</text>
+<line x1="90.0" y1="130.0" x2="980.0" y2="130.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="130.0" x2="90.0" y2="130.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="135.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">15</text>
+<line x1="90.0" y1="70.0" x2="980.0" y2="70.0" stroke="#e3e3e3" stroke-width="1" stroke-linecap="butt"/>
+<line x1="85.0" y1="70.0" x2="90.0" y2="70.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="81.0" y="75.2" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="end" font-weight="normal" fill="#555555">18</text>
+<line x1="90.0" y1="430.0" x2="90.0" y2="70.0" stroke="#444444" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="34.0" y="250.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222" transform="rotate(-90 34.0 250.0)">Properties proved (of 18)</text>
+<rect x="129.0" y="250.0" width="46.0" height="180.0" rx="0" fill="#8C8C8C" stroke="#8C8C8C" stroke-width="2"/>
+<text x="152.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">9</text>
+<rect x="183.0" y="230.0" width="46.0" height="200.0" rx="0" fill="url(#h_8C8C8C_ffffff_45)" stroke="#8C8C8C" stroke-width="2"/>
+<text x="206.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">10</text>
+<text x="179.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">B0</text>
+<rect x="307.0" y="230.0" width="46.0" height="200.0" rx="0" fill="#56B4E9" stroke="#56B4E9" stroke-width="2"/>
+<text x="330.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">10</text>
+<rect x="361.0" y="230.0" width="46.0" height="200.0" rx="0" fill="url(#h_56B4E9_ffffff_45)" stroke="#56B4E9" stroke-width="2"/>
+<text x="384.0" y="222.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">10</text>
+<text x="357.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">BC</text>
+<rect x="485.0" y="150.0" width="46.0" height="280.0" rx="0" fill="#E69F00" stroke="#E69F00" stroke-width="2"/>
+<text x="508.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">14</text>
+<rect x="539.0" y="150.0" width="46.0" height="280.0" rx="0" fill="url(#h_E69F00_ffffff_45)" stroke="#E69F00" stroke-width="2"/>
+<text x="562.0" y="142.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">14</text>
+<text x="535.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">M1</text>
+<rect x="663.0" y="170.0" width="46.0" height="260.0" rx="0" fill="#1F4E8C" stroke="#1F4E8C" stroke-width="2"/>
+<text x="686.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">13</text>
+<rect x="717.0" y="130.0" width="46.0" height="300.0" rx="0" fill="url(#h_1F4E8C_ffffff_45)" stroke="#1F4E8C" stroke-width="2"/>
+<text x="740.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">15</text>
+<text x="713.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">BH (= M2)</text>
+<rect x="841.0" y="170.0" width="46.0" height="260.0" rx="0" fill="#009E73" stroke="#009E73" stroke-width="2"/>
+<text x="864.0" y="162.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">13</text>
+<rect x="895.0" y="130.0" width="46.0" height="300.0" rx="0" fill="url(#h_009E73_ffffff_45)" stroke="#009E73" stroke-width="2"/>
+<text x="918.0" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">15</text>
+<text x="891.0" y="458.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">M3</text>
+<line x1="90.0" y1="430.0" x2="980.0" y2="430.0" stroke="#444444" stroke-width="1.4" stroke-linecap="butt"/>
+<rect x="560.0" y="22.0" width="30.0" height="20.0" rx="0" fill="#777777" stroke="#777777" stroke-width="2"/>
+<text x="600.0" y="38.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">draw 1</text>
+<rect x="700.0" y="22.0" width="30.0" height="20.0" rx="0" fill="url(#h_777777_ffffff_45)" stroke="#777777" stroke-width="2"/>
+<text x="740.0" y="38.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="normal" fill="#222222">draw 2</text>
+<text x="90.0" y="496.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555">Cut 1 (rf_ram), 1,800 s per case, 9 cases x 2 properties (RD, PC).</text>
+</svg>

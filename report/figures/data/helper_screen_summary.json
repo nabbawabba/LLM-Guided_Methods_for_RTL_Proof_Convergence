@@ -1,0 +1,6 @@
+{
+  "source": "Stage AF result notes, section 1-2 and appendix; project result notes of 2026-12-02, section 4 (M2 table) (both in the project archive). Per-helper rows are in helper_screen_times.csv (transcribed from the appendix; rows of the earlier stage D use 2 engine jobs and are not pooled).",
+  "pooled_filter": {"jobs": "8"},
+  "screen_limit_s": 60,
+  "expected": {"screened": 170, "proved": 166, "refuted": 3, "pending": 1, "median_proved_s": 6.3, "global_cells": 47, "forks": 1}
+}

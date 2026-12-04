@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700">
+<rect x="0" y="0" width="1100" height="700" fill="#ffffff"/>
+<defs><marker id="a_333333" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333333"/></marker><marker id="a_B00020" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B00020"/></marker></defs>
+<rect x="20.0" y="20.0" width="510.0" height="580.0" rx="12" fill="#ffffff" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="275.0" y="54.0" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#222222">What the contract fixes</text>
+<rect x="570.0" y="20.0" width="510.0" height="580.0" rx="12" fill="#ffffff" stroke="#C8C8C8" stroke-width="1.5"/>
+<text x="825.0" y="54.0" font-family="Helvetica, Arial, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#222222">What a helper fixes</text>
+<rect x="45.0" y="78.0" width="460.0" height="64.0" rx="8" fill="#FBE3D3" stroke="#D55E00" stroke-width="2.4"/>
+<text x="275.0" y="105.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="275.0" dy="0.0">Cut model: rf_ram's read data o_rdata</tspan><tspan x="275.0" dy="20.0">becomes a free input</tspan></text>
+<line x1="275.0" y1="144.0" x2="275.0" y2="172.0" stroke="#333333" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#a_333333)"/>
+<rect x="45.0" y="174.0" width="460.0" height="108.0" rx="8" fill="#FDECEC" stroke="#B00020" stroke-width="2.4"/>
+<text x="275.0" y="213.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="275.0" dy="0.0">Counterexample found on the cut:</tspan><tspan x="275.0" dy="20.0">cpu reads x0, the free input returns 1 (x0 ≠ 0)</tspan><tspan x="275.0" dy="20.0">Spurious: the real rf_ram always returns 0 for x0</tspan></text>
+<line x1="275.0" y1="284.0" x2="275.0" y2="330.0" stroke="#333333" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#a_333333)"/>
+<text x="287.0" y="312.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555" font-style="italic">learn a contract</text>
+<rect x="45.0" y="332.0" width="460.0" height="84.0" rx="8" fill="#ffffff" stroke="#D55E00" stroke-width="3.2"/>
+<text x="275.0" y="369.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="275.0" dy="0.0">Contract: reading x0 returns 0</tspan><tspan x="275.0" dy="20.0">(proved on rf_ram, assumed on the cut)</tspan></text>
+<line x1="275.0" y1="418.0" x2="275.0" y2="446.0" stroke="#333333" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#a_333333)"/>
+<rect x="45.0" y="448.0" width="460.0" height="84.0" rx="8" fill="#EEF7EE" stroke="#2E7D32" stroke-width="2.4"/>
+<text x="275.0" y="485.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="275.0" dy="0.0">This counterexample is gone.</tspan><tspan x="275.0" dy="20.0">The property can still fail the induction step.</tspan></text>
+<text x="275.0" y="566.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">Removes behaviour the real module cannot produce.</text>
+<rect x="595.0" y="78.0" width="460.0" height="300.0" rx="6" fill="#FAFAFA" stroke="#888888" stroke-width="1.5"/>
+<text x="607.0" y="100.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="normal" fill="#555555">all states of the model</text>
+<ellipse cx="765" cy="258" rx="160" ry="104" fill="none" stroke="#E69F00" stroke-width="3" stroke-dasharray="10 6"/>
+<ellipse cx="760" cy="262" rx="112" ry="70" fill="#E3F2E3" stroke="#2E7D32" stroke-width="2"/>
+<text x="760.0" y="259.0" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222">reachable states</text>
+<text x="760.0" y="279.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">(property holds)</text>
+<text x="765.0" y="140.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#9A5B00">helper: counter is one-hot</text>
+<circle cx="980.0" cy="175.0" r="9" fill="#ffffff" stroke="#B00020" stroke-width="3"/>
+<text x="950.0" y="157.0" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" text-anchor="middle" font-weight="normal" fill="#222222">s: counter = 0110</text>
+<text x="966.0" y="207.0" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#555555">(two bits set)</text>
+<line x1="980.0" y1="215.0" x2="985.0" y2="306.0" stroke="#B00020" stroke-width="2.4" stroke-linecap="butt" marker-end="url(#a_B00020)"/>
+<text x="992.0" y="265.5" font-family="Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#B00020">one step</text>
+<line x1="977.0" y1="312.0" x2="993.0" y2="328.0" stroke="#B00020" stroke-width="3.0" stroke-linecap="butt"/>
+<line x1="977.0" y1="328.0" x2="993.0" y2="312.0" stroke="#B00020" stroke-width="3.0" stroke-linecap="butt"/>
+<text x="969.0" y="348.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#B00020">property fails</text>
+<rect x="595.0" y="400.0" width="460.0" height="64.0" rx="8" fill="#FDECEC" stroke="#B00020" stroke-width="2.4"/>
+<text x="825.0" y="427.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="825.0" dy="0.0">Induction step fails from s,</tspan><tspan x="825.0" dy="20.0">although s is never reached.</tspan></text>
+<line x1="825.0" y1="466.0" x2="825.0" y2="494.0" stroke="#333333" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#a_333333)"/>
+<rect x="595.0" y="496.0" width="460.0" height="64.0" rx="8" fill="#EEF7EE" stroke="#2E7D32" stroke-width="2.4"/>
+<text x="825.0" y="523.6" font-family="Helvetica, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="normal" fill="#222222"><tspan x="825.0" dy="0.0">Helper 'counter is one-hot' (proved) excludes s:</tspan><tspan x="825.0" dy="20.0">the induction step can close.</tspan></text>
+<text x="825.0" y="584.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">Removes states the CPU itself never reaches.</text>
+<text x="550.0" y="640.0" font-family="Helvetica, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#222222">Contract only (BC): 10 / 10 properties proved, B0: 9 / 10.   Contract + helpers (M1): 14 / 14.</text>
+<text x="550.0" y="672.0" font-family="Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="normal" fill="#555555">(of 18, Cut 1, 1,800 s, draw 1 / draw 2)</text>
+</svg>
