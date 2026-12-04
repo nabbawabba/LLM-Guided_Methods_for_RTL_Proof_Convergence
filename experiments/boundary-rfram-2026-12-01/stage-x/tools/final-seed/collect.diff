@@ -1,0 +1,51 @@
+--- lfs_w8.collect
++++ lfs_seed.seeded_collect
+@@ -1,5 +1,5 @@
+-def collect(d, cell, ws):
+-    """The mapping: included C and H (each re-derived), everything excluded with its reason."""
++def seeded_collect(d, cell, ws):
++    """lfs_w8.collect with the loop's seed contracts (round 0) included first; see the module docstring."""
+     native, h, sg = d.native, d.h, d.sg
+     loop = json.loads((cell / "loop" / "loop.json").read_bytes())
+     job = Path(loop["job"])
+@@ -13,6 +13,20 @@
+     if not consumers:
+         raise Refused("cell", "no consumer was run")
+     excluded, contracts, providers = [], [], []
++
++    # --- seed contracts (the only addition): each seed provider phase re-derived through the native seed binding ---
++    seed = loop.get("seed") or {}
++    for i, phase in enumerate(seed.get("providers") or [], 1):
++        try:
++            certified = native.load_certified(job, [phase], boundary, ws, require_gate=True, seed_phases=[phase])
++        except (native.Refused, OSError, ValueError, KeyError) as exc:
++            excluded.append({"kind": "seed_provider", "round": 0, "batch": i, "phase": phase, "reason": str(exc)})
++            continue
++        for c in certified:
++            if c.get("origin") != "seed" or any(x["assume"] == c["assume"] for x in contracts):
++                raise Refused("contracts", f"{c['assume']} is not a distinct seed contract")
++            contracts.append(dict(c, round=0))
++        providers.append(phase)
+ 
+     for k, entry in enumerate(rounds, 1):
+         phase = entry.get("provider")
+@@ -113,13 +127,16 @@
+         "port_map": ports, "transfer": transfer,
+         "contracts": [{k: c.get(k) for k in ("round", "name", "assume", "shape", "expression",
+                                              "consumer_expression", "provider_phase", "provider_run_id",
+-                                             "gate_phase", "gate_run_id", "local_parameters")} for c in contracts],
++                                             "gate_phase", "gate_run_id", "local_parameters", "origin",
++                                             "seed_source_cell", "seed_source_id", "seed_source_round",
++                                             "seed_text_sha256", "seed_sha256")} for c in contracts],
+         "local_helpers": [{k: x.get(k) for k in ("round", "candidate_id", "assume", "expression", "proof_phase",
+                                                  "proof_run_id", "consumer_phase", "contracts_used",
+                                                  "names_in_cut_instance")} for x in helpers],
+         "excluded": excluded, "assumptions": assumptions,
+-        "basis": {"contracts": "frozen load_certified (gate-bound provider re-derivation) + transfer_check over "
+-                               "the last consumer's connected module/parameter/clock readbacks",
++        "basis": {"contracts": "frozen load_certified (gate-bound provider re-derivation; seed contracts, round 0: "
++                               "seed-bound provider re-derivation in this job's own provider scope) + transfer_check "
++                               "over the last consumer's connected module/parameter/clock readbacks",
+                   "local_helpers": "frozen load_local re-derivation (proved_local in a valid-cut consumer) with "
+                                    "every contract it used included here; connected traces are consumer traces"},
+     }

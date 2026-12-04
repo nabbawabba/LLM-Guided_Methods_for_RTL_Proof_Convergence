@@ -1,0 +1,160 @@
+{
+ "sets": [
+  {
+   "set_id": "add-3",
+   "state": "written",
+   "limit_s": 1316,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 458.1,
+   "script_sha256": "d281a009b403534e"
+  },
+  {
+   "set_id": "xori-4",
+   "state": "written",
+   "limit_s": 1341,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 433.9,
+   "script_sha256": "ede70ec33039f194"
+  },
+  {
+   "set_id": "srai-2",
+   "state": "written",
+   "limit_s": 1343,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 431.2,
+   "script_sha256": "f4011972baba643f"
+  },
+  {
+   "set_id": "sw-1",
+   "state": "written",
+   "limit_s": 1281,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 493.4,
+   "script_sha256": "689ad7a399fdb103"
+  },
+  {
+   "set_id": "sb-1",
+   "state": "written",
+   "limit_s": 1345,
+   "helpers": 2,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-4 +24 pass",
+   "crosscheck": "no stored seeded BC final for this case and source",
+   "offset_s": 429.2,
+   "script_sha256": "ef6efdecf9676555"
+  },
+  {
+   "set_id": "sb-2",
+   "state": "written",
+   "limit_s": 1512,
+   "helpers": 2,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-4 +24 pass",
+   "crosscheck": "no stored seeded BC final for this case and source",
+   "offset_s": 262.0,
+   "script_sha256": "5ce6c8f6faa24827"
+  },
+  {
+   "set_id": "slt-1",
+   "state": "written",
+   "limit_s": 1363,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-8 +24 pass",
+   "crosscheck": "no stored seeded BC final for this case and source",
+   "offset_s": 411.9,
+   "script_sha256": "1c3a8c5419cc6a8a"
+  },
+  {
+   "set_id": "xori-1",
+   "state": "written",
+   "limit_s": 1341,
+   "helpers": 2,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 433.1,
+   "script_sha256": "c68ca21ebd38359b"
+  }
+ ],
+ "excluded": [
+  {
+   "set_id": "add-1",
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "add-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "xori-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "srai-1",
+   "reason": "EXCLUDED: helper(s) civ_ih_2 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "sw-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "sw-3",
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "andi-1",
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "andi-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "slt-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_1 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "jalr-1",
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "jalr-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "bge-1",
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "bge-2",
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)"
+  },
+  {
+   "set_id": "xori-3",
+   "reason": "excluded in Stage AA: M2-con cell technically invalid (ssh transport failure 229 s after dispatch; Stage P amendment 2026-12-02 02:56). Its cut final has server-side times but is informational only; the pair is not compared. Repeated in Stage P as xori-4, which is included."
+  }
+ ],
+ "n_sets": 8,
+ "n_excluded": 14
+}

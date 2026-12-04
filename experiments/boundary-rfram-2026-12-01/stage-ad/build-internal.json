@@ -1,0 +1,200 @@
+{
+ "sets": [
+  {
+   "set_id": "add-1",
+   "state": "written",
+   "limit_s": 1281,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 494.0,
+   "script_sha256": "028a8a5a8b9b1000"
+  },
+  {
+   "set_id": "add-2",
+   "state": "written",
+   "limit_s": 1354,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-8 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 420.9,
+   "script_sha256": "73542a622197bfa0"
+  },
+  {
+   "set_id": "xori-2",
+   "state": "written",
+   "limit_s": 1259,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 515.2,
+   "script_sha256": "4beb7d5840e21de1"
+  },
+  {
+   "set_id": "srai-1",
+   "state": "written",
+   "limit_s": 1376,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-8 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 398.8,
+   "script_sha256": "95b6bf91a2b2939e"
+  },
+  {
+   "set_id": "sw-2",
+   "state": "written",
+   "limit_s": 1167,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 607.8,
+   "script_sha256": "d8c842d0973b3fca"
+  },
+  {
+   "set_id": "sw-3",
+   "state": "written",
+   "limit_s": 1273,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 501.0,
+   "script_sha256": "f038e841dfc2c3e2"
+  },
+  {
+   "set_id": "andi-1",
+   "state": "written",
+   "limit_s": 1333,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 441.5,
+   "script_sha256": "dbfbcc691cc15c8f"
+  },
+  {
+   "set_id": "andi-2",
+   "state": "written",
+   "limit_s": 1275,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 499.8,
+   "script_sha256": "34b93e83b7e628ba"
+  },
+  {
+   "set_id": "slt-2",
+   "state": "written",
+   "limit_s": 1463,
+   "helpers": 2,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "no stored seeded BC final for this case and source",
+   "offset_s": 311.3,
+   "script_sha256": "ff753ec16b8fce9c"
+  },
+  {
+   "set_id": "jalr-1",
+   "state": "written",
+   "limit_s": 1357,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-6 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 417.5,
+   "script_sha256": "2f72916cfa938fdf"
+  },
+  {
+   "set_id": "jalr-2",
+   "state": "written",
+   "limit_s": 1278,
+   "helpers": 4,
+   "seeds": 10,
+   "seed_source": "bge",
+   "diff": "-8 +24 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 496.5,
+   "script_sha256": "deff9e687fb75ee4"
+  },
+  {
+   "set_id": "bge-1",
+   "state": "written",
+   "limit_s": 1344,
+   "helpers": 4,
+   "seeds": 13,
+   "seed_source": "add",
+   "diff": "-6 +30 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 430.8,
+   "script_sha256": "1f6266ad78d7de87"
+  },
+  {
+   "set_id": "bge-2",
+   "state": "written",
+   "limit_s": 1274,
+   "helpers": 4,
+   "seeds": 13,
+   "seed_source": "add",
+   "diff": "-6 +30 pass",
+   "crosscheck": "identical except load and limit lines",
+   "offset_s": 500.9,
+   "script_sha256": "8ec1e7464e9fcf19"
+  }
+ ],
+ "excluded": [
+  {
+   "set_id": "add-3",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "xori-4",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "srai-2",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "sw-1",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "sb-1",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "sb-2",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "slt-1",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "xori-1",
+   "reason": "primary-group set (no helper names rf_ram_if internals)"
+  },
+  {
+   "set_id": "xori-3",
+   "reason": "excluded in Stage AA: M2-con cell technically invalid (ssh transport failure 229 s after dispatch; Stage P amendment 2026-12-02 02:56). Its cut final has server-side times but is informational only; the pair is not compared. Repeated in Stage P as xori-4, which is included."
+  }
+ ],
+ "n_sets": 13,
+ "n_excluded": 9
+}

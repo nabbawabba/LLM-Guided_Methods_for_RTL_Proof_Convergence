@@ -1,0 +1,91 @@
+{
+ "aa_inventory": "<site-root>/artifacts/boundary-rfram-20261201/stage-aa/inventory.json",
+ "aa_inventory_sha256": "84636faa2f493b2e4a3f690bf176e00fc88613d5354ded8c33ae3686c22814b4",
+ "excluded": [
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "add-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "add-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "xori-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_2 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "srai-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "sw-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "sw-3"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "andi-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "andi-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_1 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "slt-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "jalr-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "jalr-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "bge-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "bge-2"
+  },
+  {
+   "reason": "excluded in Stage AA: M2-con cell technically invalid (ssh transport failure 229 s after dispatch; Stage P amendment 2026-12-02 02:56). Its cut final has server-side times but is informational only; the pair is not compared. Repeated in Stage P as xori-4, which is included.",
+   "set_id": "xori-3"
+  }
+ ],
+ "order": [
+  "add-3",
+  "xori-4",
+  "srai-2",
+  "sw-1",
+  "sb-1",
+  "sb-2",
+  "slt-1",
+  "xori-1"
+ ],
+ "run_worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5",
+ "schema": "stage-ad-inventory-1",
+ "seed_files": {
+  "add": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/seeds/rx-bc-add-rcasf-n10-1.json",
+  "bge": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/seeds/rx-bc-bge-rcasf-n10-1.json"
+ },
+ "sets": [
+  "add-3",
+  "xori-4",
+  "srai-2",
+  "sw-1",
+  "sb-1",
+  "sb-2",
+  "slt-1",
+  "xori-1"
+ ],
+ "t2run": "<site-root>/artifacts/boundary-rfram-20261201/stage-aa/tools/t2run.sh",
+ "t2run_sha256": "95ebb2d1f6cfbf5f8fa2a84936ae79dcc21d5fc67a37365e19f162e850c4d18a",
+ "tool_sha256": "b174acb0d3cd8e93c45fbabe733415d5aa1bbfae1375eed92fad50a26ed80246"
+}

@@ -1,0 +1,2 @@
+[{"name": "C2a", "grammar": "OUT-OF-GRAMMAR ($past depth 3)", "local": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || $past(i_rst, 3) || ($past(i_rreg0, 2) != 6'h00) || (($past(i_rreg0, 3) != 6'h00) && !($past(i_rreq, 3) && !$past(i_wreq, 3))) || !o_rdata0"},
+ {"name": "C2b", "grammar": "OUT-OF-GRAMMAR ($past depth 2)", "local": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || $past(i_rreq, 2) || $past(i_wreq, 2) || ($past(i_rreg1, 1) != 6'h00) || ($past(i_rreg1, 2) != 6'h00) || !o_rdata1"}]

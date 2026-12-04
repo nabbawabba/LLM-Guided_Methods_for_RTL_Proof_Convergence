@@ -1,0 +1,1 @@
+[{"name": "C1x", "grammar": "OUT-OF-GRAMMAR ($past depth 2)", "local": "i_rst || !o_ready || i_wreq || ($past(i_rreq, 2) && !$past(i_rst, 1) && !$past(i_rst, 2))"}]

@@ -1,0 +1,1 @@
+[{"name": "C3", "grammar": "single_cycle", "local": "!i_wreq || o_ready"}]

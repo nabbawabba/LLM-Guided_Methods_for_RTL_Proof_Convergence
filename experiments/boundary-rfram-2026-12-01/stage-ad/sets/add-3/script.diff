@@ -1,0 +1,35 @@
+--- <site-root>/artifacts/boundary-rfram-20261201/stage-p/finals-m2c/rp-c-add-3-cut-1316s/cut/script.tcl
++++ stage-ad/sets/add-3/script.tcl
+@@ -11,3 +11,3 @@
+-set civ_inst {wrapper.uut.rf_ram}
+-set civ_ports {i_clk i_waddr i_wdata i_wen i_raddr i_ren o_rdata}
+-set civ_outputs {o_rdata}
++set civ_inst {wrapper.uut.rf_ram_if}
++set civ_ports {i_clk i_rst i_wreq i_rreq o_ready i_wreg0 i_wreg1 i_wen0 i_wen1 i_wdata0 i_wdata1 i_rreg0 i_rreg1 o_rdata0 o_rdata1 o_waddr o_wdata o_wen o_raddr o_ren i_rdata}
++set civ_outputs {o_ready o_rdata0 o_rdata1 o_waddr o_wdata o_wen o_raddr o_ren}
+@@ -57,2 +57,20 @@
+-assume -name civ_hc_c1_878e83232fad {((wrapper.uut.rf_ram.i_raddr >> 4) == 10'h000) |=> (wrapper.uut.rf_ram.o_rdata == 2'h0)}
+-civ::emit [dict create event h_contract name civ_hc_c1_878e83232fad]
++assume -name civ_hc_seed_c1_aca03d3a9ea3 {(wrapper.uut.rf_ram_if.i_rst == 1'b1) |=> (wrapper.uut.rf_ram_if.o_ready == wrapper.uut.rf_ram_if.i_wreq)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_aca03d3a9ea3]
++assume -name civ_hc_seed_c1_9e2c394fb6a4 {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || (wrapper.uut.rf_ram_if.o_ready == (wrapper.uut.rf_ram_if.i_wreq | ($past(wrapper.uut.rf_ram_if.i_rreq, 2) & ~$past(wrapper.uut.rf_ram_if.i_rst, 2))))}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_9e2c394fb6a4]
++assume -name civ_hc_seed_c2_a185660a316c {wrapper.uut.rf_ram_if.i_rst || ($past(wrapper.uut.rf_ram_if.i_rst, 2) == 1'b0) || (wrapper.uut.rf_ram_if.o_ready == wrapper.uut.rf_ram_if.i_wreq)}
++civ::emit [dict create event h_contract name civ_hc_seed_c2_a185660a316c]
++assume -name civ_hc_seed_c1_bc70886f308c {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2)) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_bc70886f308c]
++assume -name civ_hc_seed_c1_3ebfbcb56bed {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2)) || (wrapper.uut.rf_ram_if.o_rdata1 == (wrapper.uut.rf_ram_if.i_rdata & 2'b01))}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_3ebfbcb56bed]
++assume -name civ_hc_seed_c1_0d00e9a73f03 {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) && $past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 2)) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_0d00e9a73f03]
++assume -name civ_hc_seed_c1_a64975be9c5a {(wrapper.uut.rf_ram_if.i_wreq == 1'b0) || (wrapper.uut.rf_ram_if.o_ready == 1'b1)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_a64975be9c5a]
++assume -name civ_hc_seed_c1_90810d986bf2 {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 3) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_90810d986bf2]
++assume -name civ_hc_seed_c1_5fad2da6c332 {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 1) || !$past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 2) || (wrapper.uut.rf_ram_if.o_rdata1 == 1'b0)}
++civ::emit [dict create event h_contract name civ_hc_seed_c1_5fad2da6c332]
++assume -name civ_hc_seed_c2_326f455791a9 {wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) && $past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 1)) || (wrapper.uut.rf_ram_if.o_rdata1 == 1'b0)}
++civ::emit [dict create event h_contract name civ_hc_seed_c2_326f455791a9]
+@@ -91 +109 @@
+-set civ_interface {wrapper.uut.rf_ram.i_waddr wrapper.uut.rf_ram.i_wdata wrapper.uut.rf_ram.i_wen wrapper.uut.rf_ram.i_raddr wrapper.uut.rf_ram.i_ren wrapper.uut.rf_ram.o_rdata}
++set civ_interface {wrapper.uut.rf_ram_if.i_rst wrapper.uut.rf_ram_if.i_wreq wrapper.uut.rf_ram_if.i_rreq wrapper.uut.rf_ram_if.o_ready wrapper.uut.rf_ram_if.i_wreg0 wrapper.uut.rf_ram_if.i_wreg1 wrapper.uut.rf_ram_if.i_wen0 wrapper.uut.rf_ram_if.i_wen1 wrapper.uut.rf_ram_if.i_wdata0 wrapper.uut.rf_ram_if.i_wdata1 wrapper.uut.rf_ram_if.i_rreg0 wrapper.uut.rf_ram_if.i_rreg1 wrapper.uut.rf_ram_if.o_rdata0 wrapper.uut.rf_ram_if.o_rdata1 wrapper.uut.rf_ram_if.o_waddr wrapper.uut.rf_ram_if.o_wdata wrapper.uut.rf_ram_if.o_wen wrapper.uut.rf_ram_if.o_raddr wrapper.uut.rf_ram_if.o_ren wrapper.uut.rf_ram_if.i_rdata}

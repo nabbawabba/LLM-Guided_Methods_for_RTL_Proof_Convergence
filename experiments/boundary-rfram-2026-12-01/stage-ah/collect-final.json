@@ -1,0 +1,2093 @@
+{
+ "calls": [
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_12960b3abf17"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T08:57:04Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "14.56 14.64 12.93",
+    "load_start": "6.79 7.14 6.72",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:35:10Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:35:09Z ahcall ah-add-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-1/p4/script.tcl limit=1307 watchdog=1427 host=eda-4.EECS.Berkeley.EDU load=6.79 gate=0",
+   "limit_s": 1307,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083510Z-stage-ah-ah-add-1-p4-420cc586814c",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "undetermined",
+    "RD": "proven"
+   },
+   "set_id": "add-1",
+   "started": "2026-12-03T08:35:10Z eda-4.EECS.Berkeley.EDU 6.79 7.14 6.72",
+   "state": "ended",
+   "tag": "ah-add-1-p4",
+   "time_meta": {
+    "completed_s": 1309.11,
+    "ipf036_t": 1796286912.877073,
+    "run_dir": "<site-root>/artifacts/runs/20261203T083510Z-stage-ah-ah-add-1-p4-420cc586814c"
+   },
+   "times": {
+    "PC": {
+     "s": null,
+     "status": "pending"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 7.37,
+     "s": 7.53,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T08:53:55Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "10.02 12.45 10.78",
+    "load_start": "6.09 6.26 4.76",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:35:34Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:35:33Z ahcall ah-add-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-1/p5/script.tcl limit=1307 watchdog=1427 host=eda-3.EECS.Berkeley.EDU load=6.09 gate=1",
+   "limit_s": 1307,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083534Z-stage-ah-ah-add-1-p5-f10f98d3ac78",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "add-1",
+   "started": "2026-12-03T08:35:34Z eda-3.EECS.Berkeley.EDU 6.09 6.26 4.76",
+   "state": "ended",
+   "tag": "ah-add-1-p5",
+   "time_meta": {
+    "completed_s": 1094.41,
+    "ipf036_t": 1796286937.0588784,
+    "run_dir": "<site-root>/artifacts/runs/20261203T083534Z-stage-ah-ah-add-1-p5-f10f98d3ac78"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 299.1,
+     "s": 1093.9,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 11.14,
+     "s": 11.54,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_d6ad6d2ef426",
+    "civ_hc_c2_a3491151f532"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T08:55:01Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "18.53 17.39 14.76",
+    "load_start": "6.75 8.21 8.17",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:35:59Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:35:57Z ahcall ah-add-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-2/p4/script.tcl limit=1356 watchdog=1476 host=eda-2.EECS.Berkeley.EDU load=6.75 gate=2",
+   "limit_s": 1356,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083559Z-stage-ah-ah-add-2-p4-e5a59669977a",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "add-2",
+   "started": "2026-12-03T08:35:59Z eda-2.EECS.Berkeley.EDU 6.75 8.21 8.17",
+   "state": "ended",
+   "tag": "ah-add-2-p4",
+   "time_meta": {
+    "completed_s": 1136.37,
+    "ipf036_t": 1796286961.6950727,
+    "run_dir": "<site-root>/artifacts/runs/20261203T083559Z-stage-ah-ah-add-2-p4-e5a59669977a"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 339.77,
+     "s": 1135.87,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 5.62,
+     "s": 6.02,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:12:40Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "11.97 13.39 12.69",
+    "load_start": "8.78 12.11 10.69",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:54:05Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:54:04Z ahcall ah-add-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-2/p5/script.tcl limit=1356 watchdog=1476 host=eda-3.EECS.Berkeley.EDU load=8.78 gate=3",
+   "limit_s": 1356,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T085405Z-stage-ah-ah-add-2-p5-975e3a3bbbf5",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "add-2",
+   "started": "2026-12-03T08:54:05Z eda-3.EECS.Berkeley.EDU 8.78 12.11 10.69",
+   "state": "ended",
+   "tag": "ah-add-2-p5",
+   "time_meta": {
+    "completed_s": 1109.63,
+    "ipf036_t": 1796288047.8382745,
+    "run_dir": "<site-root>/artifacts/runs/20261203T085405Z-stage-ah-ah-add-2-p5-975e3a3bbbf5"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 312.87,
+     "s": 1107.62,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 4.27,
+     "s": 4.52,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_878e83232fad"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:14:21Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "15.74 16.29 15.12",
+    "load_start": "13.06 12.00 11.64",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:55:34Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:55:33Z ahcall ah-add-3-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-3/p4/script.tcl limit=1318 watchdog=1438 host=eda-1.EECS.Berkeley.EDU load=13.16 gate=3",
+   "limit_s": 1318,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T085534Z-stage-ah-ah-add-3-p4-db585ea344e3",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "add-3",
+   "started": "2026-12-03T08:55:34Z eda-1.EECS.Berkeley.EDU 13.06 12.00 11.64",
+   "state": "ended",
+   "tag": "ah-add-3-p4",
+   "time_meta": {
+    "completed_s": 1120.78,
+    "ipf036_t": 1796288137.32731,
+    "run_dir": "<site-root>/artifacts/runs/20261203T085534Z-stage-ah-ah-add-3-p4-db585ea344e3"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 325.16,
+     "s": 1119.77,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 26.62,
+     "s": 26.59,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:15:31Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "15.87 15.70 14.83",
+    "load_start": "11.46 13.88 12.72",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:57:35Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:57:34Z ahcall ah-add-3-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/add-3/p5/script.tcl limit=1318 watchdog=1438 host=eda-4.EECS.Berkeley.EDU load=11.46 gate=3",
+   "limit_s": 1318,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T085735Z-stage-ah-ah-add-3-p5-0c24915eb473",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "add-3",
+   "started": "2026-12-03T08:57:35Z eda-4.EECS.Berkeley.EDU 11.46 13.88 12.72",
+   "state": "ended",
+   "tag": "ah-add-3-p5",
+   "time_meta": {
+    "completed_s": 1069.19,
+    "ipf036_t": 1796288258.3238325,
+    "run_dir": "<site-root>/artifacts/runs/20261203T085735Z-stage-ah-ah-add-3-p5-0c24915eb473"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 273.61,
+     "s": 1067.18,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 10.26,
+     "s": 10.61,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_12960b3abf17"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:29:03Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "16.16 16.79 14.87",
+    "load_start": "7.03 8.63 10.96",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:12:52Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:12:51Z ahcall ah-xori-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/xori-2/p4/script.tcl limit=1262 watchdog=1382 host=eda-2.EECS.Berkeley.EDU load=7.03 gate=3",
+   "limit_s": 1262,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T091252Z-stage-ah-ah-xori-2-p4-c28f850c7098",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "xori-2",
+   "started": "2026-12-03T09:12:52Z eda-2.EECS.Berkeley.EDU 7.03 8.63 10.96",
+   "state": "ended",
+   "tag": "ah-xori-2-p4",
+   "time_meta": {
+    "completed_s": 964.61,
+    "ipf036_t": 1796289175.2551458,
+    "run_dir": "<site-root>/artifacts/runs/20261203T091252Z-stage-ah-ah-xori-2-p4-c28f850c7098"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom3",
+     "engine_local": 154.3,
+     "s": 962.6,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 6.23,
+     "s": 6.53,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:31:29Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "16.61 16.22 14.30",
+    "load_start": "4.97 10.16 11.59",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:14:53Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:14:52Z ahcall ah-xori-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/xori-2/p5/script.tcl limit=1262 watchdog=1382 host=eda-3.EECS.Berkeley.EDU load=5.05 gate=2",
+   "limit_s": 1262,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T091453Z-stage-ah-ah-xori-2-p5-ec6ced8a9a1e",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "xori-2",
+   "started": "2026-12-03T09:14:53Z eda-3.EECS.Berkeley.EDU 4.97 10.16 11.59",
+   "state": "ended",
+   "tag": "ah-xori-2-p5",
+   "time_meta": {
+    "completed_s": 989.43,
+    "ipf036_t": 1796289296.2387369,
+    "run_dir": "<site-root>/artifacts/runs/20261203T091453Z-stage-ah-ah-xori-2-p5-ec6ced8a9a1e"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom3",
+     "engine_local": 173.75,
+     "s": 987.91,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 23.54,
+     "s": 24.08,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_28dc6700065b"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:32:45Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "17.96 18.76 17.68",
+    "load_start": "9.47 14.02 14.41",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:15:51Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:15:50Z ahcall ah-xori-4-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/xori-4/p4/script.tcl limit=1343 watchdog=1463 host=eda-1.EECS.Berkeley.EDU load=9.47 gate=2",
+   "limit_s": 1343,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T091551Z-stage-ah-ah-xori-4-p4-cf2745fe4f9f",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "xori-4",
+   "started": "2026-12-03T09:15:51Z eda-1.EECS.Berkeley.EDU 9.47 14.02 14.41",
+   "state": "ended",
+   "tag": "ah-xori-4-p4",
+   "time_meta": {
+    "completed_s": 1007.56,
+    "ipf036_t": 1796289353.950425,
+    "run_dir": "<site-root>/artifacts/runs/20261203T091551Z-stage-ah-ah-xori-4-p4-cf2745fe4f9f"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 212.1,
+     "s": 1007.05,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 6.61,
+     "s": 7.03,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:46:23Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "19.27 23.84 20.42",
+    "load_start": "8.98 9.52 11.38",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:29:36Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:29:35Z ahcall ah-xori-4-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/xori-4/p5/script.tcl limit=1343 watchdog=1463 host=eda-4.EECS.Berkeley.EDU load=8.98 gate=4",
+   "limit_s": 1343,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T092936Z-stage-ah-ah-xori-4-p5-623864adc98b",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "xori-4",
+   "started": "2026-12-03T09:29:36Z eda-4.EECS.Berkeley.EDU 8.98 9.52 11.38",
+   "state": "ended",
+   "tag": "ah-xori-4-p5",
+   "time_meta": {
+    "completed_s": 1001.78,
+    "ipf036_t": 1796290178.8738217,
+    "run_dir": "<site-root>/artifacts/runs/20261203T092936Z-stage-ah-ah-xori-4-p5-623864adc98b"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 206.71,
+     "s": 1000.27,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 6.53,
+     "s": 6.52,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_f769b133fe1c",
+    "civ_hc_c2_3133e276d7b0"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:54:50Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "17.89 22.19 20.42",
+    "load_start": "8.70 13.24 13.82",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:31:43Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:31:42Z ahcall ah-srai-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/srai-1/p4/script.tcl limit=1379 watchdog=1499 host=eda-2.EECS.Berkeley.EDU load=8.70 gate=4",
+   "limit_s": 1379,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T093143Z-stage-ah-ah-srai-1-p4-8bdd0ea596fd",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "undetermined",
+    "RD": "proven"
+   },
+   "set_id": "srai-1",
+   "started": "2026-12-03T09:31:43Z eda-2.EECS.Berkeley.EDU 8.70 13.24 13.82",
+   "state": "ended",
+   "tag": "ah-srai-1-p4",
+   "time_meta": {
+    "completed_s": 1380.38,
+    "ipf036_t": 1796290306.0968595,
+    "run_dir": "<site-root>/artifacts/runs/20261203T093143Z-stage-ah-ah-srai-1-p4-8bdd0ea596fd"
+   },
+   "times": {
+    "PC": {
+     "s": null,
+     "status": "pending"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 199.05,
+     "s": 625.47,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:56:21Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "17.11 20.61 21.51",
+    "load_start": "11.82 14.33 13.81",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:33:14Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:33:13Z ahcall ah-srai-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/srai-1/p5/script.tcl limit=1379 watchdog=1499 host=eda-3.EECS.Berkeley.EDU load=11.82 gate=4",
+   "limit_s": 1379,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T093314Z-stage-ah-ah-srai-1-p5-fa5e845c59de",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "undetermined",
+    "RD": "proven"
+   },
+   "set_id": "srai-1",
+   "started": "2026-12-03T09:33:14Z eda-3.EECS.Berkeley.EDU 11.82 14.33 13.81",
+   "state": "ended",
+   "tag": "ah-srai-1-p5",
+   "time_meta": {
+    "completed_s": 1380.59,
+    "ipf036_t": 1796290397.619575,
+    "run_dir": "<site-root>/artifacts/runs/20261203T093314Z-stage-ah-ah-srai-1-p5-fa5e845c59de"
+   },
+   "times": {
+    "PC": {
+     "s": null,
+     "status": "pending"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 173.27,
+     "s": 599.62,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_28dc6700065b"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:02:41Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "13.84 17.35 17.00",
+    "load_start": "9.09 10.99 14.18",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:46:45Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:46:44Z ahcall ah-srai-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/srai-2/p4/script.tcl limit=1346 watchdog=1466 host=eda-1.EECS.Berkeley.EDU load=9.09 gate=4",
+   "limit_s": 1346,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T094645Z-stage-ah-ah-srai-2-p4-383f686ec64f",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "srai-2",
+   "started": "2026-12-03T09:46:45Z eda-1.EECS.Berkeley.EDU 9.09 10.99 14.18",
+   "state": "ended",
+   "tag": "ah-srai-2-p4",
+   "time_meta": {
+    "completed_s": 949.86,
+    "ipf036_t": 1796291208.0214407,
+    "run_dir": "<site-root>/artifacts/runs/20261203T094645Z-stage-ah-ah-srai-2-p4-383f686ec64f"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom6",
+     "engine_local": 248.88,
+     "s": 947.86,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 175.31,
+     "s": 175.64,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:16:57Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "31.47 31.31 26.00",
+    "load_start": "11.50 13.18 16.26",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:55:12Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:55:11Z ahcall ah-srai-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/srai-2/p5/script.tcl limit=1346 watchdog=1466 host=eda-4.EECS.Berkeley.EDU load=11.50 gate=5",
+   "limit_s": 1346,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T095512Z-stage-ah-ah-srai-2-p5-625620f7e10c",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "srai-2",
+   "started": "2026-12-03T09:55:12Z eda-4.EECS.Berkeley.EDU 11.50 13.18 16.26",
+   "state": "ended",
+   "tag": "ah-srai-2-p5",
+   "time_meta": {
+    "completed_s": 1299.59,
+    "ipf036_t": 1796291714.7966423,
+    "run_dir": "<site-root>/artifacts/runs/20261203T095512Z-stage-ah-ah-srai-2-p5-625620f7e10c"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom3",
+     "engine_local": 324.77,
+     "s": 1297.57,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 211.03,
+     "s": 211.12,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_7d7d20513e2c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:57:30Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "14.94 18.53 19.26",
+    "load_start": "11.52 18.62 19.32",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:56:40Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:56:39Z ahcall ah-sw-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-1/p4/script.tcl limit=1332 watchdog=1452 host=eda-2.EECS.Berkeley.EDU load=11.52 gate=3",
+   "limit_s": 1332,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T095640Z-stage-ah-ah-sw-1-p4-36869f442f26",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-1",
+   "started": "2026-12-03T09:56:40Z eda-2.EECS.Berkeley.EDU 11.52 18.62 19.32",
+   "state": "ended",
+   "tag": "ah-sw-1-p4",
+   "time_meta": {
+    "completed_s": 43.16,
+    "ipf036_t": 1796291803.200255,
+    "run_dir": "<site-root>/artifacts/runs/20261203T095640Z-stage-ah-ah-sw-1-p4-36869f442f26"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 42.75,
+     "s": 43.16,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 12.49,
+     "s": 35.12,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:58:23Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "13.43 17.87 20.37",
+    "load_start": "13.79 18.65 20.74",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:57:37Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:57:36Z ahcall ah-sw-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-1/p5/script.tcl limit=1332 watchdog=1452 host=eda-3.EECS.Berkeley.EDU load=13.79 gate=4",
+   "limit_s": 1332,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T095737Z-stage-ah-ah-sw-1-p5-5c0daa27994d",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-1",
+   "started": "2026-12-03T09:57:37Z eda-3.EECS.Berkeley.EDU 13.79 18.65 20.74",
+   "state": "ended",
+   "tag": "ah-sw-1-p5",
+   "time_meta": {
+    "completed_s": 40.15,
+    "ipf036_t": 1796291860.1391706,
+    "run_dir": "<site-root>/artifacts/runs/20261203T095737Z-stage-ah-ah-sw-1-p5-5c0daa27994d"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 39.3,
+     "s": 39.65,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 13.45,
+     "s": 36.13,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_1481b0200b3f"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T08:34:15Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "10.15 7.66 6.86",
+    "load_start": "6.36 6.67 6.51",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:33:38Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:33:37Z ahcall ah-sw-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-2/p4/script.tcl limit=1169 watchdog=1289 host=eda-4.EECS.Berkeley.EDU load=6.56 gate=1",
+   "limit_s": 1169,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083338Z-stage-ah-ah-sw-2-p4-15ca09ad762b",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-2",
+   "started": "2026-12-03T08:33:38Z eda-4.EECS.Berkeley.EDU 6.36 6.67 6.51",
+   "state": "ended",
+   "tag": "ah-sw-2-p4",
+   "time_meta": {
+    "completed_s": 31.11,
+    "ipf036_t": 1796286820.8260643,
+    "run_dir": "<site-root>/artifacts/runs/20261203T083338Z-stage-ah-ah-sw-2-p4-15ca09ad762b"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 30.34,
+     "s": 30.61,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 6.26,
+     "s": 29.1,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T08:33:58Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "10.34 6.20 4.55",
+    "load_start": "8.10 5.51 4.30",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T08:33:38Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T08:33:37Z ahcall ah-sw-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-2/p5/script.tcl limit=1169 watchdog=1289 host=eda-3.EECS.Berkeley.EDU load=7.76 gate=1",
+   "limit_s": 1169,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083338Z-stage-ah-ah-sw-2-p5-f0166048aab4",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-2",
+   "started": "2026-12-03T08:33:38Z eda-3.EECS.Berkeley.EDU 8.10 5.51 4.30",
+   "state": "ended",
+   "tag": "ah-sw-2-p5",
+   "time_meta": {
+    "completed_s": 14.05,
+    "ipf036_t": 1796286821.1989975,
+    "run_dir": "<site-root>/artifacts/runs/20261203T083338Z-stage-ah-ah-sw-2-p5-f0166048aab4"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 13.18,
+     "s": 13.55,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 7.25,
+     "s": 10.04,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_9e74b4e8a9ea"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T09:59:07Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "13.18 16.64 18.49",
+    "load_start": "11.52 16.79 18.61",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:58:34Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:58:33Z ahcall ah-sw-3-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-3/p4/script.tcl limit=1276 watchdog=1396 host=eda-2.EECS.Berkeley.EDU load=11.52 gate=4",
+   "limit_s": 1276,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T095834Z-stage-ah-ah-sw-3-p4-8187a2289ba7",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-3",
+   "started": "2026-12-03T09:58:34Z eda-2.EECS.Berkeley.EDU 11.52 16.79 18.61",
+   "state": "ended",
+   "tag": "ah-sw-3-p4",
+   "time_meta": {
+    "completed_s": 26.1,
+    "ipf036_t": 1796291917.208887,
+    "run_dir": "<site-root>/artifacts/runs/20261203T095834Z-stage-ah-ah-sw-3-p4-8187a2289ba7"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 23.8,
+     "s": 24.09,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 6.29,
+     "s": 9.03,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:00:00Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "8.50 14.83 19.03",
+    "load_start": "8.22 15.43 19.35",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T09:59:32Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T09:59:31Z ahcall ah-sw-3-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sw-3/p5/script.tcl limit=1276 watchdog=1396 host=eda-3.EECS.Berkeley.EDU load=8.22 gate=3",
+   "limit_s": 1276,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T095932Z-stage-ah-ah-sw-3-p5-b0efea1d1f3c",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sw-3",
+   "started": "2026-12-03T09:59:32Z eda-3.EECS.Berkeley.EDU 8.22 15.43 19.35",
+   "state": "ended",
+   "tag": "ah-sw-3-p5",
+   "time_meta": {
+    "completed_s": 21.58,
+    "ipf036_t": 1796291975.0164354,
+    "run_dir": "<site-root>/artifacts/runs/20261203T095932Z-stage-ah-ah-sw-3-p5-b0efea1d1f3c"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 20.87,
+     "s": 21.58,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 6.72,
+     "s": 9.54,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_28dc6700065b"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:08:52Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "12.65 15.01 17.20",
+    "load_start": "6.39 13.71 18.52",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:00:30Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:00:29Z ahcall ah-andi-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/andi-1/p4/script.tcl limit=1335 watchdog=1455 host=eda-3.EECS.Berkeley.EDU load=6.39 gate=3",
+   "limit_s": 1335,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T100030Z-stage-ah-ah-andi-1-p4-60bb243092e6",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "andi-1",
+   "started": "2026-12-03T10:00:30Z eda-3.EECS.Berkeley.EDU 6.39 13.71 18.52",
+   "state": "ended",
+   "tag": "ah-andi-1-p4",
+   "time_meta": {
+    "completed_s": 495.43,
+    "ipf036_t": 1796292033.6623132,
+    "run_dir": "<site-root>/artifacts/runs/20261203T100030Z-stage-ah-ah-andi-1-p4-60bb243092e6"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom4",
+     "engine_local": 116.04,
+     "s": 493.43,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 4.02,
+     "s": 4.52,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:20:15Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "15.72 16.16 15.84",
+    "load_start": "11.04 16.41 16.69",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:03:05Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:03:04Z ahcall ah-andi-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/andi-1/p5/script.tcl limit=1335 watchdog=1455 host=eda-1.EECS.Berkeley.EDU load=11.48 gate=6",
+   "limit_s": 1335,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T100305Z-stage-ah-ah-andi-1-p5-c1bce0ce88f4",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "andi-1",
+   "started": "2026-12-03T10:03:05Z eda-1.EECS.Berkeley.EDU 11.04 16.41 16.69",
+   "state": "ended",
+   "tag": "ah-andi-1-p5",
+   "time_meta": {
+    "completed_s": 1024.19,
+    "ipf036_t": 1796292187.7857046,
+    "run_dir": "<site-root>/artifacts/runs/20261203T100305Z-stage-ah-ah-andi-1-p5-c1bce0ce88f4"
+   },
+   "times": {
+    "PC": {
+     "engine": "AMcustom15",
+     "engine_local": 228.2,
+     "s": 1022.18,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 6.24,
+     "s": 6.53,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_28dc6700065b"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:25:01Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "15.05 14.81 15.04",
+    "load_start": "8.53 13.73 16.69",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:09:24Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:09:23Z ahcall ah-andi-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/andi-2/p4/script.tcl limit=1277 watchdog=1397 host=eda-3.EECS.Berkeley.EDU load=9.01 gate=5",
+   "limit_s": 1277,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T100924Z-stage-ah-ah-andi-2-p4-ecb92e5245f7",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "andi-2",
+   "started": "2026-12-03T10:09:24Z eda-3.EECS.Berkeley.EDU 8.53 13.73 16.69",
+   "state": "ended",
+   "tag": "ah-andi-2-p4",
+   "time_meta": {
+    "completed_s": 931.82,
+    "ipf036_t": 1796292567.3641198,
+    "run_dir": "<site-root>/artifacts/runs/20261203T100924Z-stage-ah-ah-andi-2-p4-ecb92e5245f7"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom3",
+     "engine_local": 120.79,
+     "s": 929.81,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 6.63,
+     "s": 7.03,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:33:30Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "24.28 22.69 20.02",
+    "load_start": "14.20 16.52 17.23",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:17:16Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:17:15Z ahcall ah-andi-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/andi-2/p5/script.tcl limit=1277 watchdog=1397 host=eda-2.EECS.Berkeley.EDU load=14.20 gate=3",
+   "limit_s": 1277,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T101716Z-stage-ah-ah-andi-2-p5-25b9c409d2b8",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "andi-2",
+   "started": "2026-12-03T10:17:16Z eda-2.EECS.Berkeley.EDU 14.20 16.52 17.23",
+   "state": "ended",
+   "tag": "ah-andi-2-p5",
+   "time_meta": {
+    "completed_s": 967.03,
+    "ipf036_t": 1796293039.2398689,
+    "run_dir": "<site-root>/artifacts/runs/20261203T101716Z-stage-ah-ah-andi-2-p5-25b9c409d2b8"
+   },
+   "times": {
+    "PC": {
+     "engine": "Ncustom3",
+     "engine_local": 151.97,
+     "s": 965.02,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 3.93,
+     "s": 4.02,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:20:53Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "10.86 20.90 23.03",
+    "load_start": "8.83 21.66 23.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:20:22Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:20:21Z ahcall ah-sb-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sb-1/p5/script.tcl limit=1347 watchdog=1467 host=eda-4.EECS.Berkeley.EDU load=8.83 gate=3",
+   "limit_s": 1347,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T102022Z-stage-ah-ah-sb-1-p5-7df1cb016968",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sb-1",
+   "started": "2026-12-03T10:20:22Z eda-4.EECS.Berkeley.EDU 8.83 21.66 23.34",
+   "state": "ended",
+   "tag": "ah-sb-1-p5",
+   "time_meta": {
+    "completed_s": 25.09,
+    "ipf036_t": 1796293224.704658,
+    "run_dir": "<site-root>/artifacts/runs/20261203T102022Z-stage-ah-ah-sb-1-p5-7df1cb016968"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 24.34,
+     "s": 24.59,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "AM",
+     "engine_local": 7.28,
+     "s": 10.04,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:21:37Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "10.84 14.45 15.26",
+    "load_start": "11.02 14.67 15.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:21:20Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:21:19Z ahcall ah-sb-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/sb-2/p5/script.tcl limit=1514 watchdog=1634 host=eda-1.EECS.Berkeley.EDU load=11.55 gate=4",
+   "limit_s": 1514,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T102120Z-stage-ah-ah-sb-2-p5-320b9bf0a005",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "sb-2",
+   "started": "2026-12-03T10:21:20Z eda-1.EECS.Berkeley.EDU 11.02 14.67 15.34",
+   "state": "ended",
+   "tag": "ah-sb-2-p5",
+   "time_meta": {
+    "completed_s": 10.54,
+    "ipf036_t": 1796293283.2884548,
+    "run_dir": "<site-root>/artifacts/runs/20261203T102120Z-stage-ah-ah-sb-2-p5-320b9bf0a005"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 9.92,
+     "s": 10.04,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 3.1,
+     "s": 5.52,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_b517cf8c19f1",
+    "civ_hc_c2_77e10f4beb47"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:44:38Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "16.20 18.38 20.47",
+    "load_start": "10.17 19.05 22.28",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:21:46Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:21:45Z ahcall ah-slt-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/slt-1/p4/script.tcl limit=1365 watchdog=1485 host=eda-4.EECS.Berkeley.EDU load=10.17 gate=4",
+   "limit_s": 1365,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T102146Z-stage-ah-ah-slt-1-p4-e4ae6b742b00",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "undetermined",
+    "RD": "proven"
+   },
+   "set_id": "slt-1",
+   "started": "2026-12-03T10:21:46Z eda-4.EECS.Berkeley.EDU 10.17 19.05 22.28",
+   "state": "ended",
+   "tag": "ah-slt-1-p4",
+   "time_meta": {
+    "completed_s": 1366.05,
+    "ipf036_t": 1796293309.190033,
+    "run_dir": "<site-root>/artifacts/runs/20261203T102146Z-stage-ah-ah-slt-1-p4-e4ae6b742b00"
+   },
+   "times": {
+    "PC": {
+     "s": null,
+     "status": "pending"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 31.93,
+     "s": 32.11,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:32:45Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "14.21 13.14 13.45",
+    "load_start": "5.54 9.71 13.15",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:25:24Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:25:23Z ahcall ah-slt-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/slt-1/p5/script.tcl limit=1365 watchdog=1485 host=eda-1.EECS.Berkeley.EDU load=5.54 gate=4",
+   "limit_s": 1365,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T102524Z-stage-ah-ah-slt-1-p5-1dacfe2ab82b",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "slt-1",
+   "started": "2026-12-03T10:25:24Z eda-1.EECS.Berkeley.EDU 5.54 9.71 13.15",
+   "state": "ended",
+   "tag": "ah-slt-1-p5",
+   "time_meta": {
+    "completed_s": 435.36,
+    "ipf036_t": 1796293526.5833008,
+    "run_dir": "<site-root>/artifacts/runs/20261203T102524Z-stage-ah-ah-slt-1-p5-1dacfe2ab82b"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 8.12,
+     "s": 434.35,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 56.37,
+     "s": 56.68,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_hc_c1_b517cf8c19f1"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:40:45Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "21.05 19.06 16.80",
+    "load_start": "11.10 13.26 14.40",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:33:15Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:33:14Z ahcall ah-slt-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/slt-2/p4/script.tcl limit=1465 watchdog=1585 host=eda-3.EECS.Berkeley.EDU load=11.10 gate=4",
+   "limit_s": 1465,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T103315Z-stage-ah-ah-slt-2-p4-cc891b5104d9",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "slt-2",
+   "started": "2026-12-03T10:33:15Z eda-3.EECS.Berkeley.EDU 11.10 13.26 14.40",
+   "state": "ended",
+   "tag": "ah-slt-2-p4",
+   "time_meta": {
+    "completed_s": 443.37,
+    "ipf036_t": 1796293998.3401117,
+    "run_dir": "<site-root>/artifacts/runs/20261203T103315Z-stage-ah-ah-slt-2-p4-cc891b5104d9"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 17.04,
+     "s": 442.87,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 35.33,
+     "s": 35.61,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T10:48:49Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "13.87 14.09 13.75",
+    "load_start": "9.78 12.08 13.07",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:33:42Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:33:41Z ahcall ah-slt-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/slt-2/p5/script.tcl limit=1465 watchdog=1585 host=eda-1.EECS.Berkeley.EDU load=9.78 gate=4",
+   "limit_s": 1465,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T103342Z-stage-ah-ah-slt-2-p5-7bfb79752127",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set_id": "slt-2",
+   "started": "2026-12-03T10:33:42Z eda-1.EECS.Berkeley.EDU 9.78 12.08 13.07",
+   "state": "ended",
+   "tag": "ah-slt-2-p5",
+   "time_meta": {
+    "completed_s": 901.38,
+    "ipf036_t": 1796294024.9238482,
+    "run_dir": "<site-root>/artifacts/runs/20261203T103342Z-stage-ah-ah-slt-2-p5-7bfb79752127"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 474.69,
+     "s": 900.87,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 107.83,
+     "s": 107.83,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_0e2f78c0c0e1"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T11:03:49Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "18.82 17.96 18.68",
+    "load_start": "16.54 18.46 19.01",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:41:02Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:41:01Z ahcall ah-jalr-1-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/jalr-1/p4/script.tcl limit=1359 watchdog=1479 host=eda-2.EECS.Berkeley.EDU load=16.41 gate=4",
+   "limit_s": 1359,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T104102Z-stage-ah-ah-jalr-1-p4-6809822a71a3",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "undetermined"
+   },
+   "set_id": "jalr-1",
+   "started": "2026-12-03T10:41:02Z eda-2.EECS.Berkeley.EDU 16.54 18.46 19.01",
+   "state": "ended",
+   "tag": "ah-jalr-1-p4",
+   "time_meta": {
+    "completed_s": 1360.96,
+    "ipf036_t": 1796294464.9469383,
+    "run_dir": "<site-root>/artifacts/runs/20261203T104102Z-stage-ah-ah-jalr-1-p4-6809822a71a3"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 20.3,
+     "s": 21.07,
+     "status": "proven"
+    },
+    "RD": {
+     "s": null,
+     "status": "pending"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T11:07:58Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "20.02 19.47 19.01",
+    "load_start": "12.01 17.10 19.96",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:45:11Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:45:10Z ahcall ah-jalr-1-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/jalr-1/p5/script.tcl limit=1359 watchdog=1479 host=eda-4.EECS.Berkeley.EDU load=12.01 gate=4",
+   "limit_s": 1359,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T104511Z-stage-ah-ah-jalr-1-p5-f58e7f088d94",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "undetermined"
+   },
+   "set_id": "jalr-1",
+   "started": "2026-12-03T10:45:11Z eda-4.EECS.Berkeley.EDU 12.01 17.10 19.96",
+   "state": "ended",
+   "tag": "ah-jalr-1-p5",
+   "time_meta": {
+    "completed_s": 1360.78,
+    "ipf036_t": 1796294714.410518,
+    "run_dir": "<site-root>/artifacts/runs/20261203T104511Z-stage-ah-ah-jalr-1-p5-f58e7f088d94"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 27.67,
+     "s": 27.58,
+     "status": "proven"
+    },
+    "RD": {
+     "s": null,
+     "status": "pending"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_c1_392eef5aa1ba",
+    "civ_hc_c2_1fff7cbe43d5"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T11:10:49Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "24.86 25.04 21.09",
+    "load_start": "9.12 12.49 14.56",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T10:49:20Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T10:49:19Z ahcall ah-jalr-2-p4 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/jalr-2/p4/script.tcl limit=1280 watchdog=1400 host=eda-3.EECS.Berkeley.EDU load=9.12 gate=2",
+   "limit_s": 1280,
+   "notes": [],
+   "pos": "p4",
+   "run_dir": "<site-root>/artifacts/runs/20261203T104920Z-stage-ah-ah-jalr-2-p4-27b0c4a175c8",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "undetermined"
+   },
+   "set_id": "jalr-2",
+   "started": "2026-12-03T10:49:20Z eda-3.EECS.Berkeley.EDU 9.12 12.49 14.56",
+   "state": "ended",
+   "tag": "ah-jalr-2-p4",
+   "time_meta": {
+    "completed_s": 1282.72,
+    "ipf036_t": 1796294963.113618,
+    "run_dir": "<site-root>/artifacts/runs/20261203T104920Z-stage-ah-ah-jalr-2-p4-27b0c4a175c8"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 15.74,
+     "s": 16.05,
+     "status": "proven"
+    },
+    "RD": {
+     "s": null,
+     "status": "pending"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_hc_seed_c1_0d00e9a73f03",
+    "civ_hc_seed_c1_3ebfbcb56bed",
+    "civ_hc_seed_c1_5fad2da6c332",
+    "civ_hc_seed_c1_90810d986bf2",
+    "civ_hc_seed_c1_9e2c394fb6a4",
+    "civ_hc_seed_c1_a64975be9c5a",
+    "civ_hc_seed_c1_aca03d3a9ea3",
+    "civ_hc_seed_c1_bc70886f308c",
+    "civ_hc_seed_c2_326f455791a9",
+    "civ_hc_seed_c2_a185660a316c"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T11:25:39Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "16.10 17.11 15.43",
+    "load_start": "8.39 7.88 9.50",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T11:04:11Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "console_lines_naming_added": [],
+   "jobs_evidence": "console.log proofgrid_max_jobs=8",
+   "launch_line": "2026-12-03T11:04:10Z ahcall ah-jalr-2-p5 script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/sets/jalr-2/p5/script.tcl limit=1280 watchdog=1400 host=eda-1.EECS.Berkeley.EDU load=8.39 gate=5",
+   "limit_s": 1280,
+   "notes": [],
+   "pos": "p5",
+   "run_dir": "<site-root>/artifacts/runs/20261203T110411Z-stage-ah-ah-jalr-2-p5-fca378e1dea5",
+   "runner_outcome": "completed",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "undetermined"
+   },
+   "set_id": "jalr-2",
+   "started": "2026-12-03T11:04:11Z eda-1.EECS.Berkeley.EDU 8.39 7.88 9.50",
+   "state": "ended",
+   "tag": "ah-jalr-2-p5",
+   "time_meta": {
+    "completed_s": 1280.82,
+    "ipf036_t": 1796295854.3448558,
+    "run_dir": "<site-root>/artifacts/runs/20261203T110411Z-stage-ah-ah-jalr-2-p5-fca378e1dea5"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 19.51,
+     "s": 19.57,
+     "status": "proven"
+    },
+    "RD": {
+     "s": null,
+     "status": "pending"
+    }
+   },
+   "valid": true
+  }
+ ],
+ "excluded": [
+  {
+   "position": "p4",
+   "reason": "NOT APPLICABLE: no contract line to add (the stored P2 final of this draw had no rf_ram contract); the P4 script would equal P1 byte for byte",
+   "set_id": "sb-1"
+  },
+  {
+   "position": "p4",
+   "reason": "NOT APPLICABLE: no contract line to add (the stored P2 final of this draw had no rf_ram contract); the P4 script would equal P1 byte for byte",
+   "set_id": "sb-2"
+  },
+  {
+   "position": "P4,P5",
+   "reason": "excluded in advance: PC pending in all four Stage AA measurements (nothing proved anywhere)",
+   "set_id": "xori-1"
+  },
+  {
+   "position": "P4,P5",
+   "reason": "excluded in advance: PC pending in all four Stage AA measurements (nothing proved anywhere)",
+   "set_id": "bge-1"
+  },
+  {
+   "position": "P4,P5",
+   "reason": "excluded in advance: PC pending in all four Stage AA measurements (nothing proved anywhere)",
+   "set_id": "bge-2"
+  }
+ ],
+ "inventory": "<site-root>/artifacts/boundary-rfram-20261201/stage-ah/inventory.json",
+ "test_negative_control": {
+  "assume_roster_civ": [],
+  "call": {
+   "end_utc": "2026-12-03T08:33:43Z",
+   "host": "eda-2.EECS.Berkeley.EDU",
+   "load_end": "8.47 9.07 8.40",
+   "load_start": "7.73 8.94 8.35",
+   "runner_rc": 1,
+   "start_utc": "2026-12-03T08:33:39Z",
+   "worktree_clean": "yes",
+   "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+  },
+  "console_lines_naming_added": [],
+  "jobs_evidence": "console.log proofgrid_max_jobs=",
+  "launch_line": "2026-12-03T08:33:37Z ahcall ahtest-bogus-path script=<site-root>/artifacts/boundary-rfram-20261201/stage-ah/test/bogus-path/script.tcl limit=1169 watchdog=1289 host=eda-2.EECS.Berkeley.EDU load=7.73 gate=1",
+  "limit_s": 1169,
+  "notes": [
+   "runner outcome tool_error rc 1",
+   "runner_rc 1",
+   "console.log lacks proofgrid_max_jobs = 8",
+   "Jasper assume roster differs from helpers + added contracts + 5 environment assumptions",
+   "proof_policy limit differs",
+   "no IPF036 line"
+  ],
+  "pos": "test-bogus",
+  "run_dir": "<site-root>/artifacts/runs/20261203T083339Z-stage-ah-ahtest-bogus-path-89bc70de005e",
+  "runner_err_tail": "",
+  "runner_outcome": "tool_error",
+  "runner_status": {},
+  "set_id": "sw-2",
+  "started": "2026-12-03T08:33:39Z eda-2.EECS.Berkeley.EDU 7.73 8.94 8.35",
+  "state": "ended",
+  "tag": "ahtest-bogus-path",
+  "time_meta": {
+   "error": "no IPF036 line",
+   "run_dir": "<site-root>/artifacts/runs/20261203T083339Z-stage-ah-ahtest-bogus-path-89bc70de005e"
+  },
+  "times": {
+   "PC": {
+    "s": null,
+    "status": "pending"
+   },
+   "RD": {
+    "s": null,
+    "status": "pending"
+   }
+  },
+  "valid": false
+ }
+}

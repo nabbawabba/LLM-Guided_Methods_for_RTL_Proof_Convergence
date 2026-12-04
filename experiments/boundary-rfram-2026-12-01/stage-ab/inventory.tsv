@@ -1,0 +1,47 @@
+add	1	c1_7d4c6405c560	prev_v1	(i_rst) |=> (o_ready == i_wreq)
+add	1	c2_49c13cf7dab5	hist_v1	i_rst || (o_ready == (i_wreq | (!$past(i_rst,1) & $past(i_rreq,2) & !$past(i_rst,2))))
+add	2	c1_b14d583312b4	hist_v1	i_rst || $past(i_rst,1) || $past(i_rst,2) || !o_rdata0 || !($past(i_rst | i_rreq | i_wreq, 2) & $past(i_rst | i_rreq | i_wreq, 3))
+add	2	c2_e55f34f0ae85	hist_v1	i_rst || $past(i_rst,1) || $past(i_rst | i_rreq | i_wreq, 2) || !o_rdata0 || (($past(i_rdata,1) & 2'b01) != 2'b00) || (($past(i_rdata,2) & 2'b10) != 2'b00)
+add	2	c3_49f2bc188d81	hist_v1	i_rst || $past(i_rst,1) || $past(i_rst | i_rreq | i_wreq, 2) || !o_rdata1 || ((i_rdata & 2'b01) != 2'b00) || (($past(i_rdata,1) & 2'b10) != 2'b00)
+add	3	c1_30cd554bffd5	hist_v1	i_rst || $past(i_rst,1) || $past(i_rst | i_rreq | i_wreq, 2) || !$past(i_rst | i_rreq | i_wreq, 3) || (o_rdata0 == (($past(i_rdata,1) & 2'b01) != 2'b00))
+add	3	c2_601fa28fe9e7	hist_v1	i_rst || $past(i_rst,1) || $past(i_rst | i_rreq | i_wreq, 2) || !$past(i_rst | i_rreq | i_wreq, 3) || ($past(i_rreg1,1) != 6'h00) || !o_rdata1
+add	4	c1_fca0d11abf4a	hist_v1	((o_waddr>>4)==i_wreg0||(o_waddr>>4)==i_wreg1)&&(i_rst||((!$past(i_rst|i_rreq|i_wreq,1)||(o_waddr>>4)==i_wreg0)&&($past(i_rst|i_rreq|i_wreq,1)||$past(i_wreg0==i_wreg1,1)||i_wreg0==i_wreg1||(((o_waddr>>4)==i_wreg1)!=$past((o_waddr>>4)==i_wreg1,1)))&&($past(i_wreg0==i_wreg1,1)||!$past((o_waddr>>4)==i_wreg1,1)||(o_rdata0==(($past(i_rdata,1)&2'b01)!=2'b00)))))
+add	4	c2_d7965ee3a8f4	hist_v1	((o_waddr>>4)==i_wreg0||(o_waddr>>4)==i_wreg1)&&(i_rst||$past(i_rst,1)||$past(i_wreg0==i_wreg1,1)||$past(i_wreg0==i_wreg1,2)||$past((o_waddr>>4)==i_wreg1,1)||(o_rdata0==($past((o_waddr>>4)==i_wreg1,2)&&(($past(i_rdata,2)&2'b10)!=2'b00))))
+add	4	c3_b96168283eb4	hist_v1	((o_waddr>>4)==i_wreg0||(o_waddr>>4)==i_wreg1)&&(i_rst||$past(i_rst,1)||$past(i_wreg0==i_wreg1,1)||((!$past((o_waddr>>4)==i_wreg1,1)||(o_rdata1==((i_rdata&2'b01)!=2'b00)))&&($past((o_waddr>>4)==i_wreg1,1)||$past(i_wreg0==i_wreg1,2)||!$past((o_waddr>>4)==i_wreg1,2)||(o_rdata1==(($past(i_rdata,1)&2'b10)!=2'b00)))))
+add	5	c1_31de454512b6	hist_v1	((o_waddr>>4)==i_wreg1&&(o_raddr>>4)==i_rreg1||(o_waddr>>4)==i_wreg0&&(o_raddr>>4)==i_rreg0)&&(i_rst||$past(i_rst,1)||$past(i_wreg0==i_wreg1,1)||!$past((o_waddr>>4)==i_wreg1,1)||$past((o_raddr>>4)!=10'h000,2)||!o_rdata0)
+add	5	c2_74c2fb7e9556	hist_v1	((o_waddr>>4)==i_wreg1&&(o_raddr>>4)==i_rreg1||(o_waddr>>4)==i_wreg0&&(o_raddr>>4)==i_rreg0)&&(i_rst||$past(i_wreg0==i_wreg1,1)||!$past((o_waddr>>4)==i_wreg1,1)||$past((o_raddr>>4)!=10'h000,1)||!o_rdata1)
+add	5	c3_3f0d157b2ce8	hist_v1	((o_waddr>>4)==i_wreg1&&(o_raddr>>4)==i_rreg1||(o_waddr>>4)==i_wreg0&&(o_raddr>>4)==i_rreg0)&&(i_rst||$past(i_rst,1)||$past(i_rst,2)||$past(i_wreg0==i_wreg1,1)||$past((o_waddr>>4)==i_wreg1,1)||$past(i_wreg0==i_wreg1,2)||!$past((o_waddr>>4)==i_wreg1,2)||$past((o_raddr>>4)!=10'h000,3)||!o_rdata0)
+xori	1	c1_fdb16d6943d7	prev_v1	(i_rst == 1'b1) |=> (o_ready == i_wreq)
+xori	2	c1_f088020731f6	hist_v1	(i_rst == 1'b1) || (o_ready == (i_wreq | ($past(i_rreq, 2) & !$past(i_rst, 2) & !$past(i_rst, 1))))
+xori	2	c2_36d08035a360	hist_v1	(i_rst == 1'b1) || (($past(i_rst, 2) == 1'b0) && ($past(i_rreq, 2) == 1'b1)) || (o_ready == i_wreq)
+xori	3	c1_1c58220df785	single_cycle	(i_wreq == 1'b0) || (o_ready == 1'b1)
+xori	4	c1_4fa1412e3f78	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b0) || (o_rdata0 == 1'b0)
+xori	4	c2_95582ad560a9	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || (o_rdata0 == ($past(i_rdata, 1) & 2'b01))
+xori	5	c1_2b6ca34dc59d	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rreg1, 1) != 6'h00) || (o_rdata1 == 1'b0)
+xori	6	c1_9105aa820b75	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b0) || (o_rdata1 == $past(o_rdata1, 1))
+xori	7	c1_52e5586547df	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(o_ready, 2) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b1) || (o_rdata0 == ($past(i_rdata, 2) >> 1))
+xori	7	c2_cefd9dc5011f	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(o_ready, 2) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b1) || ($past(i_rreg0, 3) != 6'h00) || (o_rdata0 == 1'b0)
+xori	8	c1_44e0d00dcd6d	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b1) || ($past(i_rreg0, 2) != 6'h00) || ($past(i_rreg0, 3) != 6'h00) || (o_rdata0 == 1'b0)
+xori	8	c2_9f08997895d8	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || (o_rdata0 == ($past(i_rdata, 1) & 2'b01)) || (o_rdata0 == ($past(i_rdata, 2) >> 1))
+xori	9	c1_cfcddebe4ffa	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 3) == 1'b0) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rreg0, 2) != 6'h00) || (o_rdata0 == 1'b0)
+xori	9	c2_057b07e7ab07	hist_v1	(i_rst == 1'b1) || ($past(i_rst, 1) == 1'b1) || ($past(i_rst, 2) == 1'b1) || ($past(i_rst | i_rreq | i_wreq, 2) == 1'b1) || ($past(i_rreg1, 1) != 6'h00) || ($past(i_rreg1, 2) != 6'h00) || (o_rdata1 == 1'b0)
+jalr	1	c1_7d4c6405c560	prev_v1	(i_rst) |=> (o_ready == i_wreq)
+jalr	2	c1_de9402ccb4cb	hist_v1	i_rst || !o_ready || i_wreq || ($past(i_rreq && !i_rst, 2) && $past(!i_rst, 1))
+jalr	2	c2_25f0975667b8	hist_v1	i_rst || !$past(i_rst, 2) || o_ready == i_wreq
+jalr	2	c3_51869e14beda	hist_v1	i_rst || $past(i_rreq, 2) || o_ready == i_wreq
+jalr	3	c1_169875ac9d79	hist_v1	i_rst || $past(i_rst, 1) || !$past(i_rst || i_rreq || i_wreq, 2) || !o_rdata0 || (($past(i_rdata, 2) >> 1) != 2'b00)
+jalr	3	c2_5bac428f5593	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !$past(i_rst || i_rreq || i_wreq, 2) || !$past(i_rst || i_rreq || i_wreq, 3) || !o_rdata0
+jalr	4	c1_0db52a634c1b	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !$past(i_rst || i_rreq || i_wreq, 2) || !$past(i_rst || i_rreq || i_wreq, 3) || o_rdata1 == $past(o_rdata1, 1)
+jalr	4	c2_def32457f68d	hist_v1	i_rst || $past(i_rst, 1) || !$past(i_rst || i_rreq || i_wreq, 2) || o_rdata1 == $past(o_rdata1, 1) || o_rdata1 == ($past(i_rdata, 1) >> 1)
+jalr	5	c1_5be50adea76d	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst || i_rreq || i_wreq, 2) || !$past(i_rst || i_rreq || i_wreq, 3) || o_rdata0 == ($past(i_rdata, 1) & 2'b01)
+jalr	5	c2_ae1d47057ac0	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst || i_rreq || i_wreq, 2) || !$past(i_rst || i_rreq || i_wreq, 3) || o_rdata1 == (i_rdata & 2'b01)
+jalr	6	c1_35b2c2c3cb03	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst || i_rreq || i_wreq, 2) || !$past(i_rst || i_rreq || i_wreq, 3) || ($past(i_rreg0, 2) != 6'h00) || !o_rdata0
+jalr	7	c1_46b78dc37d68	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || ($past(i_rreg0, 2) != 6'h00) || ($past(i_rreg0, 3) != 6'h00) || !o_rdata0
+sw	1	c1_90dec0dc6859	prev_v1	(i_rst == 1'b1) |=> (o_ready == i_wreq)
+sw	2	c1_5e8774394d14	hist_v1	i_rst || (o_ready == (i_wreq || (!$past(i_rst, 1) && !$past(i_rst, 2) && $past(i_rreq, 2))))
+sw	2	c2_7dfb749e449f	hist_v1	i_rst || !$past(i_rst, 2) || (o_ready == i_wreq)
+sw	3	c1_6a03968a5636	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst || i_rreq || i_wreq, 2) && $past(i_rst || i_rreq || i_wreq, 3)) || !o_rdata0
+sw	3	c2_7d2d063e108c	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst || i_rreq || i_wreq, 2) && $past(i_rst || i_rreq || i_wreq, 3)) || (o_rdata1 == $past(o_rdata1, 1))
+sw	4	c1_b56517244866	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst || i_rreq || i_wreq, 3) && !$past(i_rst || i_rreq || i_wreq, 2)) || (o_rdata0 == ($past(i_rdata, 1) & 2'b01))
+sw	4	c2_30a656e65eff	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst || i_rreq || i_wreq, 3) && !$past(i_rst || i_rreq || i_wreq, 2)) || ($past(i_rreg0, 2) != 6'h00) || !o_rdata0
+sw	5	c1_55c83bda8e29	hist_v1	i_rst || $past(i_rst, 1) || $past(i_rst, 2) || $past(i_rst || i_rreq || i_wreq, 2) || $past(i_rst || i_rreq || i_wreq, 3) || ($past(i_rreg0, 2) != 6'h00) || ($past(i_rreg0, 3) != 6'h00) || !o_rdata0

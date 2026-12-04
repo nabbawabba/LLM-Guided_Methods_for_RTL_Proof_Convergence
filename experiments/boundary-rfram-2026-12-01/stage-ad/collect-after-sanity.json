@@ -1,0 +1,235 @@
+{
+ "excluded": [
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "add-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "add-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "xori-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_2 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "srai-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "sw-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "sw-3"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "andi-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "andi-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_1 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "slt-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "jalr-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3,civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "jalr-2"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_3 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "bge-1"
+  },
+  {
+   "reason": "EXCLUDED: helper(s) civ_ih_4 name signals inside the cut instance (wrapper.uut.rf_ram_if.rgnt, wrapper.uut.rf_ram_if.rreq_r)",
+   "set_id": "bge-2"
+  },
+  {
+   "reason": "excluded in Stage AA: M2-con cell technically invalid (ssh transport failure 229 s after dispatch; Stage P amendment 2026-12-02 02:56). Its cut final has server-side times but is informational only; the pair is not compared. Repeated in Stage P as xori-4, which is included.",
+   "set_id": "xori-3"
+  }
+ ],
+ "inventory": "<site-root>/artifacts/boundary-rfram-20261201/stage-ad/inventory.json",
+ "sets": [
+  {
+   "attempts": [],
+   "case": "add",
+   "helpers": 4,
+   "limit_s": 1316,
+   "offset_s": 458.0609211921692,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "add-3",
+   "state": "not started"
+  },
+  {
+   "attempts": [],
+   "case": "xori",
+   "helpers": 4,
+   "limit_s": 1341,
+   "offset_s": 433.92531991004944,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "xori-4",
+   "state": "not started"
+  },
+  {
+   "attempts": [],
+   "case": "srai",
+   "helpers": 4,
+   "limit_s": 1343,
+   "offset_s": 431.24574995040894,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "srai-2",
+   "state": "not started"
+  },
+  {
+   "attempts": [
+    {
+     "call": {
+      "end_utc": "2026-12-03T04:10:02Z",
+      "host": "eda-3.EECS.Berkeley.EDU",
+      "load_end": "9.32 5.46 5.06",
+      "load_start": "7.19 4.70 4.81",
+      "runner_rc": 0,
+      "start_utc": "2026-12-03T04:09:31Z",
+      "worktree_clean": "yes",
+      "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+     },
+     "jobs_evidence": "console.log proofgrid_max_jobs=8",
+     "notes": [],
+     "run_dir": "<site-root>/artifacts/runs/20261203T040931Z-stage-ad-ad-sw-1-a1-013a8ff5cd2e",
+     "started": "2026-12-03T04:09:31Z eda-3.EECS.Berkeley.EDU 7.19 4.70 4.81",
+     "state": "ended",
+     "tag": "ad-sw-1-a1",
+     "time_meta": {
+      "prove_end_result": "proven",
+      "prove_end_s": 26.01,
+      "prove_start_epoch_ms": 1796270974618
+     },
+     "times": {
+      "PC": {
+       "engine": "Hp",
+       "engine_local": "23.692156076431274",
+       "s": 24.08,
+       "status": "proven"
+      },
+      "RD": {
+       "engine": "AM",
+       "engine_local": "8.083514928817749",
+       "s": 10.8,
+       "status": "proven"
+      }
+     },
+     "valid": true
+    }
+   ],
+   "case": "sw",
+   "helpers": 4,
+   "limit_s": 1281,
+   "offset_s": 493.37431502342224,
+   "result": {
+    "call": {
+     "end_utc": "2026-12-03T04:10:02Z",
+     "host": "eda-3.EECS.Berkeley.EDU",
+     "load_end": "9.32 5.46 5.06",
+     "load_start": "7.19 4.70 4.81",
+     "runner_rc": 0,
+     "start_utc": "2026-12-03T04:09:31Z",
+     "worktree_clean": "yes",
+     "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+    },
+    "jobs_evidence": "console.log proofgrid_max_jobs=8",
+    "notes": [],
+    "run_dir": "<site-root>/artifacts/runs/20261203T040931Z-stage-ad-ad-sw-1-a1-013a8ff5cd2e",
+    "started": "2026-12-03T04:09:31Z eda-3.EECS.Berkeley.EDU 7.19 4.70 4.81",
+    "state": "ended",
+    "tag": "ad-sw-1-a1",
+    "time_meta": {
+     "prove_end_result": "proven",
+     "prove_end_s": 26.01,
+     "prove_start_epoch_ms": 1796270974618
+    },
+    "times": {
+     "PC": {
+      "engine": "Hp",
+      "engine_local": "23.692156076431274",
+      "s": 24.08,
+      "status": "proven"
+     },
+     "RD": {
+      "engine": "AM",
+      "engine_local": "8.083514928817749",
+      "s": 10.8,
+      "status": "proven"
+     }
+    },
+    "valid": true
+   },
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "sw-1",
+   "state": "valid"
+  },
+  {
+   "attempts": [],
+   "case": "sb",
+   "helpers": 2,
+   "limit_s": 1345,
+   "offset_s": 429.23115706443787,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "sb-1",
+   "state": "not started"
+  },
+  {
+   "attempts": [],
+   "case": "sb",
+   "helpers": 2,
+   "limit_s": 1512,
+   "offset_s": 262.00079011917114,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "sb-2",
+   "state": "not started"
+  },
+  {
+   "attempts": [],
+   "case": "slt",
+   "helpers": 4,
+   "limit_s": 1363,
+   "offset_s": 411.8679780960083,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "slt-1",
+   "state": "not started"
+  },
+  {
+   "attempts": [],
+   "case": "xori",
+   "helpers": 2,
+   "limit_s": 1341,
+   "offset_s": 433.1068000793457,
+   "result": null,
+   "seed_source": "bge",
+   "seeds": 10,
+   "set_id": "xori-1",
+   "state": "not started"
+  }
+ ]
+}

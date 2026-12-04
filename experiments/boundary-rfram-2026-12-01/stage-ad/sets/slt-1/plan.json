@@ -1,0 +1,149 @@
+{
+ "case": "slt",
+ "cut_instance_signals_named": [],
+ "cut_lines_sha256": "b4bc74c9a9e8cbaf04a5282443513984b8f4ed3bec03290c77d0b3f6e80920f1",
+ "diff_added": 24,
+ "diff_check": "pass",
+ "diff_removed": 8,
+ "engine_jobs": 8,
+ "helper_lines_sha256": "2554d31e5d6de71b8be8ba0284f4ac9aad7e5a4af768daf381f2978bba0f147c",
+ "helper_names": [
+  "civ_ih_1",
+  "civ_ih_2",
+  "civ_ih_3",
+  "civ_ih_4"
+ ],
+ "helper_source_script": "<site-root>/artifacts/boundary-rfram-20261201/stage-u/con/finals-m2c/ru-c-slt-1-cut-1363s/cut/script.tcl",
+ "helpers_match_import_record": true,
+ "helpers_name_cut_instance_signals": [],
+ "limit_s": 1363,
+ "load_tcl": "<site-root>/artifacts/boundary-rfram-20261201/stage-u/con/cells/ru-c-slt-1/job/prepared/load.tcl",
+ "load_tcl_sha256": "814bfc012e61c0c59cf612167dcb1b1d6caf38ad4145aebf905ce4e3a2a54bf1",
+ "m2c_final_dispatch_offset_s": 411.8679780960083,
+ "reference_script": "<site-root>/artifacts/boundary-rfram-20261201/stage-u/con/finals-m2c/ru-c-slt-1-cut-1363s/cut/script.tcl",
+ "reference_sha256": "5a4b7f993b991f45ffa7affe98cfba1f3721609931eea33eb1c4ff8a8f9c19cb",
+ "removed_contracts": [
+  "civ_hc_c1_b517cf8c19f1",
+  "civ_hc_c2_77e10f4beb47"
+ ],
+ "schema": "stage-ad-set-1",
+ "script": "<site-root>/artifacts/boundary-rfram-20261201/stage-ad/sets/slt-1/script.tcl",
+ "script_sha256": "1c3a8c5419cc6a8a44dbc6244ba758864c5a70116f1a340ab4208169b7780646",
+ "seed_block_sha256": "2b78115cd4a9090144899784c4c91233aadacb5dc0639a823b8c009bbbfe1b72",
+ "seed_contracts": [
+  {
+   "name": "civ_hc_seed_c1_aca03d3a9ea3",
+   "source_id": "c1_aca03d3a9ea3",
+   "source_round": 1,
+   "text_sha256": "e6173f75a36efa327f2ba35dfc1b2466419e6233c37a30476df01bc176742022"
+  },
+  {
+   "name": "civ_hc_seed_c1_9e2c394fb6a4",
+   "source_id": "c1_9e2c394fb6a4",
+   "source_round": 2,
+   "text_sha256": "08647200793230d3216a62eec09c08abb51fe31f5a713e27762226271747f689"
+  },
+  {
+   "name": "civ_hc_seed_c2_a185660a316c",
+   "source_id": "c2_a185660a316c",
+   "source_round": 2,
+   "text_sha256": "18dc996d7b3d7a4ccdb4dd5c8d2b84a8def60f777b69b4f3f0b38bffa60ae8b9"
+  },
+  {
+   "name": "civ_hc_seed_c1_bc70886f308c",
+   "source_id": "c1_bc70886f308c",
+   "source_round": 3,
+   "text_sha256": "48615c590d17b75bbade52ab472c4bedeb321f6dee6f574114ab3facf0183020"
+  },
+  {
+   "name": "civ_hc_seed_c1_3ebfbcb56bed",
+   "source_id": "c1_3ebfbcb56bed",
+   "source_round": 4,
+   "text_sha256": "015173f39ad9bc88778269d25a387b3619744fd2eef132b14cc67ae9ede6b89f"
+  },
+  {
+   "name": "civ_hc_seed_c1_0d00e9a73f03",
+   "source_id": "c1_0d00e9a73f03",
+   "source_round": 5,
+   "text_sha256": "c64f66b367990fff2ae605ad178c4086bc1f45393d4c656b67ee7b994e75bf10"
+  },
+  {
+   "name": "civ_hc_seed_c1_a64975be9c5a",
+   "source_id": "c1_a64975be9c5a",
+   "source_round": 6,
+   "text_sha256": "88c236acc9c29da8fcf6129ffa33f9084e0366c127f63516f94ff71eed4ef589"
+  },
+  {
+   "name": "civ_hc_seed_c1_90810d986bf2",
+   "source_id": "c1_90810d986bf2",
+   "source_round": 7,
+   "text_sha256": "74195cbeda3f69265b8b19073c61f35992dcd1e54be62a212bf90ae2cdd3ae44"
+  },
+  {
+   "name": "civ_hc_seed_c1_5fad2da6c332",
+   "source_id": "c1_5fad2da6c332",
+   "source_round": 8,
+   "text_sha256": "2bda772a7447dec4c7b825fd99fe734f5062045ced8f3767e4d4fd596faf1b01"
+  },
+  {
+   "name": "civ_hc_seed_c2_326f455791a9",
+   "source_id": "c2_326f455791a9",
+   "source_round": 8,
+   "text_sha256": "9973e214055c7e188336a3c389f49c6b5d9cf3038f4d57e0ad189745b7fd502f"
+  }
+ ],
+ "seed_file": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/seeds/rx-bc-bge-rcasf-n10-1.json",
+ "seed_file_sha256": "ac1a8eaa1056359f90658e5f095ca8ecaac7b80928325bf2fc2764f679bb3d63",
+ "seed_names": [
+  "civ_hc_seed_c1_aca03d3a9ea3",
+  "civ_hc_seed_c1_9e2c394fb6a4",
+  "civ_hc_seed_c2_a185660a316c",
+  "civ_hc_seed_c1_bc70886f308c",
+  "civ_hc_seed_c1_3ebfbcb56bed",
+  "civ_hc_seed_c1_0d00e9a73f03",
+  "civ_hc_seed_c1_a64975be9c5a",
+  "civ_hc_seed_c1_90810d986bf2",
+  "civ_hc_seed_c1_5fad2da6c332",
+  "civ_hc_seed_c2_326f455791a9"
+ ],
+ "seed_source": "bge",
+ "seed_source_cell": "rx-bc-bge-rcasf-n10-1",
+ "seed_template_finals": [
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-add-rcasfs-bge-1-cut-1630s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-andi-rcasfs-bge-1-cut-1619s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-jalr-rcasfs-bge-1-cut-1631s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-srai-rcasfs-bge-1-cut-1632s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-sw-rcasfs-bge-1-cut-1629s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-xori-rcasfs-bge-1-cut-1628s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-add-rcasfs-bge-1-cut-1198s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-andi-rcasfs-bge-1-cut-1212s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-jalr-rcasfs-bge-1-cut-1430s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-sb-rcasfs-bge-1-cut-1239s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-slt-rcasfs-bge-1-cut-1629s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-srai-rcasfs-bge-1-cut-1235s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-sw-rcasfs-bge-1-cut-1279s/cut/script.tcl",
+  "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-m1r-xori-rcasfs-bge-1-cut-1237s/cut/script.tcl"
+ ],
+ "seeded_bc_crosscheck": {
+  "compared_with": null,
+  "result": "no stored seeded BC final for this case and source"
+ },
+ "set_id": "slt-1",
+ "stage_aa_stored_cut_times": {
+  "PC": {
+   "engine": "Tri",
+   "engine_local": "26.31103801727295",
+   "s": 249.83,
+   "status": "proven"
+  },
+  "RD": {
+   "engine": "Hp",
+   "engine_local": "3.947925090789795",
+   "s": 4.26,
+   "status": "proven"
+  }
+ },
+ "stored_civ_tcl_sha256": "8773f23a1f72cdcd57c36f0273b7a58ba02edd155f6add4b8d781092f13ae59d",
+ "tool_sha256": "b174acb0d3cd8e93c45fbabe733415d5aa1bbfae1375eed92fad50a26ed80246",
+ "watchdog_s": 1483
+}

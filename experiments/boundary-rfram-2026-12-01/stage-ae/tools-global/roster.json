@@ -1,0 +1,69 @@
+{
+ "protocol": "boundary-rfram-2026-12-01/stage-ae/PROTOCOL-DRAFT.md",
+ "label": "Stage AE global flow (BH arm, shared prefix for M2-con and the rf_ram_if third final), nine cases, draw 5: ae-g-<case>-5; host chosen at launch (--host); config host is only the preflight default",
+ "cells": {
+  "add-5": {
+   "case": "add",
+   "cell": "ae-g-add-5",
+   "config": "roots/add-5/config.json",
+   "outputs": "roots/add-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/add-5"
+  },
+  "xori-5": {
+   "case": "xori",
+   "cell": "ae-g-xori-5",
+   "config": "roots/xori-5/config.json",
+   "outputs": "roots/xori-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/xori-5"
+  },
+  "srai-5": {
+   "case": "srai",
+   "cell": "ae-g-srai-5",
+   "config": "roots/srai-5/config.json",
+   "outputs": "roots/srai-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/srai-5"
+  },
+  "jalr-5": {
+   "case": "jalr",
+   "cell": "ae-g-jalr-5",
+   "config": "roots/jalr-5/config.json",
+   "outputs": "roots/jalr-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/jalr-5"
+  },
+  "sw-5": {
+   "case": "sw",
+   "cell": "ae-g-sw-5",
+   "config": "roots/sw-5/config.json",
+   "outputs": "roots/sw-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/sw-5"
+  },
+  "bge-5": {
+   "case": "bge",
+   "cell": "ae-g-bge-5",
+   "config": "roots/bge-5/config.json",
+   "outputs": "roots/bge-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/bge-5"
+  },
+  "andi-5": {
+   "case": "andi",
+   "cell": "ae-g-andi-5",
+   "config": "roots/andi-5/config.json",
+   "outputs": "roots/andi-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/andi-5"
+  },
+  "sb-5": {
+   "case": "sb",
+   "cell": "ae-g-sb-5",
+   "config": "roots/sb-5/config.json",
+   "outputs": "roots/sb-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/sb-5"
+  },
+  "slt-5": {
+   "case": "slt",
+   "cell": "ae-g-slt-5",
+   "config": "roots/slt-5/config.json",
+   "outputs": "roots/slt-5/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ae/global/slt-5"
+  }
+ }
+}
