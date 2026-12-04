@@ -1,0 +1,446 @@
+{
+ "cell": "rw-m1r-sw-1",
+ "host": "eda-3",
+ "outcome": "completed",
+ "lane_released": true,
+ "learning": {
+  "outcome": "finished",
+  "unattended_outcome": "finished:proved_under_certified_contracts_and_local_helpers",
+  "loop_outcome": "proved_under_certified_contracts_and_local_helpers",
+  "route_complete": true,
+  "route_note": null,
+  "end_offset": 893.8319527469575,
+  "cutoff": null
+ },
+ "credit": {
+  "full_case_credited": true,
+  "pc": {
+   "credited": true,
+   "offset_seconds": 893.8319527469575,
+   "stage": "learning"
+  },
+  "rd": {
+   "credited": true,
+   "offset_seconds": 163.31729333102703,
+   "stage": "learning"
+  }
+ },
+ "credited_within_900": {
+  "rd": true,
+  "pc": true
+ },
+ "credited_within_1800": {
+  "rd": true,
+  "pc": true
+ },
+ "model_turns": [
+  {
+   "turn": "helper-2-9e290658d41515a9",
+   "seconds": 91.59777616523206,
+   "returncode": 0
+  },
+  {
+   "turn": "helper-3-743c5f291f928aaa",
+   "seconds": 56.619380708783865,
+   "returncode": 0
+  },
+  {
+   "turn": "helper-4-7d1ccc5d6f6cafc5",
+   "seconds": 124.70131487585604,
+   "returncode": 0
+  },
+  {
+   "turn": "round-1-f4add139fb318e02",
+   "seconds": 24.620290208607912,
+   "returncode": 0
+  }
+ ],
+ "model_seconds_total": 297.5387619584799,
+ "native_calls_learning": [
+  {
+   "kind": "consumer",
+   "run_id": "20261202T122902Z-serv_hierarchy-serv_insn_sw-consumer-33bb3d99f204",
+   "engine_jobs": 8,
+   "queue_seconds": 0.03301227977499366,
+   "elapsed_seconds": 10.437123988987878
+  },
+  {
+   "kind": "replay",
+   "run_id": "20261202T122921Z-serv_hierarchy-serv_insn_sw-replay-7d97941c0b29",
+   "engine_jobs": 8,
+   "queue_seconds": 0.02042598114348948,
+   "elapsed_seconds": 8.262845094082877
+  },
+  {
+   "kind": "replay",
+   "run_id": "20261202T122912Z-serv_hierarchy-serv_insn_sw-replay-52f1af08153a",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01997706783004105,
+   "elapsed_seconds": 8.25865157181397
+  },
+  {
+   "kind": "blocking",
+   "run_id": "20261202T122957Z-serv_hierarchy-serv_insn_sw-blocking-084e52c32c57",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012615068117156625,
+   "elapsed_seconds": 11.767281957203522
+  },
+  {
+   "kind": "provider",
+   "run_id": "20261202T123009Z-serv_hierarchy-serv_insn_sw-provider-ae1a05ad9776",
+   "engine_jobs": 8,
+   "queue_seconds": 0.021167051047086716,
+   "elapsed_seconds": 15.590260192984715
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261202T123025Z-serv_hierarchy-serv_insn_sw-consumer-e662c644568b",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012744958978146315,
+   "elapsed_seconds": 70.1362628028728
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261202T123136Z-serv_hierarchy-serv_insn_sw-sst-24609f31ba8f",
+   "engine_jobs": 8,
+   "queue_seconds": 0.0120517339091748,
+   "elapsed_seconds": 7.91237505688332
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261202T123322Z-serv_hierarchy-serv_insn_sw-hgate-9fdf00d2c92d",
+   "engine_jobs": 8,
+   "queue_seconds": 0.018969396827742457,
+   "elapsed_seconds": 32.90184973785654
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T123356Z-serv_hierarchy-serv_insn_sw-hproof-f4f004897424",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01904225698672235,
+   "elapsed_seconds": 9.21660054801032
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261202T123407Z-serv_hierarchy-serv_insn_sw-consumer-7a92a1439cc2",
+   "engine_jobs": 8,
+   "queue_seconds": 0.020380296045914292,
+   "elapsed_seconds": 69.16396248200908
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261202T123518Z-serv_hierarchy-serv_insn_sw-sst-b23f7b6e6196",
+   "engine_jobs": 8,
+   "queue_seconds": 0.019732311135157943,
+   "elapsed_seconds": 7.868991179158911
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261202T123635Z-serv_hierarchy-serv_insn_sw-hgate-57712191e0e6",
+   "engine_jobs": 8,
+   "queue_seconds": 0.010734358103945851,
+   "elapsed_seconds": 35.395098086912185
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T123723Z-serv_hierarchy-serv_insn_sw-hproof-c3f90e5273cd",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01912721013650298,
+   "elapsed_seconds": 9.32302566501312
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T123712Z-serv_hierarchy-serv_insn_sw-hproof-bea9b63a9065",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011815933976322412,
+   "elapsed_seconds": 9.411682103993371
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261202T123736Z-serv_hierarchy-serv_insn_sw-consumer-5163b146af1c",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01863673678599298,
+   "elapsed_seconds": 69.0486716569867
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261202T123847Z-serv_hierarchy-serv_insn_sw-sst-abac49644713",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012917381012812257,
+   "elapsed_seconds": 7.8149782998953015
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261202T124127Z-serv_hierarchy-serv_insn_sw-hgate-bf59230ab604",
+   "engine_jobs": 8,
+   "queue_seconds": 0.019053058931604028,
+   "elapsed_seconds": 36.102696205023676
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T124254Z-serv_hierarchy-serv_insn_sw-hproof-428dbc1f777a",
+   "engine_jobs": 8,
+   "queue_seconds": 0.019437683979049325,
+   "elapsed_seconds": 14.579042913857847
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T124205Z-serv_hierarchy-serv_insn_sw-hproof-2a3c49168832",
+   "engine_jobs": 8,
+   "queue_seconds": 0.019750954117625952,
+   "elapsed_seconds": 47.29991108295508
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261202T124315Z-serv_hierarchy-serv_insn_sw-consumer-41a0a2b763ce",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011124090058729053,
+   "elapsed_seconds": 36.418965531047434
+  }
+ ],
+ "final": {
+  "launched": false,
+  "label": null,
+  "reason": "natural_completion_learning",
+  "final": null,
+  "limit_seconds": null,
+  "dispatch_offset": null,
+  "end_offset": null,
+  "status": null,
+  "refusal": null,
+  "problems": null,
+  "targets": null,
+  "cut_targets": null,
+  "cut_call": null,
+  "cut_evidence": null,
+  "assumed": null,
+  "width_problems": null
+ },
+ "server": {
+  "cell": "rw-m1r-sw-1",
+  "driving_property": "pc",
+  "policy": {
+   "max_c_rounds": 2,
+   "max_candidates": 3,
+   "shapes": [
+    "hold_v1",
+    "capture_v1",
+    "prev_v1"
+   ]
+  },
+  "m1": {
+   "h_after_c_rounds": 1,
+   "h_batch_cap": 4,
+   "label": "development_pilot",
+   "max_h_batches": 1,
+   "max_helpers": 2,
+   "residual_depth": 3
+  },
+  "rounds": [
+   {
+    "round": 1,
+    "outcome": "certified",
+    "consumer_targets": {
+     "pc": "abstract_cex_unresolved",
+     "rd": "abstract_cex_unresolved"
+    },
+    "replays": {
+     "pc": "spurious_for_this_projection",
+     "rd": "spurious_for_this_projection"
+    },
+    "contract_response": {
+     "status": "contracts",
+     "origin": "claude-cli:claude-opus-5-5"
+    },
+    "contracts": [
+     {
+      "name": "c1_dafbb01622e8",
+      "shape": "prev_v1",
+      "expression": "((i_raddr >> 4) == 10'h000) |=> (o_rdata == 2'b00)",
+      "gate": "blocked",
+      "provider": "proved"
+     }
+    ],
+    "not_admitted": [],
+    "gate_baseline": "covered",
+    "progress": {
+     "basis": "individually blocked in the revalidated gate, independently proved by a provider bound to that gate, and imported with a closed transfer",
+     "by": [
+      "c1_dafbb01622e8"
+     ],
+     "dropped_prior_certified": [],
+     "gate_run_id": "20261202T122957Z-serv_hierarchy-serv_insn_sw-blocking-084e52c32c57",
+     "old_witness_excluded": true,
+     "retry_run_id": "20261202T123025Z-serv_hierarchy-serv_insn_sw-consumer-e662c644568b",
+     "retry_targets": {
+      "pc": "pending",
+      "rd": "proved"
+     },
+     "target": "pc",
+     "transfer_closed": true
+    }
+   },
+   {
+    "round": 2,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": null,
+     "target": "pc",
+     "sst": "<site-root>/artifacts/boundary-rfram-20261201/stage-w/cells/rw-m1r-sw-1/job/phases/sst-1658068a8de9",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_decode_opcode_matches_rvfi_insn": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.state.o_cnt_en || (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2])",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_decode_opcode_matches_rvfi_insn": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.state.o_cnt_en || (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2])",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 3,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": {
+      "depth": 3
+     },
+     "target": "pc",
+     "sst": "<site-root>/artifacts/boundary-rfram-20261201/stage-w/cells/rw-m1r-sw-1/job/phases/sst-91bcf25dbe9b",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_ibus_cyc_excludes_counting": {
+       "expression": "!wrapper.uut.cpu.state.o_ibus_cyc || !wrapper.uut.cpu.state.o_cnt_en",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      },
+      "h_rvfi_valid_counter_wrapped": {
+       "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0)",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_ibus_cyc_excludes_counting": {
+       "expression": "!wrapper.uut.cpu.state.o_ibus_cyc || !wrapper.uut.cpu.state.o_cnt_en",
+       "verdict": "proved_local",
+       "native_problem": null
+      },
+      "h_rvfi_valid_counter_wrapped": {
+       "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0)",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 4,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": {
+      "batch": 3,
+      "depth": 3
+     },
+     "target": "pc",
+     "sst": "<site-root>/artifacts/boundary-rfram-20261201/stage-w/cells/rw-m1r-sw-1/job/phases/sst-4d04e0fb81a9",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_debug_pc_word_aligned": {
+       "expression": "wrapper.uut.cpu.gen_debug.debug.pc[1:0] == 2'b00",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      },
+      "h_ibus_adr_tracks_debug_pc": {
+       "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.ctrl.o_ibus_adr << (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)) == ((wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)) << (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)))",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_debug_pc_word_aligned": {
+       "expression": "wrapper.uut.cpu.gen_debug.debug.pc[1:0] == 2'b00",
+       "verdict": "proved_local",
+       "native_problem": null
+      },
+      "h_ibus_adr_tracks_debug_pc": {
+       "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.ctrl.o_ibus_adr << (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)) == ((wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)) << (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.state.o_cnt << 2) + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)) : 0)))",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 5,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "proved",
+     "rd": "proved"
+    },
+    "replays": {}
+   }
+  ],
+  "phases": [
+   "blocking-b76c9632af43",
+   "consumer-1c9c91807e2c",
+   "consumer-5d8650cb0e1d",
+   "consumer-8caef20fcc5b",
+   "consumer-926962076eb9",
+   "consumer-e0ef6d0d5fa9",
+   "hgate-401078bc92a2",
+   "hgate-baacb1277275",
+   "hgate-f1d1e56218ae",
+   "hproof-1f1d3bc3c34d",
+   "hproof-6636aa6317e0",
+   "hproof-7c4ae84450b1",
+   "hproof-da8fbb609ac9",
+   "hproof-e5df7924d294",
+   "provider-4bf7c93fbc13",
+   "replay-119b33f5a294",
+   "replay-f41e5520f0f1",
+   "sst-1658068a8de9",
+   "sst-4d04e0fb81a9",
+   "sst-91bcf25dbe9b"
+  ]
+ },
+ "attribution": {
+  "exit": 1,
+  "attributed": false,
+  "problems": [
+   "0 final directories for this cell (need 1)"
+  ]
+ }
+}

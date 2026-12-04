@@ -1,0 +1,9 @@
+{
+ "stage-ag/tools/ag_con.py": "dba0e85ce1b071135954160504a53be68ad54ff877ba18941ff572003b0246d4",
+ "stage-ag/tools/ag_g.py": "008f680bafa71b1b967532afa16236e3c15eb4e43b39703079049d290d5e6c01",
+ "stage-ag/tools/ag_show.py": "cd4e0d459723c63317e958ba2eba031fc409c7958396a44812e4b31e410e4de8",
+ "stage-ag/tools/pins.json": "2215563193e3511022ccf1c9160268e87dbc2fb4ce5239313386fb8f4c983d95",
+ "stage-ag/tools/server/ag_attrib.py": "2f92645feb4ffe635320665271fa42d63cb89704c812277167a2f883924988b8",
+ "stage-ag/tools/server/agaudit_tail.py": "f85b012b8acfa5fd2161fb14df286b0bc1d62be287d13fc7a6d1dbbc968824c3",
+ "stage-ag/tools/server/bgcl8g.py": "a96a39a052a53a86a621d7ba9023b800ab19f2138a5e3ba1b82d2e7985cd431c"
+}

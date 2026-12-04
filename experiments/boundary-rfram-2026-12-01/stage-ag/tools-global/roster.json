@@ -1,0 +1,62 @@
+{
+ "cells": {
+  "add-6": {
+   "case": "add",
+   "cell": "ag-g-add-6",
+   "config": "roots/add-6/config.json",
+   "outputs": "roots/add-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/add-6"
+  },
+  "add-7": {
+   "case": "add",
+   "cell": "ag-g-add-7",
+   "config": "roots/add-7/config.json",
+   "outputs": "roots/add-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/add-7"
+  },
+  "bge-6": {
+   "case": "bge",
+   "cell": "ag-g-bge-6",
+   "config": "roots/bge-6/config.json",
+   "outputs": "roots/bge-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/bge-6"
+  },
+  "bge-7": {
+   "case": "bge",
+   "cell": "ag-g-bge-7",
+   "config": "roots/bge-7/config.json",
+   "outputs": "roots/bge-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/bge-7"
+  },
+  "sw-6": {
+   "case": "sw",
+   "cell": "ag-g-sw-6",
+   "config": "roots/sw-6/config.json",
+   "outputs": "roots/sw-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/sw-6"
+  },
+  "sw-7": {
+   "case": "sw",
+   "cell": "ag-g-sw-7",
+   "config": "roots/sw-7/config.json",
+   "outputs": "roots/sw-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/sw-7"
+  },
+  "xori-6": {
+   "case": "xori",
+   "cell": "ag-g-xori-6",
+   "config": "roots/xori-6/config.json",
+   "outputs": "roots/xori-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/xori-6"
+  },
+  "xori-7": {
+   "case": "xori",
+   "cell": "ag-g-xori-7",
+   "config": "roots/xori-7/config.json",
+   "outputs": "roots/xori-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ag/global/xori-7"
+  }
+ },
+ "label": "Stage AG global flow (BH arm with the global helper-batch cap N = 4; shared prefix for the M3 cut final), cases add / sw / xori / bge, draws 6 and 7: ag-g-<case>-<d>; host chosen at launch (--host); config host is only the preflight default",
+ "protocol": "boundary-rfram-2026-12-01/stage-ag/PROTOCOL-DRAFT.md"
+}

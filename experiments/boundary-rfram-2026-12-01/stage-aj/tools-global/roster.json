@@ -1,0 +1,41 @@
+{
+ "cells": {
+  "bge-10": {
+   "case": "bge",
+   "cell": "ag-g-bge-10",
+   "config": "roots/bge-10/config.json",
+   "outputs": "roots/bge-10/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aj/global/bge-10"
+  },
+  "bge-8": {
+   "case": "bge",
+   "cell": "ag-g-bge-8",
+   "config": "roots/bge-8/config.json",
+   "outputs": "roots/bge-8/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aj/global/bge-8"
+  },
+  "bge-9": {
+   "case": "bge",
+   "cell": "ag-g-bge-9",
+   "config": "roots/bge-9/config.json",
+   "outputs": "roots/bge-9/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aj/global/bge-9"
+  },
+  "jalr-6": {
+   "case": "jalr",
+   "cell": "ag-g-jalr-6",
+   "config": "roots/jalr-6/config.json",
+   "outputs": "roots/jalr-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aj/global/jalr-6"
+  },
+  "jalr-7": {
+   "case": "jalr",
+   "cell": "ag-g-jalr-7",
+   "config": "roots/jalr-7/config.json",
+   "outputs": "roots/jalr-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aj/global/jalr-7"
+  }
+ },
+ "label": "Stage AJ global flow (the Stage AG cell at cap 4, unchanged): bge draws 8-10, jalr draws 6-7; ids ag-g-<case>-<d>",
+ "protocol": "boundary-rfram-2026-12-01/stage-aj/PROTOCOL-DRAFT.md"
+}

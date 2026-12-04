@@ -1,0 +1,21 @@
+{
+ "cells": {
+  "jalr-6": {
+   "case": "jalr",
+   "cell": "ak-g-jalr-6",
+   "config": "roots/jalr-6/config.json",
+   "outputs": "roots/jalr-6/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ak/global/jalr-6"
+  },
+  "jalr-7": {
+   "case": "jalr",
+   "cell": "ak-g-jalr-7",
+   "config": "roots/jalr-7/config.json",
+   "outputs": "roots/jalr-7/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-ak/global/jalr-7"
+  }
+ },
+ "driver": "rd (Stage AK override; table default pc)",
+ "label": "Stage AK global flow: the Stage AG cell at cap 4 with jalr driven by RD (override; table default pc); ids ak-g-jalr-<d>",
+ "protocol": "boundary-rfram-2026-12-01/stage-ak/PROTOCOL-DRAFT.md"
+}
