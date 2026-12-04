@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    {
+      "id": "h_small_q",
+      "expression": "q[2:1] == 2'b00",
+      "rationale": "Reset and the reachable transitions keep q in states 0 and 1.",
+      "signals": ["q"]
+    },
+    {
+      "id": "h_q_zero",
+      "expression": "q == 3'd0",
+      "rationale": "Check whether q stays at the reset value.",
+      "signals": ["q"]
+    }
+  ]
+}

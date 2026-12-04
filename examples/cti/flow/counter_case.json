@@ -1,0 +1,8 @@
+{
+  "rtl": "gray_counter.sv",
+  "top": "gray_counter_fixture",
+  "target": "P",
+  "clock": "clk",
+  "reset": "rst",
+  "initial_prove_seconds": 1
+}

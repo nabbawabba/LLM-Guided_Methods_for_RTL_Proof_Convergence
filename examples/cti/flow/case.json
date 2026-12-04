@@ -1,0 +1,7 @@
+{
+  "rtl": "p_only.sv",
+  "top": "helper_flow_fixture",
+  "target": "P",
+  "clock": "clk",
+  "reset": "rst"
+}

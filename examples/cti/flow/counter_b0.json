@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "case_id": "gray_counter_fixture",
+  "scope": "unbounded_safety",
+  "original_targets": [
+    "<embedded>::gray_counter_fixture.P"
+  ],
+  "b0_script": "counter_b0.tcl",
+  "inputs": {
+    "counter_b0.tcl": "54d4a0c67b03e5befcbf48345a85bde79121ba06164a1af0ef2263e5c359189f",
+    "gray_counter.sv": "2e80d314fc6cf63256cd774e2cfdb7a57c5a9656d2ac208d3994012baa9e86e9"
+  },
+  "environment": [
+    "counter_b0.tcl",
+    "gray_counter.sv"
+  ],
+  "settings": {
+    "execution_mode": "serial",
+    "engine_mode": "auto",
+    "engine_jobs": 1,
+    "prove_limit_seconds": 60,
+    "watchdog_seconds": 120,
+    "queue_timeout_seconds": 300
+  }
+}
