@@ -1,0 +1,12 @@
+{
+  "model_id": "offline-fixture",
+  "backend_id": "offline-fixture",
+  "candidates": [
+    {
+      "id": "h_mask_always_one",
+      "expression": "c.flip_mask == 24'h000001",
+      "rationale": "Offline control fixture, hand-written, not model output and not an answer shown in any real prompt. Intent: exercise the refuted-helper path. The mask of the unchanged gray provider only equals one while the parity of the count is even, so this invariant is expected to be refuted on its own in the grouped providers. The control checks that a refuted helper is discarded, is assumed nowhere, exports its own initialized counterexample bound to its own query, and refutes neither the contract nor the original property.",
+      "signals": ["c.flip_mask"]
+    }
+  ]
+}

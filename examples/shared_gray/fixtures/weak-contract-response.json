@@ -1,0 +1,12 @@
+{
+  "model_id": "offline-fixture",
+  "backend_id": "offline-fixture",
+  "candidates": [
+    {
+      "id": "c_bad_exclusion_weak_control",
+      "expression": "!(step && gray_count == 24'h800000 && binary_count != 24'hffffff)",
+      "rationale": "Offline capability control, hand-written, not model output and not an answer shown in any real prompt. It is the already reviewed bad_exclusion template of this case, used here only because this exact expression naturally times out in the grouped providers at the unchanged 15 second provider budget while the Gray relation proves. Intent: reach the stalled-contract branch of the inner lane with no budget change and no weakened gate, so the step query, the counterexample to induction, one bounded helper batch, the certificates and the conditional retry can be exercised natively. This is a control for that path, not a claim that the inner lane is needed or better: actual generation on this toy produced a strong contract that proved directly, and the Gray relation itself is the stronger contract here.",
+      "signals": ["binary_count", "gray_count", "step"]
+    }
+  ]
+}

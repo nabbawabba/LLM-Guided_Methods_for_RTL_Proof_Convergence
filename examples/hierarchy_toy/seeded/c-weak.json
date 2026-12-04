@@ -1,0 +1,1 @@
+{"candidates": [{"id": "c_seeded_phase_weak", "expression": "en || ph != 2'h3", "rationale": "Seeded deterministic control, hand-written, not model output: true but insufficient, it allows phase 3 while en is high.", "signals": ["en", "ph"]}]}

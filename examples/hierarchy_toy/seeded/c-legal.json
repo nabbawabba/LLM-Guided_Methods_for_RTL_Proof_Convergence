@@ -1,0 +1,1 @@
+{"candidates": [{"id": "c_seeded_phase_legal", "expression": "ph != 2'h3", "rationale": "Seeded deterministic control, hand-written, not model output: the MOD=3 phase never reaches 3.", "signals": ["ph"]}]}

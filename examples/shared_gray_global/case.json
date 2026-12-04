@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "case_id": "shared_gray_m2_connected",
+  "scope": "unbounded_safety",
+  "rtl": "../m2_counter/design.sv",
+  "rtl_sha256": "35a5321eb4f98caec959ed510b103ff09ce94685d4c0a168941cc9867130ca26",
+  "top": "m2_connected",
+  "target": "P",
+  "native_assertion_roster": [
+    "<embedded>::m2_connected.P"
+  ],
+  "native_assumption_roster": [],
+  "clock": "clk",
+  "clock_sampling": "posedge clk",
+  "reset": "rst",
+  "original_property": "@(posedge clk) !bad",
+  "b0_script": "b0.tcl",
+  "settings": {
+    "execution_mode": "serial",
+    "engine_mode": "auto",
+    "engine_jobs": 1,
+    "prove_limit_seconds": 5,
+    "watchdog_seconds": 35,
+    "queue_timeout_seconds": 300
+  },
+  "bh_budgets": {
+    "initial": 5,
+    "sst": 5,
+    "candidate": 5,
+    "recheck": 5,
+    "target_retry": 5
+  },
+  "limits": {
+    "max_rounds": 2,
+    "max_candidates_per_round": 2
+  }
+}

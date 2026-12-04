@@ -1,0 +1,12 @@
+{
+  "model_id": "offline-fixture",
+  "backend_id": "offline-fixture",
+  "candidates": [
+    {
+      "id": "c_counters_agree",
+      "expression": "gray_count == binary_count",
+      "rationale": "Offline control fixture, hand-written, not model output and not an answer shown in any real prompt. Intent: exercise the false-contract path end to end. This interface contract is refutable in the grouped providers, because the Gray output differs from the binary counter as soon as the counter leaves 0, so the provider query should return an initialized counterexample, the contract should be discarded without ever being imported, and the exported provider waveform metadata should bind to that query's own property and trace id.",
+      "signals": ["binary_count", "gray_count"]
+    }
+  ]
+}

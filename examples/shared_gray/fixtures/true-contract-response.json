@@ -1,0 +1,12 @@
+{
+  "model_id": "offline-fixture",
+  "backend_id": "offline-fixture",
+  "candidates": [
+    {
+      "id": "c_gray_binary_relation",
+      "expression": "gray_count == (binary_count ^ (binary_count >> 1))",
+      "rationale": "Offline control fixture, hand-written, not model output and not an answer shown in any real prompt. Intent: exercise the proved path end to end. This relation between the two provider outputs is expected to hold in the grouped providers and to be strong enough to close the conditional original target once it is transferred, so the lane should prove the contract natively, readmit and transfer it under the pinned digests, and then query the original property conditionally. Whether it actually proves and actually suffices is decided by Jasper, not by this file.",
+      "signals": ["binary_count", "gray_count"]
+    }
+  ]
+}

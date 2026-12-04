@@ -1,0 +1,1 @@
+{"candidates": [{"id": "c_seeded_phase_false", "expression": "ph != 2'h2", "rationale": "Seeded deterministic control, hand-written, not model output: false, phase 2 is reachable after two enabled cycles.", "signals": ["ph"]}]}
