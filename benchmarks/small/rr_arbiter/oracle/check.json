@@ -1,0 +1,39 @@
+{
+  "top": "rr_top",
+  "params": {
+    "N": 3,
+    "IW": 2
+  },
+  "reset": "rst",
+  "bmc_depth": 14,
+  "k_max": 10,
+  "probes": {
+    "locked": [
+      "u_arb.locked",
+      1
+    ],
+    "owner": [
+      "u_arb.owner",
+      2
+    ],
+    "busy": [
+      "busy",
+      3
+    ]
+  },
+  "helper": "(!busy[0] || (locked && owner == 2'd0)) && (!busy[1] || (locked && owner == 2'd1)) && (!busy[2] || (locked && owner == 2'd2))",
+  "wrong_helper": "!locked",
+  "escape": {
+    "init": {
+      "u_arb.locked": 0,
+      "g_cl[0].u_cl.st": 2,
+      "g_cl[1].u_cl.st": 0,
+      "g_cl[2].u_cl.st": 0
+    },
+    "hold": {
+      "want": 0,
+      "done": 0
+    },
+    "steps": 4
+  }
+}

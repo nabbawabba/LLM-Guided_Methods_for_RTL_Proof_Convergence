@@ -1,0 +1,37 @@
+{
+  "top": "sf_top",
+  "params": {
+    "AW": 2
+  },
+  "reset": "rst",
+  "bmc_depth": 14,
+  "k_max": 10,
+  "probes": {
+    "occ": [
+      "occ",
+      4
+    ],
+    "wptr": [
+      "wptr",
+      3
+    ],
+    "rptr": [
+      "rptr",
+      3
+    ]
+  },
+  "helper": "(occ == {1'b0, wptr - rptr}) && ((wptr - rptr) <= 3'd4)",
+  "wrong_helper": "occ == {1'b0, wptr}",
+  "escape": {
+    "init": {
+      "occ": 1,
+      "u_wr.wptr": 2,
+      "u_rd.rptr": 0
+    },
+    "hold": {
+      "push": 0,
+      "pop": 0
+    },
+    "steps": 4
+  }
+}

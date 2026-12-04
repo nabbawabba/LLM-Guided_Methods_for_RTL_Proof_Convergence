@@ -1,0 +1,7 @@
+{
+  "target_instance": "u_fifo",
+  "cut_candidates": [
+    "u_ret",
+    "u_src"
+  ]
+}
