@@ -1,0 +1,48 @@
+{
+ "protocol": "boundary-rfram-2026-12-01/stage-i/PROTOCOL.md",
+ "label": "Stage I global pair BH/M2: six first draws ri-g-<case>-1; host chosen at launch (--host); config host is only the preflight default",
+ "cells": {
+  "add": {
+   "case": "add",
+   "cell": "ri-g-add-1",
+   "config": "roots/add/config.json",
+   "outputs": "roots/add/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/add"
+  },
+  "xori": {
+   "case": "xori",
+   "cell": "ri-g-xori-1",
+   "config": "roots/xori/config.json",
+   "outputs": "roots/xori/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/xori"
+  },
+  "srai": {
+   "case": "srai",
+   "cell": "ri-g-srai-1",
+   "config": "roots/srai/config.json",
+   "outputs": "roots/srai/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/srai"
+  },
+  "jalr": {
+   "case": "jalr",
+   "cell": "ri-g-jalr-1",
+   "config": "roots/jalr/config.json",
+   "outputs": "roots/jalr/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/jalr"
+  },
+  "bge": {
+   "case": "bge",
+   "cell": "ri-g-bge-1",
+   "config": "roots/bge/config.json",
+   "outputs": "roots/bge/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/bge"
+  },
+  "sw": {
+   "case": "sw",
+   "cell": "ri-g-sw-1",
+   "config": "roots/sw/config.json",
+   "outputs": "roots/sw/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-i/global/sw"
+  }
+ }
+}

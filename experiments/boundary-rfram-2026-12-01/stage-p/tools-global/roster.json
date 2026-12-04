@@ -1,0 +1,132 @@
+{
+ "protocol": "boundary-rfram-2026-12-01/stage-p/PROTOCOL.md",
+ "label": "Stage P global flow (BH arm, shared prefix): rp-g-<case>-<d>, d = 1..3 (3 only if the operator decides); host chosen at launch (--host); config host is only the preflight default",
+ "cells": {
+  "add-1": {
+   "case": "add",
+   "cell": "rp-g-add-1",
+   "config": "roots/add-1/config.json",
+   "outputs": "roots/add-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/add-1"
+  },
+  "add-2": {
+   "case": "add",
+   "cell": "rp-g-add-2",
+   "config": "roots/add-2/config.json",
+   "outputs": "roots/add-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/add-2"
+  },
+  "add-3": {
+   "case": "add",
+   "cell": "rp-g-add-3",
+   "config": "roots/add-3/config.json",
+   "outputs": "roots/add-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/add-3"
+  },
+  "xori-1": {
+   "case": "xori",
+   "cell": "rp-g-xori-1",
+   "config": "roots/xori-1/config.json",
+   "outputs": "roots/xori-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/xori-1"
+  },
+  "xori-2": {
+   "case": "xori",
+   "cell": "rp-g-xori-2",
+   "config": "roots/xori-2/config.json",
+   "outputs": "roots/xori-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/xori-2"
+  },
+  "xori-3": {
+   "case": "xori",
+   "cell": "rp-g-xori-3",
+   "config": "roots/xori-3/config.json",
+   "outputs": "roots/xori-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/xori-3"
+  },
+  "srai-1": {
+   "case": "srai",
+   "cell": "rp-g-srai-1",
+   "config": "roots/srai-1/config.json",
+   "outputs": "roots/srai-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/srai-1"
+  },
+  "srai-2": {
+   "case": "srai",
+   "cell": "rp-g-srai-2",
+   "config": "roots/srai-2/config.json",
+   "outputs": "roots/srai-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/srai-2"
+  },
+  "srai-3": {
+   "case": "srai",
+   "cell": "rp-g-srai-3",
+   "config": "roots/srai-3/config.json",
+   "outputs": "roots/srai-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/srai-3"
+  },
+  "jalr-1": {
+   "case": "jalr",
+   "cell": "rp-g-jalr-1",
+   "config": "roots/jalr-1/config.json",
+   "outputs": "roots/jalr-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/jalr-1"
+  },
+  "jalr-2": {
+   "case": "jalr",
+   "cell": "rp-g-jalr-2",
+   "config": "roots/jalr-2/config.json",
+   "outputs": "roots/jalr-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/jalr-2"
+  },
+  "jalr-3": {
+   "case": "jalr",
+   "cell": "rp-g-jalr-3",
+   "config": "roots/jalr-3/config.json",
+   "outputs": "roots/jalr-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/jalr-3"
+  },
+  "bge-1": {
+   "case": "bge",
+   "cell": "rp-g-bge-1",
+   "config": "roots/bge-1/config.json",
+   "outputs": "roots/bge-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/bge-1"
+  },
+  "bge-2": {
+   "case": "bge",
+   "cell": "rp-g-bge-2",
+   "config": "roots/bge-2/config.json",
+   "outputs": "roots/bge-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/bge-2"
+  },
+  "bge-3": {
+   "case": "bge",
+   "cell": "rp-g-bge-3",
+   "config": "roots/bge-3/config.json",
+   "outputs": "roots/bge-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/bge-3"
+  },
+  "sw-1": {
+   "case": "sw",
+   "cell": "rp-g-sw-1",
+   "config": "roots/sw-1/config.json",
+   "outputs": "roots/sw-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/sw-1"
+  },
+  "sw-2": {
+   "case": "sw",
+   "cell": "rp-g-sw-2",
+   "config": "roots/sw-2/config.json",
+   "outputs": "roots/sw-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/sw-2"
+  },
+  "sw-3": {
+   "case": "sw",
+   "cell": "rp-g-sw-3",
+   "config": "roots/sw-3/config.json",
+   "outputs": "roots/sw-3/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-p/global/sw-3"
+  }
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "protocol": "boundary-rfram-2026-12-01/stage-u/PROTOCOL.md",
+ "label": "Stage U global flow (BH arm, shared prefix), new cases andi/sb/slt: ru-g-<case>-<d>, d = 1..2 (2 only as the one technical repeat unless the operator registers it); host chosen at launch (--host); config host is only the preflight default",
+ "cells": {
+  "andi-1": {
+   "case": "andi",
+   "cell": "ru-g-andi-1",
+   "config": "roots/andi-1/config.json",
+   "outputs": "roots/andi-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/andi-1"
+  },
+  "andi-2": {
+   "case": "andi",
+   "cell": "ru-g-andi-2",
+   "config": "roots/andi-2/config.json",
+   "outputs": "roots/andi-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/andi-2"
+  },
+  "sb-1": {
+   "case": "sb",
+   "cell": "ru-g-sb-1",
+   "config": "roots/sb-1/config.json",
+   "outputs": "roots/sb-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/sb-1"
+  },
+  "sb-2": {
+   "case": "sb",
+   "cell": "ru-g-sb-2",
+   "config": "roots/sb-2/config.json",
+   "outputs": "roots/sb-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/sb-2"
+  },
+  "slt-1": {
+   "case": "slt",
+   "cell": "ru-g-slt-1",
+   "config": "roots/slt-1/config.json",
+   "outputs": "roots/slt-1/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/slt-1"
+  },
+  "slt-2": {
+   "case": "slt",
+   "cell": "ru-g-slt-2",
+   "config": "roots/slt-2/config.json",
+   "outputs": "roots/slt-2/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-u/global/slt-2"
+  }
+ }
+}

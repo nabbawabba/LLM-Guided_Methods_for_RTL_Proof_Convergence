@@ -1,0 +1,1992 @@
+{
+ "counts_over_case_draws": {
+  "PC": {
+   "cut faster in both": 15,
+   "mixed": 3,
+   "pending somewhere": 3
+  },
+  "RD": {
+   "cut faster in both": 14,
+   "mixed": 2,
+   "pending somewhere": 5
+  }
+ },
+ "rows": [
+  {
+   "case_draw": "add-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.5099999999999998,
+    "cut": 1.08
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 9.04,
+    "cut": 7.72
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 8.53,
+    "cut": 6.64
+   }
+  },
+  {
+   "case_draw": "add-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 56.74000000000001,
+    "cut": 77.28000000000009
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 1147.55,
+    "cut": 772.56
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 1204.29,
+    "cut": 849.84
+   }
+  },
+  {
+   "case_draw": "add-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.010000000000000675,
+    "cut": 0.1100000000000001
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 5.53,
+    "cut": 1.14
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 5.52,
+    "cut": 1.25
+   }
+  },
+  {
+   "case_draw": "add-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 8.440000000000055,
+    "cut": 0.060000000000002274
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 1135.91,
+    "cut": 243.01
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 1127.47,
+    "cut": 242.95
+   }
+  },
+  {
+   "case_draw": "add-3",
+   "class": "mixed",
+   "noise_abs_s": {
+    "bh": 0.5,
+    "cut": 2.1499999999999986
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 25.59,
+    "cut": 23.26
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 25.09,
+    "cut": 25.41
+   }
+  },
+  {
+   "case_draw": "add-3",
+   "class": "mixed",
+   "noise_abs_s": {
+    "bh": 5.410000000000082,
+    "cut": 13.75
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 1074.35,
+    "cut": 1071.35
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 1079.76,
+    "cut": 1085.1
+   }
+  },
+  {
+   "case_draw": "xori-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 2.5,
+    "cut": 0.6699999999999999
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 8.03,
+    "cut": 4.84
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 10.53,
+    "cut": 5.51
+   }
+  },
+  {
+   "case_draw": "xori-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 18.99000000000001,
+    "cut": 76.63
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 964.89,
+    "cut": 738.91
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 983.88,
+    "cut": 815.54
+   }
+  },
+  {
+   "case_draw": "xori-4",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.9899999999999993,
+    "cut": 2.7600000000000002
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 6.03,
+    "cut": 3.82
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 7.02,
+    "cut": 6.58
+   }
+  },
+  {
+   "case_draw": "xori-4",
+   "class": "mixed",
+   "noise_abs_s": {
+    "bh": 4.650000000000034,
+    "cut": 393.57
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 444.93,
+    "cut": 826.13
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 440.28,
+    "cut": 432.56
+   }
+  },
+  {
+   "case_draw": "srai-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 16.400000000000006,
+    "cut": 6.379999999999999
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 141.53,
+    "cut": 23.78
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 157.93,
+    "cut": 30.16
+   }
+  },
+  {
+   "case_draw": "srai-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 252.14999999999998,
+    "cut": 30.970000000000027
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 1207.0,
+    "cut": 773.6
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 954.85,
+    "cut": 804.57
+   }
+  },
+  {
+   "case_draw": "srai-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 56.72,
+    "cut": 17.119999999999997
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 204.15,
+    "cut": 25.14
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 147.43,
+    "cut": 42.26
+   }
+  },
+  {
+   "case_draw": "srai-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 103.57999999999993,
+    "cut": 452.0899999999999
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 833.21,
+    "cut": 663.18
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 936.79,
+    "cut": 211.09
+   }
+  },
+  {
+   "case_draw": "sw-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.4499999999999957,
+    "cut": 0.7400000000000002
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 35.62,
+    "cut": 9.57
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 34.17,
+    "cut": 10.31
+   }
+  },
+  {
+   "case_draw": "sw-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 2.960000000000001,
+    "cut": 2.4000000000000004
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 39.14,
+    "cut": 9.99
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 36.18,
+    "cut": 12.39
+   }
+  },
+  {
+   "case_draw": "sw-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.0,
+    "cut": 2.089999999999999
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 9.03,
+    "cut": 6.28
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 9.03,
+    "cut": 8.37
+   }
+  },
+  {
+   "case_draw": "sw-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.5,
+    "cut": 2.13
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 11.04,
+    "cut": 6.54
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 10.54,
+    "cut": 8.67
+   }
+  },
+  {
+   "case_draw": "sw-3",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.5100000000000016,
+    "cut": 1.959999999999999
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 10.04,
+    "cut": 6.24
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 11.55,
+    "cut": 8.2
+   }
+  },
+  {
+   "case_draw": "sw-3",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.5,
+    "cut": 4.389999999999999
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 11.55,
+    "cut": 8.23
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 13.05,
+    "cut": 12.62
+   }
+  },
+  {
+   "case_draw": "andi-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.0,
+    "cut": 0.050000000000000044
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 4.52,
+    "cut": 1.3
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 5.52,
+    "cut": 1.25
+   }
+  },
+  {
+   "case_draw": "andi-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.5300000000000296,
+    "cut": 0.020000000000010232
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 445.9,
+    "cut": 222.3
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 446.43,
+    "cut": 222.28
+   }
+  },
+  {
+   "case_draw": "andi-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.0,
+    "cut": 0.020000000000000018
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 6.53,
+    "cut": 1.29
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 6.53,
+    "cut": 1.31
+   }
+  },
+  {
+   "case_draw": "andi-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 2.669999999999959,
+    "cut": 0.9299999999999784
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 437.41,
+    "cut": 243.48
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 440.08,
+    "cut": 242.55
+   }
+  },
+  {
+   "case_draw": "sb-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.0,
+    "cut": 0.3699999999999992
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 6.53,
+    "cut": 5.52
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 6.53,
+    "cut": 5.15
+   }
+  },
+  {
+   "case_draw": "sb-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 8.030000000000001,
+    "cut": 1.1099999999999994
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 65.22,
+    "cut": 8.6
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 57.19,
+    "cut": 7.49
+   }
+  },
+  {
+   "case_draw": "sb-2",
+   "class": "mixed",
+   "noise_abs_s": {
+    "bh": 0.5,
+    "cut": 0.1100000000000001
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 1.01,
+    "cut": 1.23
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 1.51,
+    "cut": 1.34
+   }
+  },
+  {
+   "case_draw": "sb-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.9999999999999996,
+    "cut": 0.1299999999999999
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 3.52,
+    "cut": 2.29
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 5.52,
+    "cut": 2.42
+   }
+  },
+  {
+   "case_draw": "slt-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 0.0,
+    "cut": 1.1900000000000004
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 11.04,
+    "cut": 5.45
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 11.04,
+    "cut": 4.26
+   }
+  },
+  {
+   "case_draw": "slt-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 2.759999999999991,
+    "cut": 2.670000000000016
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 433.32,
+    "cut": 247.16
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 436.08,
+    "cut": 249.83
+   }
+  },
+  {
+   "case_draw": "slt-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 4.509999999999998,
+    "cut": 0.4400000000000004
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": true
+   },
+   "repeat": {
+    "bh": 51.17,
+    "cut": 5.68
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 55.68,
+    "cut": 6.12
+   }
+  },
+  {
+   "case_draw": "slt-2",
+   "class": "mixed",
+   "noise_abs_s": {
+    "bh": 4.009999999999991,
+    "cut": 581.54
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 457.47,
+    "cut": 112.18
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 461.48,
+    "cut": 693.72
+   }
+  },
+  {
+   "case_draw": "xori-1",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "xori-1",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "jalr-1",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "jalr-1",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 1.5100000000000016,
+    "cut": 1.2599999999999998
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 21.57,
+    "cut": 3.37
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 20.06,
+    "cut": 4.63
+   }
+  },
+  {
+   "case_draw": "jalr-2",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "jalr-2",
+   "class": "cut faster in both",
+   "noise_abs_s": {
+    "bh": 2.0199999999999996,
+    "cut": 0.5
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": true,
+    "cut": false
+   },
+   "repeat": {
+    "bh": 19.06,
+    "cut": 3.74
+   },
+   "status": {
+    "repeat_bh": "proven",
+    "repeat_cut": "proven",
+    "stored_bh": "proven",
+    "stored_cut": "proven"
+   },
+   "stored": {
+    "bh": 21.08,
+    "cut": 3.24
+   }
+  },
+  {
+   "case_draw": "bge-1",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "bge-1",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "bge-2",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "RD",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  },
+  {
+   "case_draw": "bge-2",
+   "class": "pending somewhere",
+   "noise_abs_s": {
+    "bh": null,
+    "cut": null
+   },
+   "original": "PC",
+   "quotable_10pct": {
+    "bh": false,
+    "cut": false
+   },
+   "repeat": {
+    "bh": null,
+    "cut": null
+   },
+   "status": {
+    "repeat_bh": "pending",
+    "repeat_cut": "pending",
+    "stored_bh": "pending",
+    "stored_cut": "pending"
+   },
+   "stored": {
+    "bh": null,
+    "cut": null
+   }
+  }
+ ],
+ "runs": [
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:34:37Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "24.48 22.16 16.13",
+    "load_start": "4.01 3.75 5.90",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:15:23Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T211523Z-stage-aa-aa-add-1-bh-e83b390bde5f",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:28:50Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "14.89 15.47 12.37",
+    "load_start": "5.97 6.36 7.28",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:15:48Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T211548Z-stage-aa-aa-add-1-cut-1ac41ea0d213",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:35:16Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "11.23 13.85 12.74",
+    "load_start": "5.32 4.22 5.76",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:16:12Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T211612Z-stage-aa-aa-add-2-bh-77a1f6024b84",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:20:48Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "22.93 15.26 10.21",
+    "load_start": "7.71 5.63 6.44",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:16:36Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T211636Z-stage-aa-aa-add-2-cut-0421ec29ceed",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:35:03Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "10.81 12.71 12.04",
+    "load_start": "9.93 6.31 6.64",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:17:00Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T211701Z-stage-aa-aa-add-3-bh-aa75b7e4a710",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-3-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:39:38Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "13.74 17.67 15.88",
+    "load_start": "11.84 9.20 7.70",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:21:36Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T212136Z-stage-aa-aa-add-3-cut-41bd36ad9dd5",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-add-3-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:45:31Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "11.03 14.89 14.88",
+    "load_start": "10.80 14.39 12.11",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:29:18Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T212918Z-stage-aa-aa-xori-2-bh-167d1b43b3ed",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:47:24Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "25.31 23.15 18.01",
+    "load_start": "11.40 12.85 12.09",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:34:56Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T213456Z-stage-aa-aa-xori-2-cut-efd93c61baab",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:42:55Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "11.61 12.43 12.39",
+    "load_start": "10.49 13.65 12.68",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:35:21Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T213521Z-stage-aa-aa-xori-4-bh-b3011e28623a",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-4-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:49:42Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "17.34 20.68 17.79",
+    "load_start": "10.11 12.24 11.91",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:35:45Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T213545Z-stage-aa-aa-xori-4-cut-d618c9ee14a3",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-4-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:00:34Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "18.35 19.57 19.49",
+    "load_start": "10.08 16.16 15.45",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:40:21Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T214021Z-stage-aa-aa-srai-1-bh-85b6f26938bc",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-srai-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:56:58Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "19.19 18.58 15.37",
+    "load_start": "6.95 10.93 11.87",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:43:55Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T214355Z-stage-aa-aa-srai-1-cut-e7425137bb0b",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-srai-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:00:27Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "14.88 14.25 14.17",
+    "load_start": "7.00 13.15 14.29",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:46:28Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T214628Z-stage-aa-aa-srai-2-bh-7c11327d21e6",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-srai-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:59:07Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "12.05 16.07 14.85",
+    "load_start": "10.58 10.74 11.57",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:47:55Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T214755Z-stage-aa-aa-srai-2-cut-7f99a88229d3",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-srai-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:51:10Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "15.16 18.88 17.40",
+    "load_start": "13.99 19.38 17.47",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:50:24Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215024Z-stage-aa-aa-sw-1-bh-577e4e550feb",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:52:11Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "13.26 17.61 17.05",
+    "load_start": "12.91 17.84 17.11",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:51:51Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215152Z-stage-aa-aa-sw-1-cut-42200dd676ff",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:52:33Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "13.49 17.38 16.99",
+    "load_start": "12.92 17.47 17.01",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:52:16Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215216Z-stage-aa-aa-sw-2-bh-fc5a684cbaf1",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:52:55Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "12.78 16.88 16.83",
+    "load_start": "12.80 17.10 16.90",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:52:40Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215240Z-stage-aa-aa-sw-2-cut-f1a90257bb11",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:53:22Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "12.82 16.56 16.72",
+    "load_start": "12.27 16.64 16.75",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:53:04Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215305Z-stage-aa-aa-sw-3-bh-6e6ec1a34aaf",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-3-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T21:53:46Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "12.39 16.17 16.59",
+    "load_start": "12.68 16.47 16.69",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:53:29Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215329Z-stage-aa-aa-sw-3-cut-0b14b2d345ef",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sw-3-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:01:27Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "16.17 15.74 15.93",
+    "load_start": "11.47 15.92 16.51",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:53:54Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215354Z-stage-aa-aa-andi-1-bh-b796c0408481",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-andi-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:01:18Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "18.23 16.10 16.05",
+    "load_start": "10.22 13.38 15.39",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:57:27Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215727Z-stage-aa-aa-andi-1-cut-162982617712",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-andi-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:07:23Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "9.47 10.30 12.24",
+    "load_start": "5.83 13.66 14.09",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T21:59:58Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T215958Z-stage-aa-aa-andi-2-bh-0f90ddbc51e2",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-andi-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:05:39Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "14.00 13.90 13.97",
+    "load_start": "10.62 13.14 13.79",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:01:27Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220127Z-stage-aa-aa-andi-2-cut-8277bf693490",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-andi-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:03:05Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "9.08 13.32 15.03",
+    "load_start": "11.07 14.57 15.53",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:01:52Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220152Z-stage-aa-aa-sb-1-bh-1651a1e2b503",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sb-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:02:35Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "12.11 16.61 18.40",
+    "load_start": "12.16 16.93 18.54",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:02:17Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220217Z-stage-aa-aa-sb-1-cut-ec55c5367abc",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sb-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:02:52Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "11.87 16.34 18.28",
+    "load_start": "11.70 16.45 18.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:02:42Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220242Z-stage-aa-aa-sb-2-bh-40d138c56052",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sb-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:03:19Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "10.63 15.68 18.01",
+    "load_start": "11.01 15.93 18.11",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:03:07Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220307Z-stage-aa-aa-sb-2-cut-1706e4f4a1c8",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-sb-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:10:51Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "19.56 17.03 15.88",
+    "load_start": "6.54 12.38 14.67",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:03:32Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220332Z-stage-aa-aa-slt-1-bh-94ecefb00b0a",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-slt-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:08:14Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "16.50 16.10 17.47",
+    "load_start": "9.47 14.74 17.59",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:03:57Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220357Z-stage-aa-aa-slt-1-cut-ff3d6a43a112",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-slt-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:12:07Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "12.63 15.50 15.43",
+    "load_start": "8.75 12.10 14.46",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:04:23Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220423Z-stage-aa-aa-slt-2-bh-573000c76665",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-slt-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:07:54Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "16.25 14.73 14.26",
+    "load_start": "13.14 13.71 13.91",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:05:53Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220553Z-stage-aa-aa-slt-2-cut-4002e38e97b9",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-slt-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:31:02Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "21.09 20.98 18.07",
+    "load_start": "4.11 8.56 11.51",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:08:26Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220826Z-stage-aa-aa-xori-1-bh-3a5dfaf23a7d",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:31:23Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "16.03 16.52 15.84",
+    "load_start": "11.44 13.67 13.92",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:08:51Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220851Z-stage-aa-aa-xori-1-cut-72e4311a8d83",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-xori-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:32:03Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "12.85 13.30 14.11",
+    "load_start": "12.16 14.92 16.96",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:09:16Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T220916Z-stage-aa-aa-jalr-1-bh-e0b1d5ced92c",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-jalr-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:34:34Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "14.73 16.65 16.86",
+    "load_start": "9.98 9.15 11.14",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:11:47Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T221147Z-stage-aa-aa-jalr-1-cut-939abe10408d",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-jalr-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:33:40Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "16.17 13.82 13.51",
+    "load_start": "11.78 15.27 15.36",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:12:12Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T221212Z-stage-aa-aa-jalr-2-bh-2df3f98cae55",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-jalr-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:53:01Z",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "15.28 18.05 17.83",
+    "load_start": "15.09 16.31 15.78",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:31:32Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T223132Z-stage-aa-aa-jalr-2-cut-ccde199ba4a8",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-jalr-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:54:31Z",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "16.76 16.95 15.59",
+    "load_start": "11.48 12.36 13.05",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:31:57Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T223157Z-stage-aa-aa-bge-1-bh-35e96aaa01ac",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-bge-1-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:54:57Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "40.58 38.03 29.32",
+    "load_start": "10.78 12.80 13.92",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:32:21Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T223221Z-stage-aa-aa-bge-1-cut-d25373c8e989",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-bge-1-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:55:13Z",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "16.56 16.67 16.11",
+    "load_start": "11.12 16.40 16.79",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:33:48Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T223348Z-stage-aa-aa-bge-2-bh-1f95a43e07ca",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-bge-2-bh",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  },
+  {
+   "call": {
+    "end_utc": "2026-12-02T22:56:40Z",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "30.25 35.32 29.25",
+    "load_start": "13.19 12.68 13.65",
+    "runner_rc": 0,
+    "start_utc": "2026-12-02T22:35:15Z",
+    "worktree_clean": "yes",
+    "worktree_head": "55e063328659f0febdbf3eacd6c760fe1282d6b5"
+   },
+   "jobs_evidence": "console.log",
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261202T223515Z-stage-aa-aa-bge-2-cut-378f70b8c359",
+   "runner_outcome": "completed",
+   "state": "ended",
+   "tag": "aa-bge-2-cut",
+   "valid": true,
+   "width_readback": "console.log proofgrid_max_jobs=8"
+  }
+ ]
+}

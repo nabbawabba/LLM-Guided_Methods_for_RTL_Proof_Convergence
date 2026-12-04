@@ -1,0 +1,195 @@
+{
+ "cell": "ru-m1r-sb-2",
+ "host": "eda-3",
+ "outcome": "completed",
+ "lane_released": true,
+ "learning": {
+  "outcome": "finished",
+  "unattended_outcome": "finished:proved_under_certified_contracts_and_local_helpers",
+  "loop_outcome": "proved_under_certified_contracts_and_local_helpers",
+  "route_complete": true,
+  "route_note": null,
+  "end_offset": 270.14161599986255,
+  "cutoff": null
+ },
+ "credit": {
+  "full_case_credited": true,
+  "pc": {
+   "credited": true,
+   "offset_seconds": 270.14161599986255,
+   "stage": "learning"
+  },
+  "rd": {
+   "credited": true,
+   "offset_seconds": 78.30244604125619,
+   "stage": "learning"
+  }
+ },
+ "credited_within_900": {
+  "rd": true,
+  "pc": true
+ },
+ "credited_within_1800": {
+  "rd": true,
+  "pc": true
+ },
+ "model_turns": [
+  {
+   "turn": "helper-1-900ce485b55b0681",
+   "seconds": 75.86834749951959,
+   "returncode": 0
+  }
+ ],
+ "model_seconds_total": 75.86834749951959,
+ "native_calls_learning": [
+  {
+   "kind": "consumer",
+   "run_id": "20261202T202912Z-serv_hierarchy-serv_insn_sb-consumer-3907c297fb21",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012772167101502419,
+   "elapsed_seconds": 69.3731764589902
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261202T203021Z-serv_hierarchy-serv_insn_sb-sst-a4804f3e5c2a",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012956546852365136,
+   "elapsed_seconds": 7.807960552861914
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261202T203149Z-serv_hierarchy-serv_insn_sb-hgate-a190a8ddf13c",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012693725991994143,
+   "elapsed_seconds": 35.96329895593226
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T203307Z-serv_hierarchy-serv_insn_sb-hproof-33c013b00b62",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012001883937045932,
+   "elapsed_seconds": 15.475571519928053
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261202T203226Z-serv_hierarchy-serv_insn_sb-hproof-467a4bb0eb76",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012619148939847946,
+   "elapsed_seconds": 40.3296082909219
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261202T203324Z-serv_hierarchy-serv_insn_sb-consumer-b0c9b0572a30",
+   "engine_jobs": 8,
+   "queue_seconds": 0.012378866085782647,
+   "elapsed_seconds": 15.973166876938194
+  }
+ ],
+ "final": {
+  "launched": false,
+  "label": null,
+  "reason": "natural_completion_learning",
+  "final": null,
+  "limit_seconds": null,
+  "dispatch_offset": null,
+  "end_offset": null,
+  "status": null,
+  "refusal": null,
+  "problems": null,
+  "targets": null,
+  "cut_targets": null,
+  "cut_call": null,
+  "cut_evidence": null,
+  "assumed": null,
+  "width_problems": null
+ },
+ "server": {
+  "cell": "ru-m1r-sb-2",
+  "driving_property": "pc",
+  "policy": {
+   "max_c_rounds": 2,
+   "max_candidates": 3,
+   "shapes": [
+    "hold_v1",
+    "capture_v1",
+    "prev_v1"
+   ]
+  },
+  "m1": {
+   "h_after_c_rounds": 1,
+   "label": "development_pilot",
+   "max_h_batches": 1,
+   "max_helpers": 2,
+   "residual_depth": 3
+  },
+  "rounds": [
+   {
+    "round": 1,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": null,
+     "target": "pc",
+     "sst": "<site-root>/artifacts/boundary-rfram-20261201/stage-u/cells/ru-m1r-sb-2/job/phases/sst-cbc6f6a34d75",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_pc_shift_done_bit": {
+       "expression": "wrapper.uut.cpu.i_rst || !(wrapper.uut.cpu.state.o_ctrl_pc_en && wrapper.uut.cpu.state.o_cnt_done) || (wrapper.uut.cpu.ctrl.o_ibus_adr[0] == wrapper.uut.cpu.gen_debug.debug.pc[31])",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      },
+      "h_pc_shift_window": {
+       "expression": "wrapper.uut.cpu.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.ctrl.o_ibus_adr & (32'hFFFFFFFF >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)))) : 0))) == (wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)))) : 0)))",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_pc_shift_done_bit": {
+       "expression": "wrapper.uut.cpu.i_rst || !(wrapper.uut.cpu.state.o_ctrl_pc_en && wrapper.uut.cpu.state.o_cnt_done) || (wrapper.uut.cpu.ctrl.o_ibus_adr[0] == wrapper.uut.cpu.gen_debug.debug.pc[31])",
+       "verdict": "proved_local",
+       "native_problem": null
+      },
+      "h_pc_shift_window": {
+       "expression": "wrapper.uut.cpu.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.ctrl.o_ibus_adr & (32'hFFFFFFFF >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)))) : 0))) == (wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_ctrl_pc_en ? (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1] ? 1 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3] ? 3 : 0)))) : 0)))",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 2,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "proved",
+     "rd": "proved"
+    },
+    "replays": {}
+   }
+  ],
+  "phases": [
+   "consumer-a90d595a7541",
+   "consumer-d28f64896f18",
+   "hgate-bf0ae0e7614c",
+   "hproof-2f341ee027a1",
+   "hproof-a27ae93d4a70",
+   "sst-cbc6f6a34d75"
+  ]
+ },
+ "attribution": {
+  "exit": 1,
+  "attributed": false,
+  "problems": [
+   "0 final directories for this cell (need 1)"
+  ]
+ }
+}
