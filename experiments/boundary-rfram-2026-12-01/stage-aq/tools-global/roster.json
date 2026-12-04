@@ -1,0 +1,56 @@
+{
+ "anomaly_listing": "every_anomaly",
+ "cells": {
+  "add-8": {
+   "case": "add",
+   "cell": "aq-g-add-8",
+   "config": "roots/add-8/config.json",
+   "outputs": "roots/add-8/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/add-8"
+  },
+  "bge-11": {
+   "case": "bge",
+   "cell": "aq-g-bge-11",
+   "config": "roots/bge-11/config.json",
+   "outputs": "roots/bge-11/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/bge-11"
+  },
+  "bge-12": {
+   "case": "bge",
+   "cell": "aq-g-bge-12",
+   "config": "roots/bge-12/config.json",
+   "outputs": "roots/bge-12/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/bge-12"
+  },
+  "bge-13": {
+   "case": "bge",
+   "cell": "aq-g-bge-13",
+   "config": "roots/bge-13/config.json",
+   "outputs": "roots/bge-13/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/bge-13"
+  },
+  "jalr-8": {
+   "case": "jalr",
+   "cell": "aq-g-jalr-8",
+   "config": "roots/jalr-8/config.json",
+   "outputs": "roots/jalr-8/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/jalr-8"
+  },
+  "jalr-9": {
+   "case": "jalr",
+   "cell": "aq-g-jalr-9",
+   "config": "roots/jalr-9/config.json",
+   "outputs": "roots/jalr-9/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/jalr-9"
+  },
+  "sw-8": {
+   "case": "sw",
+   "cell": "aq-g-sw-8",
+   "config": "roots/sw-8/config.json",
+   "outputs": "roots/sw-8/client",
+   "server_area": "artifacts/boundary-rfram-20261201/stage-aq/global/sw-8"
+  }
+ },
+ "label": "Stage AQ global flow (BH only): the Stage AG cell at cap 4 with the anomaly listing (R2) in every helper round; jalr driven by RD (Stage AK rule)",
+ "protocol": "boundary-rfram-2026-12-01/stage-aq/PROTOCOL.md"
+}

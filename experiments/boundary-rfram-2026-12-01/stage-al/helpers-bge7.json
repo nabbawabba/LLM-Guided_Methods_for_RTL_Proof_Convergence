@@ -1,0 +1,32 @@
+[
+ {
+  "assume": "civ_gh_cert_1",
+  "id": "h_retire_frame",
+  "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.cpu.state.o_ctrl_jump && wrapper.uut.cpu.state.ibus_cyc && wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata)"
+ },
+ {
+  "assume": "civ_gh_cert_2",
+  "id": "h_counter_fetch_idle",
+  "expression": "wrapper.uut.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 && !wrapper.uut.cpu.state.init_done && (wrapper.uut.cpu.gen_debug.debug.rvfi_valid || wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))))"
+ },
+ {
+  "assume": "civ_gh_cert_3",
+  "id": "h_decode_tracks_rvfi_insn",
+  "expression": "wrapper.uut.i_rst || (wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid && wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.rf_ram_if.rgnt) || (wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 31) && wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 7) && wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1) && wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 1) && wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 1) && wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 1) && wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 1) && wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 1))"
+ },
+ {
+  "assume": "civ_gh_cert_4",
+  "id": "h_pc_shift_alignment",
+  "expression": "wrapper.uut.i_rst || (wrapper.uut.cpu.gen_debug.debug.rvfi_valid ? (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) : (wrapper.uut.cpu.state.o_ctrl_pc_en ? ((wrapper.uut.cpu.ctrl.o_ibus_adr << (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0))) == ((wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0))) << (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0)))) : (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr)))"
+ },
+ {
+  "assume": "civ_gh_cert_5",
+  "id": "h_pc_aligned",
+  "expression": "wrapper.uut.i_rst || (((wrapper.uut.cpu.gen_debug.debug.pc & 3) == 0) && (wrapper.uut.cpu.state.o_ctrl_pc_en || ((wrapper.uut.cpu.ctrl.o_ibus_adr & 3) == 0)))"
+ },
+ {
+  "assume": "civ_gh_cert_6",
+  "id": "h_pc_aligned_shift",
+  "expression": "wrapper.uut.i_rst || (((wrapper.uut.cpu.gen_debug.debug.pc & 3) == 0) && (wrapper.uut.cpu.state.o_ctrl_pc_en ? (((wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0)) < 2 || ((wrapper.uut.cpu.ctrl.o_ibus_adr >> (32 - (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0)))) & 3) == 0) && ((wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 ? 3 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 ? 2 : wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 ? 1 : 0)) != 0 || (!wrapper.uut.cpu.ctrl.pc_plus_4_cy_r && !wrapper.uut.cpu.ctrl.pc_plus_offset_cy_r))) : ((wrapper.uut.cpu.ctrl.o_ibus_adr & 3) == 0)))"
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "stage-ag/tools/ag_g.py": "008f680bafa71b1b967532afa16236e3c15eb4e43b39703079049d290d5e6c01",
+ "stage-ag/tools/ag_show.py": "cd4e0d459723c63317e958ba2eba031fc409c7958396a44812e4b31e410e4de8",
+ "stage-ag/tools/pins.json": "2215563193e3511022ccf1c9160268e87dbc2fb4ce5239313386fb8f4c983d95",
+ "stage-ag/tools/server/ag_attrib.py": "2f92645feb4ffe635320665271fa42d63cb89704c812277167a2f883924988b8",
+ "stage-ag/tools/server/agaudit_tail.py": "f85b012b8acfa5fd2161fb14df286b0bc1d62be287d13fc7a6d1dbbc968824c3",
+ "stage-ag/tools/server/bgcl8g.py": "a96a39a052a53a86a621d7ba9023b800ab19f2138a5e3ba1b82d2e7985cd431c",
+ "stage-ap/tools/ap_server.py": "2e602e2112f6880f928ed4c3a1873bce494565eadfbc48f0613359df917b4b5e",
+ "stage-u/tools-global/server/pscwu.py": "ac2c9f5b7945133eeec744e21f52c09b10d3f942eed2cd093608dbba17746261",
+ "stage-u/tools-global/su_g.py": "41ad819f933547c0e994d5fb50c7c200a48f18de17c0a0de0a418b60ce181fa6"
+}

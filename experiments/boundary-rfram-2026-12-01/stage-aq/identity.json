@@ -1,0 +1,701 @@
+{
+ "bundle_equal": 33,
+ "ok": 33,
+ "request_equal": 33,
+ "rows": [
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-add-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     295660,
+     297771
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-add-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     295660,
+     297771
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-add-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     325943,
+     328054
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     297066,
+     299177
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     330978,
+     333089
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     334372,
+     336483
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     297066,
+     299177
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     329311,
+     331422
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     335626,
+     337737
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-sw-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     295069,
+     297180
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-sw-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     295071,
+     297182
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-xori-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     293558,
+     295669
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-xori-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     323287,
+     325398
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-xori-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ag",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     293556,
+     295667
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-10",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     297068,
+     299179
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-10",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     330846,
+     332957
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-10",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     335646,
+     337757
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-8",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     297066,
+     299177
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-8",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     329591,
+     331702
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-8",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     333146,
+     335257
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-8",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch4-request.json",
+   "run": "batch4",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     334755,
+     336866
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-9",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     297066,
+     299177
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-9",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     329030,
+     331141
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-9",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     334730,
+     336841
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ag-g-bge-9",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch4-request.json",
+   "run": "batch4",
+   "stage": "stage-aj",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     339365,
+     341476
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     296724,
+     298835
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     328238,
+     330349
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     331950,
+     334061
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-6",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch4-request.json",
+   "run": "batch4",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     336456,
+     338567
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "request.json",
+   "run": "root",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     296724,
+     298835
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "child-request.json",
+   "run": "child",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     328437,
+     330548
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch3-request.json",
+   "run": "batch3",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     331943,
+     334054
+    ],
+    "rest_equal": true
+   }
+  },
+  {
+   "bundle_equal": true,
+   "cell": "ak-g-jalr-7",
+   "ok": true,
+   "request_equal": true,
+   "request_file": "batch4-request.json",
+   "run": "batch4",
+   "stage": "stage-ak",
+   "variant": {
+    "ends_with_addendum": true,
+    "extra_keys": [
+     "anomaly_listing"
+    ],
+    "max_candidates": 4,
+    "request_bytes": [
+     336622,
+     338733
+    ],
+    "rest_equal": true
+   }
+  }
+ ],
+ "runs": 33
+}

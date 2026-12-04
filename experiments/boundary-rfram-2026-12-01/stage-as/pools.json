@@ -1,0 +1,666 @@
+{
+ "b_pools": {
+  "add": {
+   "dropped": [
+    {
+     "helper": "bge-12/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_misalign_sync_source",
+     "same_as": "bge-11/h_misalign_trap_needs_branch_or_mem"
+    },
+    {
+     "helper": "jalr-8/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_no_timer_irq_after_reset",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "jalr-9/h_init_done_implies_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_init_done_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_misalign_trap_two_stage",
+     "same_as": "bge-13/h_misalign_sync_two_stage"
+    }
+   ],
+   "offered_before_dedup": 64,
+   "pool": [
+    "bge-11/h_valid_cnt_zero",
+    "bge-11/h_valid_pc_rdata_eq_pc",
+    "bge-11/h_valid_ibus_adr_aligned",
+    "bge-11/h_no_new_irq",
+    "bge-11/h_debug_pc_aligned",
+    "bge-11/h_cnt_lsb_onehot0",
+    "bge-11/h_no_fetch_while_counting",
+    "bge-11/h_init_done_two_stage",
+    "bge-11/h_rvfi_insn_matches_decode",
+    "bge-11/h_misalign_trap_needs_branch_or_mem",
+    "bge-11/h_pc_rdata_aligned_once_written",
+    "bge-12/h_cnt_lsb_onehot0",
+    "bge-12/h_rvfi_valid_pc_rdata",
+    "bge-12/h_rvfi_valid_decode_sync",
+    "bge-12/h_ibus_cyc_counter_idle",
+    "bge-12/h_ibus_cyc_no_init_done",
+    "bge-12/h_rf_grant_counter_idle",
+    "bge-12/h_fetch_pc_shadow_sync",
+    "bge-12/h_decode_insn_sync_after_fetch",
+    "bge-13/h_rvfi_valid_cnt_zero",
+    "bge-13/h_jump_implies_branch",
+    "bge-13/h_dbg_pc_tracks_ibus_adr",
+    "bge-13/h_cnt_lsb_onehot0",
+    "bge-13/h_ibus_cyc_idle",
+    "bge-13/h_rcnt_tracks_cnt",
+    "bge-13/h_decode_matches_rvfi_insn",
+    "bge-13/h_misalign_sync_two_stage",
+    "bge-13/h_init_done_two_stage",
+    "bge-13/h_rvfi_pc_rdata_aligned",
+    "jalr-8/h_insn_decode_sync",
+    "jalr-8/h_no_spurious_irq",
+    "jalr-8/h_misalign_trap_needs_memop_or_branch",
+    "jalr-8/h_ibus_fetch_only_when_counter_idle",
+    "jalr-8/h_cnt_lsb_onehot0",
+    "jalr-8/h_rf_read_grant_only_when_counter_idle",
+    "jalr-8/h_jump_implies_twostage_branch_init",
+    "jalr-8/h_misalign_trap_matches_jalr_target",
+    "jalr-8/h_rf_rcnt_tracks_state_counter",
+    "jalr-8/h_rd_addr_matches_insn",
+    "jalr-8/h_debug_pc_aligned",
+    "jalr-9/h_update_rd_cnt_wrapped",
+    "jalr-9/h_decode_matches_rvfi_insn",
+    "jalr-9/h_ibus_cyc_excludes_init_done",
+    "jalr-9/h_no_fetch_while_counting",
+    "jalr-9/h_cnt_lsb_onehot0",
+    "jalr-9/h_rd_addr_matches_rvfi_insn",
+    "jalr-9/h_rs1_addr_matches_rvfi_insn",
+    "jalr-9/h_rf_rcnt_tracks_state_counter",
+    "sw-8/h_rvfi_valid_cnt_zero",
+    "sw-8/h_no_fetch_while_counting",
+    "sw-8/h_pc_tracks_ibus_adr",
+    "sw-8/h_decode_matches_rvfi_insn",
+    "sw-8/h_rcnt_tracks_state_cnt",
+    "sw-8/h_imm31_matches_rvfi_insn",
+    "sw-8/h_debug_pc_word_aligned"
+   ],
+   "size": 55
+  },
+  "andi": {
+   "dropped": [
+    {
+     "helper": "bge-12/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_misalign_sync_source",
+     "same_as": "bge-11/h_misalign_trap_needs_branch_or_mem"
+    },
+    {
+     "helper": "jalr-8/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_no_timer_irq_after_reset",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "jalr-9/h_init_done_implies_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_init_done_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_misalign_trap_two_stage",
+     "same_as": "bge-13/h_misalign_sync_two_stage"
+    },
+    {
+     "helper": "add-8/h_no_timer_irq",
+     "same_as": "jalr-8/h_no_spurious_irq"
+    }
+   ],
+   "offered_before_dedup": 71,
+   "pool": [
+    "bge-11/h_valid_cnt_zero",
+    "bge-11/h_valid_pc_rdata_eq_pc",
+    "bge-11/h_valid_ibus_adr_aligned",
+    "bge-11/h_no_new_irq",
+    "bge-11/h_debug_pc_aligned",
+    "bge-11/h_cnt_lsb_onehot0",
+    "bge-11/h_no_fetch_while_counting",
+    "bge-11/h_init_done_two_stage",
+    "bge-11/h_rvfi_insn_matches_decode",
+    "bge-11/h_misalign_trap_needs_branch_or_mem",
+    "bge-11/h_pc_rdata_aligned_once_written",
+    "bge-12/h_cnt_lsb_onehot0",
+    "bge-12/h_rvfi_valid_pc_rdata",
+    "bge-12/h_rvfi_valid_decode_sync",
+    "bge-12/h_ibus_cyc_counter_idle",
+    "bge-12/h_ibus_cyc_no_init_done",
+    "bge-12/h_rf_grant_counter_idle",
+    "bge-12/h_fetch_pc_shadow_sync",
+    "bge-12/h_decode_insn_sync_after_fetch",
+    "bge-13/h_rvfi_valid_cnt_zero",
+    "bge-13/h_jump_implies_branch",
+    "bge-13/h_dbg_pc_tracks_ibus_adr",
+    "bge-13/h_cnt_lsb_onehot0",
+    "bge-13/h_ibus_cyc_idle",
+    "bge-13/h_rcnt_tracks_cnt",
+    "bge-13/h_decode_matches_rvfi_insn",
+    "bge-13/h_misalign_sync_two_stage",
+    "bge-13/h_init_done_two_stage",
+    "bge-13/h_rvfi_pc_rdata_aligned",
+    "jalr-8/h_insn_decode_sync",
+    "jalr-8/h_no_spurious_irq",
+    "jalr-8/h_misalign_trap_needs_memop_or_branch",
+    "jalr-8/h_ibus_fetch_only_when_counter_idle",
+    "jalr-8/h_cnt_lsb_onehot0",
+    "jalr-8/h_rf_read_grant_only_when_counter_idle",
+    "jalr-8/h_jump_implies_twostage_branch_init",
+    "jalr-8/h_misalign_trap_matches_jalr_target",
+    "jalr-8/h_rf_rcnt_tracks_state_counter",
+    "jalr-8/h_rd_addr_matches_insn",
+    "jalr-8/h_debug_pc_aligned",
+    "jalr-9/h_update_rd_cnt_wrapped",
+    "jalr-9/h_decode_matches_rvfi_insn",
+    "jalr-9/h_ibus_cyc_excludes_init_done",
+    "jalr-9/h_no_fetch_while_counting",
+    "jalr-9/h_cnt_lsb_onehot0",
+    "jalr-9/h_rd_addr_matches_rvfi_insn",
+    "jalr-9/h_rs1_addr_matches_rvfi_insn",
+    "jalr-9/h_rf_rcnt_tracks_state_counter",
+    "sw-8/h_rvfi_valid_cnt_zero",
+    "sw-8/h_no_fetch_while_counting",
+    "sw-8/h_pc_tracks_ibus_adr",
+    "sw-8/h_decode_matches_rvfi_insn",
+    "sw-8/h_rcnt_tracks_state_cnt",
+    "sw-8/h_imm31_matches_rvfi_insn",
+    "sw-8/h_debug_pc_word_aligned",
+    "add-8/h_retire_cnt_wrapped",
+    "add-8/h_decode_matches_rvfi_insn",
+    "add-8/h_fetch_only_when_counter_idle",
+    "add-8/h_cnt_lsb_onehot0",
+    "add-8/h_jump_implies_branch",
+    "add-8/h_init_done_implies_two_stage"
+   ],
+   "size": 61
+  },
+  "bge": {
+   "dropped": [
+    {
+     "helper": "jalr-9/h_rvfi_valid_cnt_wrapped",
+     "same_as": "jalr-8/h_rvfi_valid_cnt_wrapped"
+    },
+    {
+     "helper": "sw-8/h_init_done_two_stage",
+     "same_as": "jalr-9/h_init_done_implies_two_stage"
+    },
+    {
+     "helper": "add-8/h_no_timer_irq",
+     "same_as": "jalr-8/h_no_spurious_irq"
+    }
+   ],
+   "offered_before_dedup": 39,
+   "pool": [
+    "jalr-8/h_insn_decode_sync",
+    "jalr-8/h_no_spurious_irq",
+    "jalr-8/h_misalign_trap_needs_memop_or_branch",
+    "jalr-8/h_rvfi_valid_cnt_wrapped",
+    "jalr-8/h_ibus_fetch_only_when_counter_idle",
+    "jalr-8/h_cnt_lsb_onehot0",
+    "jalr-8/h_rf_read_grant_only_when_counter_idle",
+    "jalr-8/h_jump_implies_twostage_branch_init",
+    "jalr-8/h_misalign_trap_matches_jalr_target",
+    "jalr-8/h_rf_rcnt_tracks_state_counter",
+    "jalr-8/h_rd_addr_matches_insn",
+    "jalr-8/h_debug_pc_aligned",
+    "jalr-9/h_update_rd_cnt_wrapped",
+    "jalr-9/h_no_timer_irq_after_reset",
+    "jalr-9/h_decode_matches_rvfi_insn",
+    "jalr-9/h_ibus_cyc_excludes_init_done",
+    "jalr-9/h_no_fetch_while_counting",
+    "jalr-9/h_cnt_lsb_onehot0",
+    "jalr-9/h_init_done_implies_two_stage",
+    "jalr-9/h_rd_addr_matches_rvfi_insn",
+    "jalr-9/h_rs1_addr_matches_rvfi_insn",
+    "jalr-9/h_rf_rcnt_tracks_state_counter",
+    "sw-8/h_rvfi_valid_cnt_zero",
+    "sw-8/h_no_fetch_while_counting",
+    "sw-8/h_pc_tracks_ibus_adr",
+    "sw-8/h_decode_matches_rvfi_insn",
+    "sw-8/h_misalign_trap_two_stage",
+    "sw-8/h_rcnt_tracks_state_cnt",
+    "sw-8/h_imm31_matches_rvfi_insn",
+    "sw-8/h_debug_pc_word_aligned",
+    "add-8/h_retire_cnt_wrapped",
+    "add-8/h_decode_matches_rvfi_insn",
+    "add-8/h_fetch_only_when_counter_idle",
+    "add-8/h_cnt_lsb_onehot0",
+    "add-8/h_jump_implies_branch",
+    "add-8/h_init_done_implies_two_stage"
+   ],
+   "size": 36
+  },
+  "jalr": {
+   "dropped": [
+    {
+     "helper": "bge-12/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_misalign_sync_source",
+     "same_as": "bge-11/h_misalign_trap_needs_branch_or_mem"
+    },
+    {
+     "helper": "sw-8/h_init_done_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_misalign_trap_two_stage",
+     "same_as": "bge-13/h_misalign_sync_two_stage"
+    }
+   ],
+   "offered_before_dedup": 48,
+   "pool": [
+    "bge-11/h_valid_cnt_zero",
+    "bge-11/h_valid_pc_rdata_eq_pc",
+    "bge-11/h_valid_ibus_adr_aligned",
+    "bge-11/h_no_new_irq",
+    "bge-11/h_debug_pc_aligned",
+    "bge-11/h_cnt_lsb_onehot0",
+    "bge-11/h_no_fetch_while_counting",
+    "bge-11/h_init_done_two_stage",
+    "bge-11/h_rvfi_insn_matches_decode",
+    "bge-11/h_misalign_trap_needs_branch_or_mem",
+    "bge-11/h_pc_rdata_aligned_once_written",
+    "bge-12/h_cnt_lsb_onehot0",
+    "bge-12/h_rvfi_valid_pc_rdata",
+    "bge-12/h_rvfi_valid_decode_sync",
+    "bge-12/h_ibus_cyc_counter_idle",
+    "bge-12/h_ibus_cyc_no_init_done",
+    "bge-12/h_rf_grant_counter_idle",
+    "bge-12/h_fetch_pc_shadow_sync",
+    "bge-12/h_decode_insn_sync_after_fetch",
+    "bge-13/h_rvfi_valid_cnt_zero",
+    "bge-13/h_jump_implies_branch",
+    "bge-13/h_dbg_pc_tracks_ibus_adr",
+    "bge-13/h_cnt_lsb_onehot0",
+    "bge-13/h_ibus_cyc_idle",
+    "bge-13/h_rcnt_tracks_cnt",
+    "bge-13/h_decode_matches_rvfi_insn",
+    "bge-13/h_misalign_sync_two_stage",
+    "bge-13/h_init_done_two_stage",
+    "bge-13/h_rvfi_pc_rdata_aligned",
+    "sw-8/h_rvfi_valid_cnt_zero",
+    "sw-8/h_no_fetch_while_counting",
+    "sw-8/h_pc_tracks_ibus_adr",
+    "sw-8/h_decode_matches_rvfi_insn",
+    "sw-8/h_rcnt_tracks_state_cnt",
+    "sw-8/h_imm31_matches_rvfi_insn",
+    "sw-8/h_debug_pc_word_aligned",
+    "add-8/h_retire_cnt_wrapped",
+    "add-8/h_no_timer_irq",
+    "add-8/h_decode_matches_rvfi_insn",
+    "add-8/h_fetch_only_when_counter_idle",
+    "add-8/h_cnt_lsb_onehot0",
+    "add-8/h_jump_implies_branch",
+    "add-8/h_init_done_implies_two_stage"
+   ],
+   "size": 43
+  },
+  "sw": {
+   "dropped": [
+    {
+     "helper": "bge-12/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_misalign_sync_source",
+     "same_as": "bge-11/h_misalign_trap_needs_branch_or_mem"
+    },
+    {
+     "helper": "jalr-8/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_no_timer_irq_after_reset",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "jalr-9/h_init_done_implies_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "add-8/h_no_timer_irq",
+     "same_as": "jalr-8/h_no_spurious_irq"
+    }
+   ],
+   "offered_before_dedup": 62,
+   "pool": [
+    "bge-11/h_valid_cnt_zero",
+    "bge-11/h_valid_pc_rdata_eq_pc",
+    "bge-11/h_valid_ibus_adr_aligned",
+    "bge-11/h_no_new_irq",
+    "bge-11/h_debug_pc_aligned",
+    "bge-11/h_cnt_lsb_onehot0",
+    "bge-11/h_no_fetch_while_counting",
+    "bge-11/h_init_done_two_stage",
+    "bge-11/h_rvfi_insn_matches_decode",
+    "bge-11/h_misalign_trap_needs_branch_or_mem",
+    "bge-11/h_pc_rdata_aligned_once_written",
+    "bge-12/h_cnt_lsb_onehot0",
+    "bge-12/h_rvfi_valid_pc_rdata",
+    "bge-12/h_rvfi_valid_decode_sync",
+    "bge-12/h_ibus_cyc_counter_idle",
+    "bge-12/h_ibus_cyc_no_init_done",
+    "bge-12/h_rf_grant_counter_idle",
+    "bge-12/h_fetch_pc_shadow_sync",
+    "bge-12/h_decode_insn_sync_after_fetch",
+    "bge-13/h_rvfi_valid_cnt_zero",
+    "bge-13/h_jump_implies_branch",
+    "bge-13/h_dbg_pc_tracks_ibus_adr",
+    "bge-13/h_cnt_lsb_onehot0",
+    "bge-13/h_ibus_cyc_idle",
+    "bge-13/h_rcnt_tracks_cnt",
+    "bge-13/h_decode_matches_rvfi_insn",
+    "bge-13/h_misalign_sync_two_stage",
+    "bge-13/h_init_done_two_stage",
+    "bge-13/h_rvfi_pc_rdata_aligned",
+    "jalr-8/h_insn_decode_sync",
+    "jalr-8/h_no_spurious_irq",
+    "jalr-8/h_misalign_trap_needs_memop_or_branch",
+    "jalr-8/h_ibus_fetch_only_when_counter_idle",
+    "jalr-8/h_cnt_lsb_onehot0",
+    "jalr-8/h_rf_read_grant_only_when_counter_idle",
+    "jalr-8/h_jump_implies_twostage_branch_init",
+    "jalr-8/h_misalign_trap_matches_jalr_target",
+    "jalr-8/h_rf_rcnt_tracks_state_counter",
+    "jalr-8/h_rd_addr_matches_insn",
+    "jalr-8/h_debug_pc_aligned",
+    "jalr-9/h_update_rd_cnt_wrapped",
+    "jalr-9/h_decode_matches_rvfi_insn",
+    "jalr-9/h_ibus_cyc_excludes_init_done",
+    "jalr-9/h_no_fetch_while_counting",
+    "jalr-9/h_cnt_lsb_onehot0",
+    "jalr-9/h_rd_addr_matches_rvfi_insn",
+    "jalr-9/h_rs1_addr_matches_rvfi_insn",
+    "jalr-9/h_rf_rcnt_tracks_state_counter",
+    "add-8/h_retire_cnt_wrapped",
+    "add-8/h_decode_matches_rvfi_insn",
+    "add-8/h_fetch_only_when_counter_idle",
+    "add-8/h_cnt_lsb_onehot0",
+    "add-8/h_jump_implies_branch",
+    "add-8/h_init_done_implies_two_stage"
+   ],
+   "size": 54
+  },
+  "xori": {
+   "dropped": [
+    {
+     "helper": "bge-12/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_no_new_irq",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "bge-13/h_misalign_sync_source",
+     "same_as": "bge-11/h_misalign_trap_needs_branch_or_mem"
+    },
+    {
+     "helper": "jalr-8/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_rvfi_valid_cnt_wrapped",
+     "same_as": "bge-11/h_valid_cnt_zero"
+    },
+    {
+     "helper": "jalr-9/h_no_timer_irq_after_reset",
+     "same_as": "bge-11/h_no_new_irq"
+    },
+    {
+     "helper": "jalr-9/h_init_done_implies_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_init_done_two_stage",
+     "same_as": "bge-13/h_init_done_two_stage"
+    },
+    {
+     "helper": "sw-8/h_misalign_trap_two_stage",
+     "same_as": "bge-13/h_misalign_sync_two_stage"
+    },
+    {
+     "helper": "add-8/h_no_timer_irq",
+     "same_as": "jalr-8/h_no_spurious_irq"
+    }
+   ],
+   "offered_before_dedup": 71,
+   "pool": [
+    "bge-11/h_valid_cnt_zero",
+    "bge-11/h_valid_pc_rdata_eq_pc",
+    "bge-11/h_valid_ibus_adr_aligned",
+    "bge-11/h_no_new_irq",
+    "bge-11/h_debug_pc_aligned",
+    "bge-11/h_cnt_lsb_onehot0",
+    "bge-11/h_no_fetch_while_counting",
+    "bge-11/h_init_done_two_stage",
+    "bge-11/h_rvfi_insn_matches_decode",
+    "bge-11/h_misalign_trap_needs_branch_or_mem",
+    "bge-11/h_pc_rdata_aligned_once_written",
+    "bge-12/h_cnt_lsb_onehot0",
+    "bge-12/h_rvfi_valid_pc_rdata",
+    "bge-12/h_rvfi_valid_decode_sync",
+    "bge-12/h_ibus_cyc_counter_idle",
+    "bge-12/h_ibus_cyc_no_init_done",
+    "bge-12/h_rf_grant_counter_idle",
+    "bge-12/h_fetch_pc_shadow_sync",
+    "bge-12/h_decode_insn_sync_after_fetch",
+    "bge-13/h_rvfi_valid_cnt_zero",
+    "bge-13/h_jump_implies_branch",
+    "bge-13/h_dbg_pc_tracks_ibus_adr",
+    "bge-13/h_cnt_lsb_onehot0",
+    "bge-13/h_ibus_cyc_idle",
+    "bge-13/h_rcnt_tracks_cnt",
+    "bge-13/h_decode_matches_rvfi_insn",
+    "bge-13/h_misalign_sync_two_stage",
+    "bge-13/h_init_done_two_stage",
+    "bge-13/h_rvfi_pc_rdata_aligned",
+    "jalr-8/h_insn_decode_sync",
+    "jalr-8/h_no_spurious_irq",
+    "jalr-8/h_misalign_trap_needs_memop_or_branch",
+    "jalr-8/h_ibus_fetch_only_when_counter_idle",
+    "jalr-8/h_cnt_lsb_onehot0",
+    "jalr-8/h_rf_read_grant_only_when_counter_idle",
+    "jalr-8/h_jump_implies_twostage_branch_init",
+    "jalr-8/h_misalign_trap_matches_jalr_target",
+    "jalr-8/h_rf_rcnt_tracks_state_counter",
+    "jalr-8/h_rd_addr_matches_insn",
+    "jalr-8/h_debug_pc_aligned",
+    "jalr-9/h_update_rd_cnt_wrapped",
+    "jalr-9/h_decode_matches_rvfi_insn",
+    "jalr-9/h_ibus_cyc_excludes_init_done",
+    "jalr-9/h_no_fetch_while_counting",
+    "jalr-9/h_cnt_lsb_onehot0",
+    "jalr-9/h_rd_addr_matches_rvfi_insn",
+    "jalr-9/h_rs1_addr_matches_rvfi_insn",
+    "jalr-9/h_rf_rcnt_tracks_state_counter",
+    "sw-8/h_rvfi_valid_cnt_zero",
+    "sw-8/h_no_fetch_while_counting",
+    "sw-8/h_pc_tracks_ibus_adr",
+    "sw-8/h_decode_matches_rvfi_insn",
+    "sw-8/h_rcnt_tracks_state_cnt",
+    "sw-8/h_imm31_matches_rvfi_insn",
+    "sw-8/h_debug_pc_word_aligned",
+    "add-8/h_retire_cnt_wrapped",
+    "add-8/h_decode_matches_rvfi_insn",
+    "add-8/h_fetch_only_when_counter_idle",
+    "add-8/h_cnt_lsb_onehot0",
+    "add-8/h_jump_implies_branch",
+    "add-8/h_init_done_implies_two_stage"
+   ],
+   "size": 61
+  }
+ },
+ "c_extra": {
+  "C1": "jalr-8/h_debug_pc_aligned",
+  "C2": "sw-8/h_debug_pc_word_aligned"
+ },
+ "c_pre": [
+  "civ_gp_add_1",
+  "civ_gp_add_2",
+  "civ_gp_xori_1",
+  "civ_gp_xori_2",
+  "civ_gp_xori_3",
+  "civ_gp_srai_1",
+  "civ_gp_srai_2",
+  "civ_gp_srai_3",
+  "civ_gp_srai_4",
+  "civ_gp_jalr_2",
+  "civ_gp_jalr_3",
+  "civ_gp_jalr_4",
+  "civ_gp_andi_1",
+  "civ_gp_andi_2",
+  "civ_gp_andi_3",
+  "civ_gp_andi_4",
+  "civ_gp_sb_2",
+  "civ_gp_sb_3",
+  "civ_gp_sb_4",
+  "civ_gp_slt_3",
+  "civ_gp_slt_4"
+ ],
+ "excluded_kinds": [],
+ "per_cell": {
+  "add-8": [
+   "h_retire_cnt_wrapped",
+   "h_no_timer_irq",
+   "h_decode_matches_rvfi_insn",
+   "h_fetch_only_when_counter_idle",
+   "h_cnt_lsb_onehot0",
+   "h_jump_implies_branch",
+   "h_init_done_implies_two_stage"
+  ],
+  "bge-11": [
+   "h_valid_cnt_zero",
+   "h_valid_pc_rdata_eq_pc",
+   "h_valid_ibus_adr_aligned",
+   "h_no_new_irq",
+   "h_debug_pc_aligned",
+   "h_cnt_lsb_onehot0",
+   "h_no_fetch_while_counting",
+   "h_init_done_two_stage",
+   "h_rvfi_insn_matches_decode",
+   "h_misalign_trap_needs_branch_or_mem",
+   "h_pc_rdata_aligned_once_written"
+  ],
+  "bge-12": [
+   "h_no_new_irq",
+   "h_cnt_lsb_onehot0",
+   "h_rvfi_valid_pc_rdata",
+   "h_rvfi_valid_decode_sync",
+   "h_ibus_cyc_counter_idle",
+   "h_ibus_cyc_no_init_done",
+   "h_rf_grant_counter_idle",
+   "h_fetch_pc_shadow_sync",
+   "h_decode_insn_sync_after_fetch"
+  ],
+  "bge-13": [
+   "h_no_new_irq",
+   "h_rvfi_valid_cnt_zero",
+   "h_jump_implies_branch",
+   "h_misalign_sync_source",
+   "h_dbg_pc_tracks_ibus_adr",
+   "h_cnt_lsb_onehot0",
+   "h_ibus_cyc_idle",
+   "h_rcnt_tracks_cnt",
+   "h_decode_matches_rvfi_insn",
+   "h_misalign_sync_two_stage",
+   "h_init_done_two_stage",
+   "h_rvfi_pc_rdata_aligned"
+  ],
+  "jalr-8": [
+   "h_insn_decode_sync",
+   "h_no_spurious_irq",
+   "h_misalign_trap_needs_memop_or_branch",
+   "h_rvfi_valid_cnt_wrapped",
+   "h_ibus_fetch_only_when_counter_idle",
+   "h_cnt_lsb_onehot0",
+   "h_rf_read_grant_only_when_counter_idle",
+   "h_jump_implies_twostage_branch_init",
+   "h_misalign_trap_matches_jalr_target",
+   "h_rf_rcnt_tracks_state_counter",
+   "h_rd_addr_matches_insn",
+   "h_debug_pc_aligned"
+  ],
+  "jalr-9": [
+   "h_rvfi_valid_cnt_wrapped",
+   "h_update_rd_cnt_wrapped",
+   "h_no_timer_irq_after_reset",
+   "h_decode_matches_rvfi_insn",
+   "h_ibus_cyc_excludes_init_done",
+   "h_no_fetch_while_counting",
+   "h_cnt_lsb_onehot0",
+   "h_init_done_implies_two_stage",
+   "h_rd_addr_matches_rvfi_insn",
+   "h_rs1_addr_matches_rvfi_insn",
+   "h_rf_rcnt_tracks_state_counter"
+  ],
+  "sw-8": [
+   "h_rvfi_valid_cnt_zero",
+   "h_no_fetch_while_counting",
+   "h_init_done_two_stage",
+   "h_pc_tracks_ibus_adr",
+   "h_decode_matches_rvfi_insn",
+   "h_misalign_trap_two_stage",
+   "h_rcnt_tracks_state_cnt",
+   "h_imm31_matches_rvfi_insn",
+   "h_debug_pc_word_aligned"
+  ]
+ },
+ "per_cell_n": {
+  "add-8": 7,
+  "bge-11": 11,
+  "bge-12": 9,
+  "bge-13": 12,
+  "jalr-8": 12,
+  "jalr-9": 11,
+  "sw-8": 9
+ }
+}

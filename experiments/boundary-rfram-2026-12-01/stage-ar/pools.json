@@ -1,0 +1,221 @@
+{
+ "d1-T300": {
+  "dropped": [],
+  "pool": [
+   "add/h_no_new_irq@226.1",
+   "add/h_cnt_onehot_idle@233.6",
+   "xori/h_decode_matches_rvfi_insn@235.0",
+   "xori/h_retire_counter_and_no_irq@242.6",
+   "srai/h_retire_cycle_state@214.2",
+   "srai/h_fetch_idle_pipeline@222.8",
+   "jalr/h_rvfi_valid_post_done_state@178.6",
+   "jalr/h_rvfi_insn_matches_decode@187.1",
+   "sw/h_ibus_cyc_excl_cnt_en@179.7",
+   "sw/h_rvfi_valid_idle_pc_consistent@188.2",
+   "bge/h_rvfi_valid_cnt_wrapped@192.4",
+   "bge/h_cnt_onehot_and_retire_idle@199.9",
+   "andi/h_decode_matches_rvfi_insn@231.4",
+   "andi/h_counter_retire_consistency@238.8",
+   "sb/h_rvfi_valid_frame@231.9",
+   "sb/h_pc_tracks_ibus_adr@245.3",
+   "slt/h_retire_counter_idle@186.2",
+   "slt/h_cnt_lsb_onehot0@193.7"
+  ]
+ },
+ "d1-T600": {
+  "dropped": [
+   {
+    "helper": "srai/h_no_timer_irq",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "andi/h_fetch_pending_core_idle",
+    "same_as": "srai/h_fetch_idle_pipeline"
+   }
+  ],
+  "pool": [
+   "add/h_no_new_irq@226.1",
+   "add/h_cnt_onehot_idle@233.6",
+   "add/h_ibus_cyc_idle@449.1",
+   "add/h_fetch_grant_idle@458.6",
+   "xori/h_decode_matches_rvfi_insn@235.0",
+   "xori/h_retire_counter_and_no_irq@242.6",
+   "srai/h_retire_cycle_state@214.2",
+   "srai/h_fetch_idle_pipeline@222.8",
+   "srai/h_misalign_trap_needs_mem_or_branch@386.8",
+   "jalr/h_rvfi_valid_post_done_state@178.6",
+   "jalr/h_rvfi_insn_matches_decode@187.1",
+   "jalr/h_fetch_only_when_idle@397.6",
+   "jalr/h_counter_onehot_ready_at_boundary@406.1",
+   "sw/h_ibus_cyc_excl_cnt_en@179.7",
+   "sw/h_rvfi_valid_idle_pc_consistent@188.2",
+   "sw/h_decode_matches_rvfi_insn@416.7",
+   "sw/h_state_ctrl_pc_consistent@433.2",
+   "bge/h_rvfi_valid_cnt_wrapped@192.4",
+   "bge/h_cnt_onehot_and_retire_idle@199.9",
+   "bge/h_ibus_cyc_core_idle@410.9",
+   "bge/h_no_irq_misalign_consistent@419.4",
+   "andi/h_decode_matches_rvfi_insn@231.4",
+   "andi/h_counter_retire_consistency@238.8",
+   "andi/h_no_fetch_while_counting@430.8",
+   "sb/h_rvfi_valid_frame@231.9",
+   "sb/h_pc_tracks_ibus_adr@245.3",
+   "slt/h_retire_counter_idle@186.2",
+   "slt/h_cnt_lsb_onehot0@193.7",
+   "slt/h_fetch_wait_idle@392.2",
+   "slt/h_decode_matches_rvfi_insn@400.8"
+  ]
+ },
+ "d2-T300": {
+  "dropped": [
+   {
+    "helper": "jalr/h_no_timer_irq_after_reset",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "bge/h_no_new_irq",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "andi/h_retire_state_after_cnt_done",
+    "same_as": "jalr/h_rvfi_valid_retire_state"
+   }
+  ],
+  "pool": [
+   "add/h_no_new_irq@204.5",
+   "add/h_cnt_onehot_retire@213.0",
+   "xori/h_retire_cycle_ctrl@173.6",
+   "xori/h_update_rd_after_wrap@181.1",
+   "srai/h_cnt_ibus_phase@213.7",
+   "srai/h_retire_idle@222.3",
+   "jalr/h_rvfi_valid_retire_state@184.5",
+   "bge/h_rvfi_valid_cnt_pc@196.5",
+   "andi/h_no_timer_irq_after_reset@198.3",
+   "sb/h_cnt_onehot_valid_idle@212.8",
+   "sb/h_debug_pc_tracks_ibus_adr@226.9",
+   "slt/h_decode_matches_rvfi_insn@230.6",
+   "slt/h_cnt_onehot_and_idle_at_retire@237.6"
+  ]
+ },
+ "d2-T600": {
+  "dropped": [
+   {
+    "helper": "jalr/h_no_timer_irq_after_reset",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "bge/h_no_new_irq",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "andi/h_retire_state_after_cnt_done",
+    "same_as": "jalr/h_rvfi_valid_retire_state"
+   }
+  ],
+  "pool": [
+   "add/h_no_new_irq@204.5",
+   "add/h_cnt_onehot_retire@213.0",
+   "add/h_fetch_idle@400.5",
+   "add/h_decode_matches_insn@410.1",
+   "xori/h_retire_cycle_ctrl@173.6",
+   "xori/h_update_rd_after_wrap@181.1",
+   "xori/h_fetch_idle_counter@495.1",
+   "xori/h_fetch_idle_insn_match@503.6",
+   "srai/h_cnt_ibus_phase@213.7",
+   "srai/h_retire_idle@222.3",
+   "srai/h_rvfi_insn_matches_decode@411.7",
+   "srai/h_no_irq_misalign_needs_mem_or_branch@420.2",
+   "jalr/h_rvfi_valid_retire_state@184.5",
+   "jalr/h_fetch_implies_core_idle@477.0",
+   "jalr/h_rf_counter_handshake_onehot@485.5",
+   "sw/h_rvfi_valid_cnt_wrapped@330.6",
+   "sw/h_dbg_pc_tracks_ibus_adr@345.1",
+   "sw/h_cnt_lsb_onehot0@588.6",
+   "sw/h_cnt_lsb_onehot0_closed@597.1",
+   "bge/h_rvfi_valid_cnt_pc@196.5",
+   "bge/h_ibus_cyc_excl_cnt_en@479.0",
+   "bge/h_ibus_wait_state@489.5",
+   "andi/h_no_timer_irq_after_reset@198.3",
+   "andi/h_ctrl_seq_onehot_fetch_idle@479.9",
+   "andi/h_ctrl_seq_and_insn_decode_match@488.3",
+   "sb/h_cnt_onehot_valid_idle@212.8",
+   "sb/h_debug_pc_tracks_ibus_adr@226.9",
+   "slt/h_decode_matches_rvfi_insn@230.6",
+   "slt/h_cnt_onehot_and_idle_at_retire@237.6"
+  ]
+ },
+ "d5-T300": {
+  "dropped": [
+   {
+    "helper": "jalr/h_rvfi_valid_post_done",
+    "same_as": "srai/h_retire_cnt_reset"
+   },
+   {
+    "helper": "slt/h_rvfi_valid_post_done",
+    "same_as": "srai/h_retire_cnt_reset"
+   },
+   {
+    "helper": "slt/h_no_timer_irq",
+    "same_as": "sb/h_no_spurious_irq"
+   }
+  ],
+  "pool": [
+   "add/h_rvfi_valid_post_done_state@207.2",
+   "add/h_cnt_lsb_onehot0@214.7",
+   "xori/h_retire_cnt_reset@180.8",
+   "srai/h_retire_cnt_reset@178.6",
+   "srai/h_update_rd_cnt_zero@186.1",
+   "jalr/h_jump_implies_branch_no_fetch@192.2",
+   "bge/h_ctrl_counter_irq_valid@285.5",
+   "andi/h_rvfi_valid_cnt_wrapped@177.7",
+   "andi/h_cnt_lsb_onehot0@186.2",
+   "sb/h_no_spurious_irq@220.2",
+   "sb/h_cnt_shape@227.7"
+  ]
+ },
+ "d5-T600": {
+  "dropped": [
+   {
+    "helper": "jalr/h_rvfi_valid_post_done",
+    "same_as": "srai/h_retire_cnt_reset"
+   },
+   {
+    "helper": "sb/h_no_spurious_irq",
+    "same_as": "xori/h_no_spurious_irq"
+   },
+   {
+    "helper": "slt/h_rvfi_valid_post_done",
+    "same_as": "srai/h_retire_cnt_reset"
+   },
+   {
+    "helper": "slt/h_no_timer_irq",
+    "same_as": "xori/h_no_spurious_irq"
+   }
+  ],
+  "pool": [
+   "add/h_rvfi_valid_post_done_state@207.2",
+   "add/h_cnt_lsb_onehot0@214.7",
+   "xori/h_retire_cnt_reset@180.8",
+   "xori/h_no_spurious_irq@479.3",
+   "xori/h_cnt_rf_handshake@487.3",
+   "srai/h_retire_cnt_reset@178.6",
+   "srai/h_update_rd_cnt_zero@186.1",
+   "srai/h_cnt_fetch_rf_protocol@437.6",
+   "srai/h_stage_decode_consistency@448.6",
+   "jalr/h_jump_implies_branch_no_fetch@192.2",
+   "jalr/h_fetch_implies_idle_core@395.8",
+   "jalr/h_cnt_lsb_onehot0@404.3",
+   "bge/h_ctrl_counter_irq_valid@285.5",
+   "bge/h_pc_tracks_ibus_adr@300.0",
+   "andi/h_rvfi_valid_cnt_wrapped@177.7",
+   "andi/h_cnt_lsb_onehot0@186.2",
+   "andi/h_fetch_idle_rf_handshake@423.2",
+   "andi/h_fetch_implies_counter_idle@432.7",
+   "sb/h_cnt_shape@227.7",
+   "sb/h_decode_matches_rvfi_insn@441.2",
+   "sb/h_pc_shift_tracks_debug_pc@504.7",
+   "slt/h_cnt_fetch_protocol@459.9",
+   "slt/h_cnt_onehot_fetch_idle@468.3"
+  ]
+ }
+}

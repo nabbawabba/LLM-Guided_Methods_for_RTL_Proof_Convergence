@@ -1,0 +1,2679 @@
+{
+ "certified": {
+  "add": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "andi": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "jalr": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "sb": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "slt": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "srai": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "sw": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  },
+  "xori": {
+   "1": "proven",
+   "2": "proven",
+   "3": "proven",
+   "4": "proven",
+   "5": "proven",
+   "6": "proven"
+  }
+ },
+ "runs": [
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T12:58:32Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.22 8.78 9.66",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:58:25Z"
+   },
+   "case": "add",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.01979804039001465"
+   },
+   "id": "R-add-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125826Z-stage-am-am-R-add-c1-4ea440009eb1",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T12:58:41Z",
+    "gate_start": "3",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "10.04 10.60 11.39",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:58:33Z"
+   },
+   "case": "add",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08965110778808594"
+   },
+   "id": "R-add-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125834Z-stage-am-am-R-add-c2-18068475d32b",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:58:57Z",
+    "gate_start": "3",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "10.18 10.60 11.38",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:58:50Z"
+   },
+   "case": "add",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.020036935806274414"
+   },
+   "id": "R-add-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125851Z-stage-am-am-R-add-c3-58f168acc2a6",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:59:07Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.24 8.47 9.52",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:58:59Z"
+   },
+   "case": "add",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.491286039352417"
+   },
+   "id": "R-add-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125900Z-stage-am-am-R-add-c4-044cf8e8cd4e",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:59:37Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "6.81 8.31 9.45",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:16Z"
+   },
+   "case": "add",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.888761043548584"
+   },
+   "id": "R-add-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125917Z-stage-am-am-R-add-c5-a4d3af981444",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:59:35Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "10.20 10.56 11.33",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:24Z"
+   },
+   "case": "add",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "4.386049032211304"
+   },
+   "id": "R-add-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125925Z-stage-am-am-R-add-c6-7ab486189261",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T12:58:49Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.50 8.58 9.57",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:58:42Z"
+   },
+   "case": "xori",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.01985001564025879"
+   },
+   "id": "R-xori-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125843Z-stage-am-am-R-xori-c1-1e249303a6a3",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T12:59:14Z",
+    "gate_start": "3",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "10.06 10.55 11.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:07Z"
+   },
+   "case": "xori",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08619403839111328"
+   },
+   "id": "R-xori-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125908Z-stage-am-am-R-xori-c2-7e5902577e3a",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:59:40Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "12.08 12.49 12.79",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:33Z"
+   },
+   "case": "xori",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.020205974578857422"
+   },
+   "id": "R-xori-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125934Z-stage-am-am-R-xori-c3-218bb8a44423",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T12:59:50Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.12 8.50 9.48",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:41Z"
+   },
+   "case": "xori",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.48772597312927246"
+   },
+   "id": "R-xori-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125942Z-stage-am-am-R-xori-c4-5f0071c18cd5",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:00:19Z",
+    "gate_start": "2",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.77 8.40 9.43",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:58Z"
+   },
+   "case": "xori",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.62556004524231"
+   },
+   "id": "R-xori-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125959Z-stage-am-am-R-xori-c5-28b57426e3ff",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:00:18Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "9.04 11.72 12.52",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:07Z"
+   },
+   "case": "xori",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.397575855255127"
+   },
+   "id": "R-xori-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130008Z-stage-am-am-R-xori-c6-4a4175bedd10",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T12:59:57Z",
+    "gate_start": "2",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "10.40 10.58 11.32",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T12:59:50Z"
+   },
+   "case": "srai",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.02024698257446289"
+   },
+   "id": "R-srai-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T125951Z-stage-am-am-R-srai-c1-7ce1b458ba8d",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:00:23Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "11.26 10.76 11.36",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:16Z"
+   },
+   "case": "srai",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08702301979064941"
+   },
+   "id": "R-srai-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130017Z-stage-am-am-R-srai-c2-290db49796eb",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:00:40Z",
+    "gate_start": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "7.91 11.25 12.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:33Z"
+   },
+   "case": "srai",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.020364046096801758"
+   },
+   "id": "R-srai-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130034Z-stage-am-am-R-srai-c3-33424175e8a9",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:00:50Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.72 8.34 9.37",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:41Z"
+   },
+   "case": "srai",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.4916961193084717"
+   },
+   "id": "R-srai-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130042Z-stage-am-am-R-srai-c4-8c278d1ce69b",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:01:19Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.39 8.22 9.31",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:58Z"
+   },
+   "case": "srai",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.277565002441406"
+   },
+   "id": "R-srai-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130059Z-stage-am-am-R-srai-c5-f03d15cc91cb",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:01:18Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "9.56 11.23 12.29",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:07Z"
+   },
+   "case": "srai",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.5574071407318115"
+   },
+   "id": "R-srai-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130108Z-stage-am-am-R-srai-c6-8ac3dfe3a74c",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:00:32Z",
+    "gate_start": "2",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.14 8.45 9.42",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:24Z"
+   },
+   "case": "jalr",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.01983499526977539"
+   },
+   "id": "R-jalr-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130025Z-stage-am-am-R-jalr-c1-6c8e09d1594f",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:00:57Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "7.66 10.96 12.22",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:00:50Z"
+   },
+   "case": "jalr",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08532404899597168"
+   },
+   "id": "R-jalr-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130051Z-stage-am-am-R-jalr-c2-12b09c9adcbc",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:01:23Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "11.85 11.02 11.41",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:15Z"
+   },
+   "case": "jalr",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.02036595344543457"
+   },
+   "id": "R-jalr-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130117Z-stage-am-am-R-jalr-c3-c36afe26eac7",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:01:33Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.55 8.20 9.27",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:24Z"
+   },
+   "case": "jalr",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.5098409652709961"
+   },
+   "id": "R-jalr-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130125Z-stage-am-am-R-jalr-c4-d32fa9ff58b1",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:02:02Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.13 8.06 9.20",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:41Z"
+   },
+   "case": "jalr",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.305758953094482"
+   },
+   "id": "R-jalr-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130142Z-stage-am-am-R-jalr-c5-2fbc15f7f4d7",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:02:01Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "10.54 11.33 12.28",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:50Z"
+   },
+   "case": "jalr",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.515373945236206"
+   },
+   "id": "R-jalr-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130151Z-stage-am-am-R-jalr-c6-9f65679292e1",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:01:40Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "11.14 11.48 12.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:33Z"
+   },
+   "case": "sw",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.028250932693481445"
+   },
+   "id": "R-sw-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130134Z-stage-am-am-R-sw-c1-bc6c6e9247f9",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:02:06Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "11.54 11.05 11.40",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:01:59Z"
+   },
+   "case": "sw",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08463311195373535"
+   },
+   "id": "R-sw-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130200Z-stage-am-am-R-sw-c2-12481f7d9ef0",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:02:24Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "9.21 10.98 12.14",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:16Z"
+   },
+   "case": "sw",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.02017807960510254"
+   },
+   "id": "R-sw-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130217Z-stage-am-am-R-sw-c3-cdfdbe8d74b9",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:02:33Z",
+    "gate_start": "2",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.97 8.21 9.21",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:25Z"
+   },
+   "case": "sw",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.4905719757080078"
+   },
+   "id": "R-sw-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130226Z-stage-am-am-R-sw-c4-8cdfbac186dd",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:03Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.77 8.15 9.16",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:42Z"
+   },
+   "case": "sw",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.925675868988037"
+   },
+   "id": "R-sw-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130243Z-stage-am-am-R-sw-c5-6c80154e5ed5",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:02Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "7.87 10.44 11.91",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:51Z"
+   },
+   "case": "sw",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.3835558891296387"
+   },
+   "id": "R-sw-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130252Z-stage-am-am-R-sw-c6-c50e0f7b2e69",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:02:15Z",
+    "gate_start": "2",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.35 8.29 9.25",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:07Z"
+   },
+   "case": "andi",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.01987004280090332"
+   },
+   "id": "R-andi-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130208Z-stage-am-am-R-andi-c1-f7b26b5e0216",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:02:40Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "8.25 10.65 12.00",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:02:33Z"
+   },
+   "case": "andi",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.08801507949829102"
+   },
+   "id": "R-andi-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130234Z-stage-am-am-R-andi-c2-642a71833d43",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:07Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "11.94 11.24 11.45",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:00Z"
+   },
+   "case": "andi",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.020406007766723633"
+   },
+   "id": "R-andi-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130301Z-stage-am-am-R-andi-c3-a76135361bb0",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:17Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.68 8.34 9.20",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:08Z"
+   },
+   "case": "andi",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.4893641471862793"
+   },
+   "id": "R-andi-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130309Z-stage-am-am-R-andi-c4-c47d332e0c16",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:46Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.08 8.23 9.15",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:26Z"
+   },
+   "case": "andi",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.583131074905396"
+   },
+   "id": "R-andi-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130327Z-stage-am-am-R-andi-c5-f0c0ad357fe6",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:03:45Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "10.93 10.91 12.00",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:34Z"
+   },
+   "case": "andi",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.6696228981018066"
+   },
+   "id": "R-andi-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130336Z-stage-am-am-R-andi-c6-5579cab57d3e",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:03:24Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "10.02 10.74 11.97",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:17Z"
+   },
+   "case": "sb",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.021951913833618164"
+   },
+   "id": "R-sb-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130318Z-stage-am-am-R-sb-c1-277bff2da37e",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:03:50Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "12.20 11.40 11.49",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:43Z"
+   },
+   "case": "sb",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.0854349136352539"
+   },
+   "id": "R-sb-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130344Z-stage-am-am-R-sb-c2-ec12b7aa23ae",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:04:08Z",
+    "gate_start": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "10.60 10.86 11.96",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:01Z"
+   },
+   "case": "sb",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.019976139068603516"
+   },
+   "id": "R-sb-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130402Z-stage-am-am-R-sb-c3-748fc9118f49",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:04:18Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.76 8.17 9.09",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:10Z"
+   },
+   "case": "sb",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.4892079830169678"
+   },
+   "id": "R-sb-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130411Z-stage-am-am-R-sb-c4-41c090fae76d",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:04:47Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.47 8.07 9.04",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:27Z"
+   },
+   "case": "sb",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.288671970367432"
+   },
+   "id": "R-sb-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130428Z-stage-am-am-R-sb-c5-fe80942afd2d",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:04:47Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "11.65 11.06 11.98",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:36Z"
+   },
+   "case": "sb",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.688884973526001"
+   },
+   "id": "R-sb-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130437Z-stage-am-am-R-sb-c6-4c5e1a914719",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:04:00Z",
+    "gate_start": "2",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.35 8.30 9.14",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:03:52Z"
+   },
+   "case": "slt",
+   "helper": "h_retire_frame",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.019793987274169922"
+   },
+   "id": "R-slt-c1",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130353Z-stage-am-am-R-slt-c1-2689644ca6d4",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [],
+   "assumed_helpers": [],
+   "call": {
+    "end_utc": "2026-12-03T13:04:25Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "10.86 10.89 11.94",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:18Z"
+   },
+   "case": "slt",
+   "helper": "h_counter_fetch_idle",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.10008502006530762"
+   },
+   "id": "R-slt-c2",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130420Z-stage-am-am-R-slt-c2-348369dfdeb8",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:04:52Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "12.78 11.67 11.58",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:45Z"
+   },
+   "case": "slt",
+   "helper": "h_decode_tracks_rvfi_insn",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "0.0200650691986084"
+   },
+   "id": "R-slt-c3",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130446Z-stage-am-am-R-slt-c3-8bc230b47214",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:05:02Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.33 8.25 9.07",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:04:54Z"
+   },
+   "case": "slt",
+   "helper": "h_pc_shift_alignment",
+   "helper_status": {
+    "engine": "N",
+    "status": "proven",
+    "time": "0.4894900321960449"
+   },
+   "id": "R-slt-c4",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130455Z-stage-am-am-R-slt-c4-8b6339672946",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:05:32Z",
+    "gate_start": "4",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "7.66 8.11 9.01",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:05:11Z"
+   },
+   "case": "slt",
+   "helper": "h_pc_aligned",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "12.161427021026611"
+   },
+   "id": "R-slt-c5",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130512Z-stage-am-am-R-slt-c5-bac349955c37",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:05:31Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "12.39 11.71 11.59",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:05:20Z"
+   },
+   "case": "slt",
+   "helper": "h_pc_aligned_shift",
+   "helper_status": {
+    "engine": "Hp",
+    "status": "proven",
+    "time": "3.430448055267334"
+   },
+   "id": "R-slt-c6",
+   "kind": "recert",
+   "limit_s": 60,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130521Z-stage-am-am-R-slt-c6-4f4b3b52b2cb",
+   "set": null,
+   "state": "ended",
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:06:19Z",
+    "gate_start": "3",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.05 8.19 9.01",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:05:46Z"
+   },
+   "case": "add",
+   "helper": null,
+   "id": "F-add-S2",
+   "jasper_time": {
+    "PC": "25.99031090736389",
+    "RD": "25.990061044692993"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130547Z-stage-am-am-F-add-S2-6ff904f51cbc",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303149.837191,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130547Z-stage-am-am-F-add-S2-6ff904f51cbc"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 25.99,
+     "s": 26.09,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 25.99,
+     "s": 26.09,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:05:33Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "12.15 11.24 12.02",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:05:02Z"
+   },
+   "case": "add",
+   "helper": null,
+   "id": "F-add-S6",
+   "jasper_time": {
+    "PC": "22.65903902053833",
+    "RD": "11.049244165420532"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130504Z-stage-am-am-F-add-S6-7457a5c7dfa7",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303106.2593813,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130504Z-stage-am-am-F-add-S6-7457a5c7dfa7"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 22.66,
+     "s": 23.08,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 11.05,
+     "s": 11.54,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:06:36Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "14.07 12.06 12.26",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:06:03Z"
+   },
+   "case": "xori",
+   "helper": null,
+   "id": "F-xori-S2",
+   "jasper_time": {
+    "PC": "24.64222002029419",
+    "RD": "24.641914129257202"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130604Z-stage-am-am-F-xori-S2-ebd153cdae71",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303167.0122879,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130604Z-stage-am-am-F-xori-S2-ebd153cdae71"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 24.64,
+     "s": 25.1,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 24.64,
+     "s": 25.1,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:06:13Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "11.75 11.65 11.58",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:05:54Z"
+   },
+   "case": "xori",
+   "helper": null,
+   "id": "F-xori-S6",
+   "jasper_time": {
+    "PC": "10.887346982955933",
+    "RD": "10.887089967727661"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130555Z-stage-am-am-F-xori-S6-e1355a76a860",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303158.6587343,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130555Z-stage-am-am-F-xori-S6-e1355a76a860"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 10.89,
+     "s": 11.04,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 10.89,
+     "s": 11.04,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:17:27Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_start": "12.46 11.88 11.66",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:06:37Z"
+   },
+   "case": "srai",
+   "helper": null,
+   "id": "F-srai-S2",
+   "jasper_time": {
+    "PC": "216.70088505744934",
+    "RD": "164.617849111557"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130638Z-stage-am-am-F-srai-S2-946af29d6f35",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303201.066783,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130638Z-stage-am-am-F-srai-S2-946af29d6f35"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 216.7,
+     "s": 642.97,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 164.62,
+     "s": 590.81,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:09:05Z",
+    "gate_start": "4",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "8.95 8.45 9.06",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:06:29Z"
+   },
+   "case": "srai",
+   "helper": null,
+   "id": "F-srai-S6",
+   "jasper_time": {
+    "PC": "24.749027967453003",
+    "RD": "148.2185320854187"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130630Z-stage-am-am-F-srai-S6-cf3362254508",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303192.3147516,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130630Z-stage-am-am-F-srai-S6-cf3362254508"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 24.75,
+     "s": 25.08,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 148.22,
+     "s": 148.47,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:07:34Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.31 12.97 12.57",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:07:11Z"
+   },
+   "case": "jalr",
+   "helper": null,
+   "id": "F-jalr-S2",
+   "jasper_time": {
+    "PC": "15.457290887832642",
+    "RD": "15.456987857818604"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130712Z-stage-am-am-F-jalr-S2-c870ae00b8a2",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303235.0263417,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130712Z-stage-am-am-F-jalr-S2-c870ae00b8a2"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 15.46,
+     "s": 16.06,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 15.46,
+     "s": 16.06,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:07:08Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.49 12.79 12.50",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:06:46Z"
+   },
+   "case": "jalr",
+   "helper": null,
+   "id": "F-jalr-S6",
+   "jasper_time": {
+    "PC": "13.433007001876831",
+    "RD": "13.432729959487915"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130647Z-stage-am-am-F-jalr-S6-8febabb11746",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303210.4102883,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130647Z-stage-am-am-F-jalr-S6-8febabb11746"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 13.43,
+     "s": 13.55,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 13.43,
+     "s": 13.55,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:24:18Z",
+    "gate_start": "5",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_start": "13.47 10.77 9.85",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:09:09Z"
+   },
+   "case": "sw",
+   "helper": null,
+   "id": "F-sw-S2",
+   "jasper_time": {
+    "PC": "878.9987850189209",
+    "RD": "6.440021991729736"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130910Z-stage-am-am-F-sw-S2-0c5eb3207825",
+   "runner_status": {
+    "PC": "undetermined",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303352.5133548,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130910Z-stage-am-am-F-sw-S2-0c5eb3207825"
+   },
+   "times": {
+    "PC": {
+     "s": null,
+     "status": "pending"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 6.44,
+     "s": 9.54,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:10:23Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.01 13.22 12.67",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:07:53Z"
+   },
+   "case": "sw",
+   "helper": null,
+   "id": "F-sw-S6",
+   "jasper_time": {
+    "PC": "142.20167183876038",
+    "RD": "15.138671159744263"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T130754Z-stage-am-am-F-sw-S6-dd551c9dfcf9",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303276.865206,
+    "run_dir": "<site-root>/artifacts/runs/20261203T130754Z-stage-am-am-F-sw-S6-dd551c9dfcf9"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 142.2,
+     "s": 142.45,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "N",
+     "engine_local": 15.14,
+     "s": 37.63,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:11:31Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "17.00 16.26 14.08",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:11:20Z"
+   },
+   "case": "andi",
+   "helper": null,
+   "id": "F-andi-S2",
+   "jasper_time": {
+    "PC": "3.627485990524292",
+    "RD": "3.6271839141845703"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131121Z-stage-am-am-F-andi-S2-52468e65b261",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303483.9177759,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131121Z-stage-am-am-F-andi-S2-52468e65b261"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 3.63,
+     "s": 4.02,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 3.63,
+     "s": 4.02,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:11:08Z",
+    "gate_start": "5",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_start": "16.47 16.29 15.77",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:10:39Z"
+   },
+   "case": "andi",
+   "helper": null,
+   "id": "F-andi-S6",
+   "jasper_time": {
+    "PC": "21.011598110198975",
+    "RD": "8.419532060623169"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131040Z-stage-am-am-F-andi-S6-477ea747e148",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303442.642795,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131040Z-stage-am-am-F-andi-S6-477ea747e148"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 21.01,
+     "s": 21.57,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 8.42,
+     "s": 9.03,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:14:38Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.81 16.02 14.14",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:12:26Z"
+   },
+   "case": "sb",
+   "helper": null,
+   "id": "F-sb-S2",
+   "jasper_time": {
+    "PC": "123.9941999912262",
+    "RD": "0.7123420238494873"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131227Z-stage-am-am-F-sb-S2-df292939b4c7",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303550.663987,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131227Z-stage-am-am-F-sb-S2-df292939b4c7"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 123.99,
+     "s": 124.41,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "AM",
+     "engine_local": 0.71,
+     "s": 1.51,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:12:14Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.42 15.96 14.04",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:11:45Z"
+   },
+   "case": "sb",
+   "helper": null,
+   "id": "F-sb-S6",
+   "jasper_time": {
+    "PC": "21.17889094352722",
+    "RD": "1.655653953552246"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131146Z-stage-am-am-F-sb-S6-dcf1fd761a32",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303509.372422,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131146Z-stage-am-am-F-sb-S6-dcf1fd761a32"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 21.18,
+     "s": 21.58,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "AM",
+     "engine_local": 1.66,
+     "s": 4.02,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_2",
+    "civ_gh_cert_5"
+   ],
+   "assumed_helpers": [
+    "h_counter_fetch_idle",
+    "h_pc_aligned"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:16:07Z",
+    "gate_start": "5",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_start": "13.36 15.68 15.77",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:15:27Z"
+   },
+   "case": "slt",
+   "helper": null,
+   "id": "F-slt-S2",
+   "jasper_time": {
+    "PC": "31.23451805114746",
+    "RD": "31.234193086624146"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131528Z-stage-am-am-F-slt-S2-1ed42a40db1e",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S2",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303730.6005433,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131528Z-stage-am-am-F-slt-S2-1ed42a40db1e"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 31.23,
+     "s": 31.61,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 31.23,
+     "s": 31.61,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6"
+   ],
+   "assumed_helpers": [
+    "h_retire_frame",
+    "h_counter_fetch_idle",
+    "h_decode_tracks_rvfi_insn",
+    "h_pc_shift_alignment",
+    "h_pc_aligned",
+    "h_pc_aligned_shift"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:15:10Z",
+    "gate_start": "4",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_start": "14.37 16.17 15.92",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:14:45Z"
+   },
+   "case": "slt",
+   "helper": null,
+   "id": "F-slt-S6",
+   "jasper_time": {
+    "PC": "10.452147006988525",
+    "RD": "16.131741046905518"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131447Z-stage-am-am-F-slt-S6-c2c228fd9e2b",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "S6",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303689.1855962,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131447Z-stage-am-am-F-slt-S6-c2c228fd9e2b"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 10.45,
+     "s": 11.04,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 16.13,
+     "s": 16.56,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6",
+    "civ_gh_cert_7",
+    "civ_gh_x7_pc_aligned"
+   ],
+   "assumed_helpers": [
+    "h_retire_resets_state",
+    "h_no_irq_after_reset",
+    "h_counter_onehot_fetch_idle",
+    "h_init_done_two_stage",
+    "h_decode_matches_rvfi_insn",
+    "h_misalign_trap_phase",
+    "h_jalr_trap_implies_misaligned",
+    "h_pc_aligned (bge-7, re-certified on jalr)"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:29:06Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_start": "15.33 16.94 15.08",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:16:24Z"
+   },
+   "case": "jalr",
+   "helper": null,
+   "id": "J-6",
+   "jasper_time": {
+    "PC": "36.126708030700684",
+    "RD": "327.84299206733704"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131625Z-stage-am-am-J-6-54af8ab365aa",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "proven"
+   },
+   "set": "AK-jalr-6+h_pc_aligned",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303788.6183717,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131625Z-stage-am-am-J-6-54af8ab365aa"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 36.13,
+     "s": 36.62,
+     "status": "proven"
+    },
+    "RD": {
+     "engine": "Hp",
+     "engine_local": 327.84,
+     "s": 754.21,
+     "status": "proven"
+    }
+   },
+   "valid": true
+  },
+  {
+   "assume_roster_civ": [
+    "civ_gh_cert_1",
+    "civ_gh_cert_2",
+    "civ_gh_cert_3",
+    "civ_gh_cert_4",
+    "civ_gh_cert_5",
+    "civ_gh_cert_6",
+    "civ_gh_cert_7",
+    "civ_gh_x7_pc_aligned"
+   ],
+   "assumed_helpers": [
+    "h_cnt_lsb_onehot0_idle_zero",
+    "h_rvfi_valid_cnt_wrapped",
+    "h_ibus_cyc_idle_rf_quiet",
+    "h_ibus_cyc_cnt_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_decode_opcode_funct3_match",
+    "h_no_new_irq",
+    "h_pc_aligned (bge-7, re-certified on jalr)"
+   ],
+   "call": {
+    "end_utc": "2026-12-03T13:32:45Z",
+    "gate_start": "5",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_start": "12.28 15.34 15.70",
+    "runner_rc": 0,
+    "start_utc": "2026-12-03T13:17:38Z"
+   },
+   "case": "jalr",
+   "helper": null,
+   "id": "J-7",
+   "jasper_time": {
+    "PC": "17.998672008514404",
+    "RD": "897.6296429634094"
+   },
+   "kind": "final",
+   "limit_s": 900,
+   "notes": [],
+   "run_dir": "<site-root>/artifacts/runs/20261203T131739Z-stage-am-am-J-7-6a99b5fafb13",
+   "runner_status": {
+    "PC": "proven",
+    "RD": "undetermined"
+   },
+   "set": "AK-jalr-7+h_pc_aligned",
+   "state": "ended",
+   "time_meta": {
+    "ipf036_t": 1796303861.8976505,
+    "run_dir": "<site-root>/artifacts/runs/20261203T131739Z-stage-am-am-J-7-6a99b5fafb13"
+   },
+   "times": {
+    "PC": {
+     "engine": "Hp",
+     "engine_local": 18.0,
+     "s": 18.56,
+     "status": "proven"
+    },
+    "RD": {
+     "s": null,
+     "status": "pending"
+    }
+   },
+   "valid": true
+  }
+ ],
+ "stage": "AM"
+}
