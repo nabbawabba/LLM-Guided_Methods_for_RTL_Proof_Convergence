@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "case_id": "serv_insn_add",
+  "top": "testbench",
+  "clock": "clock",
+  "reset": {
+    "signal": "reset",
+    "sequence": [
+      1,
+      0
+    ],
+    "hold_last_value": true
+  },
+  "scope": "unbounded_safety",
+  "targets": [
+    "testbench.checker_inst.o_rd_wdata_match",
+    "testbench.checker_inst.o_pc_wdata_match"
+  ],
+  "cill_exp": {
+    "url": "https://github.com/gipsyh/cill-exp",
+    "commit": "a61258b1b6abe1d2bdd6966e09485977777f901b",
+    "sha256": {
+      "serv/boilerplate_insn/defines.sv": "545a7b0fadc7968f54bbd1d6a22f64645d768cd124a3e91f42cae6af54074d02",
+      "serv/boilerplate_insn/gen.sh": "bca4574338f9a33f33f92692a06c7709d30fe50780927dbbfd6136e25a58b013",
+      "serv/boilerplate_insn/ric3.toml": "b9b331b5474e38aeb3ccca713b1dc58cdaa7339299f1378f1856aa7016764d9a",
+      "serv/wrapper.sv": "9c40ab293adc4e8fe06b77d3b766a7fc327a192b585298aa2ccfbbaa63b531d6",
+      "serv/LICENSE": "d9a1bd691f04280a8369a4aa69b6be20c0e2ee6d164a17ad8a8ef49da8ea0ea9",
+      "riscv-formal/tb.sv": "b74be47cf0972bebbba83aebffda029507975f85acc297057d147761e5a661cc",
+      "riscv-formal/rvfi_insn_check.sv": "2a15000e492e58d207ff3801c9b9b378cc835942d8bf800575b490b75b3de8ed",
+      "riscv-formal/rvfi_macros.vh": "e8c3933048eb64a0beef15f7541a451ae6b0ea9e51daf0ef7f7f2e81eca46d68",
+      "serv/rtl/serv_alu.v": "2e0c31b5b992618e514083aacf10cb38c2229b68b3b1e93d6663104f32143332",
+      "serv/rtl/serv_bufreg.v": "9ac396c35017349bdc22adbc8910e44882972e0b3d6b9dcfe2c29f366672c80b",
+      "serv/rtl/serv_bufreg2.v": "f5769d3e8eefb1069f96a2f7dc1748f4525769d8cb2b04ad7ab31603b976a4f2",
+      "serv/rtl/serv_csr.v": "55ab97af291492cf659e2eadb93516e369619d847e1fa960ea22c050353c2169",
+      "serv/rtl/serv_ctrl.v": "6a10176222a2a7d2350b3b6362ca6d52358e832556f1c386885dd4e5547b221b",
+      "serv/rtl/serv_debug.v": "b6a38e601c31f3e832f2b189d3970b876a816246a2173db3084b8156d3821e88",
+      "serv/rtl/serv_decode.v": "36298dc341d4310fac381082129c06025ef4215211b1f7193bbeba7424b8255e",
+      "serv/rtl/serv_immdec.v": "d105ce9a37bf9bfa362d4437fd6fa439dd07d6107959c6683ff650fb23ee03c9",
+      "serv/rtl/serv_mem_if.v": "3736c17680c919116527e53de7d91259cda600957b74aa1f26d3e0efcdbfba72",
+      "serv/rtl/serv_rf_if.v": "ef899352aadb8fb2d1a4ef904b745250a294d1ba4fe4a290f0d6006b64ec0864",
+      "serv/rtl/serv_rf_ram.v": "e1bf335d7ff441520fa474f38fed145e1cdbd65b56ffb27957049b3ec80a7012",
+      "serv/rtl/serv_rf_ram_if.v": "cf9eae1e5cf104c9c3c32485039914f316167dd9d8923c1f8ddbee12d80a0998",
+      "serv/rtl/serv_rf_top.v": "6e290e312f2d145096252f5521940946c6982198b05a842b1fc02f7ea35c323e",
+      "serv/rtl/serv_state.v": "945dc416224db30af5e8f0ccfecf838095e13dbb60271579f5ef5238e878ff78",
+      "serv/rtl/serv_top.v": "107876629cd0e2f9229eeb362eddc2ab249a809b162ee969c688024280d32b7a"
+    }
+  },
+  "riscv_formal": {
+    "url": "https://github.com/YosysHQ/riscv-formal",
+    "commit": "3a2512a22e79d5289f90a5ea2d208b21bba7b352",
+    "vendor": {
+      "insn_add.v": {
+        "path": "insns/insn_add.v",
+        "sha256": "d118b62cc257a7a2da676db1ec335caa96cb33bc3736e5ac9f5eb696e80345a1"
+      },
+      "COPYING.riscv-formal": {
+        "path": "COPYING",
+        "sha256": "160a23f24db86cdf54ec3792e6efb8db6ea14fed745185f3e753bf62941bb444"
+      }
+    }
+  }
+}

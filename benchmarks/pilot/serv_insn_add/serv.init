@@ -1,0 +1,11 @@
+reset 1'b1
+wrapper.uut.cpu.gen_debug.debug.pc 32'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_halt 1'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_insn 32'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_intr 1'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_ixl 2'b01
+wrapper.uut.cpu.gen_debug.debug.rvfi_mode 2'b11
+wrapper.uut.cpu.gen_debug.debug.rvfi_order 64'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_trap 1'b0
+wrapper.uut.cpu.gen_debug.debug.rvfi_valid 1'b0
+wrapper.uut.cpu.gen_debug.debug.update_rd 1'b0

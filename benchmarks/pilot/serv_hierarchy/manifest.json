@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "suite_id": "serv_hierarchy_v1",
+  "status": "provisional shortlist; no case is measured, selected or proved by this file",
+  "legacy_pilot": "../serv_insn_add",
+  "legacy_prepare_sha256": "606dc2176e58f4c6abccced09a933a11384bf9358a2716117c0ef0e0d8e7d629",
+  "harness_note": "The pinned CIll sources, wrapper/testbench port adaptation, load.tcl, serv.init and b0.tcl are reused byte-for-byte from the accepted serv_insn_add pilot. Only defines.sv (RISCV_FORMAL_INSN_MODEL) and the riscv-formal instruction spec change per case, exactly as CIll gen.sh does.",
+  "top": "testbench",
+  "clock": "clock",
+  "scope": "unbounded_safety",
+  "original_targets": [
+    "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+    "<embedded>::testbench.checker_inst.o_pc_wdata_match"
+  ],
+  "original_assumption_count": 5,
+  "executed_instruction_stream": "unrestricted: ibus_rdt/ibus_ack/dbus_rdt/dbus_ack stay free inputs under the original five assumptions; the selected instruction only changes the checker's spec model",
+  "settings": {
+    "execution_mode": "serial",
+    "engine_mode": "auto",
+    "engine_jobs": 2,
+    "prove_limit_seconds": 60,
+    "watchdog_seconds": 120,
+    "queue_timeout_seconds": 300
+  },
+  "riscv_formal": {
+    "url": "https://github.com/YosysHQ/riscv-formal",
+    "commit": "3a2512a22e79d5289f90a5ea2d208b21bba7b352",
+    "pin_source": "benchmark-review-2026-11-11/audit/source_files_sha256.json (YosysHQ_riscv-formal at the CIll deps/riscv-formal submodule commit)",
+    "vendor": {
+      "insn_add.v": {"path": "insns/insn_add.v", "sha256": "d118b62cc257a7a2da676db1ec335caa96cb33bc3736e5ac9f5eb696e80345a1", "bytes": 2375},
+      "insn_xori.v": {"path": "insns/insn_xori.v", "sha256": "5364601a38b91ab64cf241fc6c981cfbe1a279741fc51910bf41cc79ffe4aba6", "bytes": 2314},
+      "insn_srai.v": {"path": "insns/insn_srai.v", "sha256": "9ca9ee71d940ae5ab9e1f9a699aefef7430c0418cda531c3baa9a47853f3f79f", "bytes": 2442},
+      "insn_bge.v": {"path": "insns/insn_bge.v", "sha256": "59aecdfa8b9161d6498ab7dccf06fef1473b9539a070fc2e2eefb8fe0fb9cf5d", "bytes": 2661},
+      "insn_jalr.v": {"path": "insns/insn_jalr.v", "sha256": "e81bb6bf676878471fd774f8b8b9da5125183e2c8887aab5153646d7e04431da", "bytes": 2557},
+      "insn_sw.v": {"path": "insns/insn_sw.v", "sha256": "23140c83f15d0ec5bb52e834f8d00097a9f73707ab63b11b44ee380c1234a9e4", "bytes": 2912},
+      "insn_andi.v": {"path": "insns/insn_andi.v", "sha256": "c53d212725b23d4f2bda921c31a8408273ab596e700efbdc7dd831af07602732", "bytes": 2314},
+      "insn_sb.v": {"path": "insns/insn_sb.v", "sha256": "925f240dbea310b62021b8510ec2c7386879ddb77ab19c7c01715e39f097c7dd", "bytes": 2912},
+      "insn_slt.v": {"path": "insns/insn_slt.v", "sha256": "d7ee95ca36aa462840adb8909f1db74f3940b5ce5d6aa89fdcf89b675854d07f", "bytes": 2393},
+      "COPYING.riscv-formal": {"path": "COPYING", "sha256": "160a23f24db86cdf54ec3792e6efb8db6ea14fed745185f3e753bf62941bb444", "bytes": 757}
+    }
+  },
+  "cases": [
+    {
+      "case_id": "serv_insn_add",
+      "insn": "add",
+      "role": "feasibility flow 1 (continuity with the accepted chain)",
+      "inventory": "benchmark-review-2026-11-11/audit/case_inventory.csv:3 (2 assertions)",
+      "decode_structure": "OP opcode 01100, funct3 000: alu_rd_sel[0] (serv_decode.v:233), rd_alu_en (:93), op_b_source=opcode[3] -> rs2 (:239), alu_sub via imm30 (:167)",
+      "suitability": "Same DUT as every case; history exists for comparison. Prior one-net cut: RD proved only after C plus four H, PC pending at 60 s with and without that support (docs/results.md).",
+      "problems": [
+        "PC is the known-pending target; expect it to stay pending under the full-instance cut too unless C covers PC-relevant outputs (jal_or_jalr, utype, pc_rel, branch_op, cond_branch, two_stage_op).",
+        "Prior helpers were proved in a different (one-net) cut and are not evidence for this boundary."
+      ]
+    },
+    {
+      "case_id": "serv_insn_xori",
+      "insn": "xori",
+      "role": "feasibility flow 2 (same adapter, only spec/define change)",
+      "inventory": "case_inventory.csv:39 (2 assertions)",
+      "decode_structure": "OP-IMM opcode 00100, funct3 100: alu_bool_op=funct3[1:0] (:214), alu_rd_sel[2]=funct3[2] (:235), op_b_source=0 -> immediate (:239), immdec I-type (immdec_ctrl :219-224)",
+      "suitability": "Exercises the boolean ALU path and immediate operand instead of rs2; rd_wdata depends on immdec, which the cut leaves connected but whose controls (immdec_ctrl, immdec_en) become free.",
+      "problems": [
+        "No prior native result for this case under any arm."
+      ]
+    },
+    {
+      "case_id": "serv_insn_srai",
+      "insn": "srai",
+      "role": "shortlist: shift/two-stage path",
+      "inventory": "case_inventory.csv:33 (2 assertions)",
+      "decode_structure": "OP-IMM funct3 101, imm30=1: shift_op (:88), sh_right (:135), bufreg_sh_signed=imm30 (:155), two_stage_op (:85-87); bufreg2.o_sh_done closes the stage (serv_top.v:419)",
+      "suitability": "Longest serial schedule of the six; shift amount travels through o_dbus_dat[26:24] into bufreg (serv_top.v:399), a cross-module path the cut does not touch.",
+      "problems": [
+        "Deeper counterexamples and harder unbounded proofs are plausible; B0 may time out at 60 s. Not measured."
+      ]
+    },
+    {
+      "case_id": "serv_insn_bge",
+      "insn": "bge",
+      "role": "shortlist: conditional branch / compare feedback",
+      "inventory": "case_inventory.csv:9 (2 assertions)",
+      "decode_structure": "BRANCH opcode 11000, funct3 101: cond_branch (:112), bne_or_bge (:136), alu_cmp_sig (:208), alu_cmp_eq (:206), bufreg_clr_lsb (:107), alu_sub via opcode[4] (:167)",
+      "suitability": "PC target depends on alu.o_cmp -> state -> ctrl, the real feedback loop; spec rd_wdata is 0 (insn_bge.v:59-60).",
+      "problems": [
+        "spec_trap excludes misaligned targets (insn_bge.v:56), so those traces are unchecked.",
+        "PC is likely the harder target, as in ADD."
+      ]
+    },
+    {
+      "case_id": "serv_insn_jalr",
+      "insn": "jalr",
+      "role": "shortlist: jump, stresses the previously cut net",
+      "inventory": "case_inventory.csv:15 (2 assertions)",
+      "decode_structure": "JALR opcode 11001, funct3 000: jal_or_jalr (:115), bufreg_rs1_en (:101), pc_rel=0 (:120-123), rd_op (:127-129)",
+      "suitability": "rd_wdata = pc+4 through ctrl.o_rd gated by jal_or_jalr; the old one-net C relates exactly this output and must not be reused as evidence for the full cut.",
+      "problems": [
+        "spec_trap excludes misaligned targets (insn_jalr.v:56)."
+      ]
+    },
+    {
+      "case_id": "serv_insn_sw",
+      "insn": "sw",
+      "role": "shortlist: store",
+      "inventory": "case_inventory.csv:37 (2 assertions, script-generated variant)",
+      "decode_structure": "STORE opcode 01000, funct3 010: dbus_en (:90), mem_cmd=opcode[3] -> o_dbus_we (:210, serv_top.v:336), mem_word (:92), immdec S-type (immdec_ctrl[0] :219)",
+      "suitability": "Exercises the data-bus request path and dbus_ack assumptions.",
+      "problems": [
+        "The two original assertions check only rd_wdata (spec 0, insn_sw.v:67-68) and pc_wdata; store address/data are not asserted by rvfi_insn_check, so the memory path is exercised but weakly checked.",
+        "The one-assertion paper variant is a different case and is not counted here."
+      ]
+    },
+    {
+      "case_id": "serv_insn_andi",
+      "insn": "andi",
+      "role": "transfer case, frozen before evaluation (research note NEXT-TRANSFER-CASES): immediate bitwise counterpart to xori",
+      "inventory": "case_inventory.csv:6 (2 assertions)",
+      "decode_structure": "OP-IMM opcode 00100, funct3 111: the xori decode path (alu_bool_op=funct3[1:0], alu_rd_sel[2]=funct3[2], op_b_source=0 -> immediate); the spec differs from insn_xori.v only in the module name, & instead of ^ and funct3",
+      "suitability": "Same DUT, wrapper, environment and boundary as xori; only defines.sv and the spec model change.",
+      "problems": [
+        "Selected before any native result; not a development case."
+      ]
+    },
+    {
+      "case_id": "serv_insn_sb",
+      "insn": "sb",
+      "role": "transfer case, frozen before evaluation (research note NEXT-TRANSFER-CASES): store counterpart to sw",
+      "inventory": "case_inventory.csv:24 (2 assertions)",
+      "decode_structure": "STORE opcode 01000, funct3 000: the sw store decode path; the spec differs from insn_sw.v only in the module name, funct3, the 1-byte write mask and the misalignment trap",
+      "suitability": "Same DUT, wrapper, environment and boundary as sw; only defines.sv and the spec model change.",
+      "problems": [
+        "As for sw, the two original assertions check rd_wdata (spec 0, insn_sb.v:67-68) and pc_wdata; store address/data are not asserted.",
+        "Unlike sw, spec_trap never excludes an address ((addr & (1-1)) != 0, insn_sb.v:53).",
+        "Selected before any native result; not a development case."
+      ]
+    },
+    {
+      "case_id": "serv_insn_slt",
+      "insn": "slt",
+      "role": "transfer case, frozen before evaluation (report-evaluation-2026-11-30/slt-transfer): register-register signed compare whose written result is the stored serial comparison",
+      "inventory": "case_inventory.csv:28 (2 assertions)",
+      "decode_structure": "OP opcode 01100, funct3 010: two_stage_op (serv_decode.v:85-87), alu_rd_sel[1] (:234), alu_cmp_eq=0 (:206), alu_cmp_sig=1 (:208), alu_sub (:167), op_b_source=opcode[3] -> rs2 (:239), rd_alu_en (:93); serv_alu result_slt[0]=cmp_r&i_cnt0 (serv_alu.v:67) with cmp_r<=o_cmp when i_en (:83-84); write request rd_alu_en&alu_rd_sel1&last_init (serv_state.v:120)",
+      "suitability": "Same DUT, wrapper, environment and boundary as every case; only defines.sv and the spec model change. Unlike xori/andi (a combinational Boolean bit per cycle), rd_wdata is the comparison stored in the ALU's internal cmp_r register during the first stage.",
+      "problems": [
+        "Selected before any native result; not a development case.",
+        "cmp_r is private to the cut instance; under the whole-ALU cut o_rd is free in every frame.",
+        "spec_trap is only !misa_ok (insn_slt.v:54); no instruction-specific exclusion."
+      ]
+    }
+  ],
+  "deferred": [
+    "NERV internal bus_imem_ch0 (2 assertions) / bus_dmem_ch0 (4 assertions): original tasks are BMC depth 14 (AXI 16); bounded, not comparable to this unbounded suite.",
+    "NERV/AXI full: deferred."
+  ]
+}
