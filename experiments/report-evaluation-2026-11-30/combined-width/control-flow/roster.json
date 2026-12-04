@@ -1,0 +1,10 @@
+{
+ "protocol": "report-evaluation-2026-11-30/combined-width/control-flow/PROTOCOL.md",
+ "label": "new registered roster: BGE and JALR, one independent root each, one draw each, never rerolled, no order",
+ "cases": {
+  "bge": {"cell": "ctl-bge-1", "target": "pc", "config": "roots/bge/config.json", "outputs": "roots/bge/client",
+          "server_area": "artifacts/report-evaluation-20261130/combined-width/control-flow/bge"},
+  "jalr": {"cell": "ctl-jalr-1", "target": "pc", "config": "roots/jalr/config.json", "outputs": "roots/jalr/client",
+           "server_area": "artifacts/report-evaluation-20261130/combined-width/control-flow/jalr"}
+ }
+}

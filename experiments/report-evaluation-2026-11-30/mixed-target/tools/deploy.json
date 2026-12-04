@@ -1,0 +1,7 @@
+{
+  "base": "57128e7",
+  "commit": "d5e95b2f0010b92bab55fca1b6ab1d97f5302f2d",
+  "worktree": "worktrees/mixed-target-child",
+  "peer": "report-evaluation-2026-11-30/mixed-target/peer-mt",
+  "serv_global_sha256": "e8219e3f040d3ccd24995ad069605e9183126fe5ad6991457257200d802831a5"
+}

@@ -1,0 +1,10 @@
+{
+ "fp": "/ABSOLUTE/SERVER/PATH/project-root",
+ "host": "eda-1",
+ "worktree": "worktrees/portable-run-0edcca7",
+ "commit": "0edcca71adaeff5c4da0318c8eaef92ba72911c5",
+ "peer": "/ABSOLUTE/LOCAL/PATH/clean checkout of 0edcca7",
+ "server_area": "artifacts/portable-global-20261201/sw-s2",
+ "claude": "/ABSOLUTE/LOCAL/PATH/claude",
+ "h_proof_jobs": 2
+}
