@@ -1,0 +1,7 @@
+{
+  "rtl": "design_renamed.sv",
+  "top": "m3",
+  "target": "a1",
+  "clock": "clk",
+  "reset": "rst"
+}

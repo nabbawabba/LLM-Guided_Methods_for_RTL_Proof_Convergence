@@ -1,8 +1,8 @@
 # Small multi-module benchmarks for the model comparison
 
-Four small designs for running the same flows (BH, and BC/M1 where a cut exists) with different
-LLMs. Each one needs a cross-module helper: the property alone is not inductive. Each has been
-checked with open-source tools (Yosys and slang), not yet with Jasper.
+Six small designs, each needing a cross-module helper (the target alone is not inductive).
+The first four are easy for Jasper and serve as controls; the two data benchmarks need helpers
+about memory contents and are the hard cases.
 
 | Benchmark | Origin | Target | Cut candidates | Flows |
 |---|---|---|---|---|
@@ -10,6 +10,8 @@ checked with open-source tools (Yosys and slang), not yet with Jasper.
 | `sync_fifo` | ours (textbook design, split controllers) | occupancy matches `full`/`empty` | `u_mem` (cheap), `u_rd`, `u_wr` | BH, BC, M1 |
 | `rr_arbiter` | ours | at most one client busy | `u_ptr` (cheap), one client, `u_arb` | BH, BC, M1 |
 | `ibex_prefetch` | lowRISC Ibex (Apache-2.0) | lowRISC's `IbexFetchFifoPushFull` | none | BH |
+| `credit_fifo_order` | ours (`credit_fifo` + checker) | items come out in order (sequence numbers) | `u_ret`, `u_src` | BH, BC, M1 |
+| `sync_fifo_data` | ours (`sync_fifo` + tracker) | a tracked item comes out unchanged (data integrity) | `u_mem`, `u_rd`, `u_wr` | BH, BC, M1 |
 
 ## Layout
 
@@ -24,6 +26,7 @@ checked with open-source tools (Yosys and slang), not yet with Jasper.
                          Yosys check config, rename map
 tools/
 ├── yosys_check.py       runs the four checks for one benchmark
+├── check_renamed.py     slang + the same Yosys checks on the renamed variant
 ├── make_renamed.py      regenerates design_renamed.sv / case_renamed.json / oracle/rename_map.json
 ├── sanitize.py, strip_comments.py
 ├── flatten_ibex.py      rebuilds ibex_prefetch/design.sv from a pinned Ibex checkout
@@ -40,7 +43,7 @@ tools/
 
 ## What was checked (from this folder: `python3 tools/yosys_check.py <name>`)
 
-| Check | Meaning | All four |
+| Check | Meaning | All six |
 |---|---|---|
 | bmc | no assertion fails within 12–14 cycles of reset | yes |
 | escape | a state that satisfies the target, is unreachable, can repeat, and leads to a violation: plain induction fails at every depth | yes |
@@ -50,15 +53,10 @@ tools/
 Also: `slang` parses and elaborates every `design.sv` and `design_renamed.sv` with no errors or
 warnings. Each renamed variant passes the same four checks with its names mapped back.
 
-**Not yet known:** how hard each design is for Jasper. Its engines may prove small sizes without
-a helper. Run B0 first and use the size knobs (`DEPTH`/`LAT`, `AW`, `N`) to find a size where the
-tool alone is slow, as in the SERV report.
+## Other folders
 
-## Plugging into the SERV framework
-
-- **BH:** `case.json` matches the helper-flow case format (`examples/cti/flow/case.json`).
-- **BC / M1:** the SERV drivers (`serv_bc_loop`, `serv_hierarchy_native`) take a fixed list of
-  SERV boundaries. Running these designs needs a generic `--boundary <instance path>` option
-  using the paths in `cuts.json`. That is a change in the framework, best made by its author.
+- `calibration/`: Jasper alone, with oracle helpers, and with cuts, at each size.
+- `flows/`: BH with each model (see `flows/README.md`).
+- `cuts/`: cut experiment without models.
 
 Requirements for the checks: `pip install yowasp-yosys pyslang`.

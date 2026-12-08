@@ -39,7 +39,9 @@ module rr_arb #(
     pick  = '0;
     for (int k = 0; k < N; k++) begin
       int j;
-      j = (int'(ptr) + k) % N;
+      j = int'(ptr) + k;
+      if (j >= N) j = j - N;
+      if (j >= N) j = j - N;
       if (!found && req[j]) begin
         found = 1'b1;
         pick  = j[IW-1:0];

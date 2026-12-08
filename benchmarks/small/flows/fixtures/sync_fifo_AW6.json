@@ -1,0 +1,14 @@
+{
+  "candidates": [
+    {
+      "id": "h_oracle",
+      "expression": "(occ == ((wptr - rptr) & 127)) && (((wptr - rptr) & 127) <= 64)",
+      "rationale": "hand-written oracle helper (pipeline check only)",
+      "signals": [
+        "occ",
+        "wptr",
+        "rptr"
+      ]
+    }
+  ]
+}

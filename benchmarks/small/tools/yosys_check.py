@@ -1,24 +1,6 @@
-"""Open-source sanity check for a benchmark (Yosys sat). Not part of any LLM prompt.
+"""Yosys sanity checks for one benchmark: bmc, p_alone, helper, wrong, escape.
 
-For one benchmark folder holding design.sv and oracle/check.json it runs:
-  bmc        no assertion fails within `bmc_depth` cycles after reset
-  p_alone    plain k-induction on the original assertions, up to `k_max` (expected: fails)
-  helper     original assertions together with the oracle helper (expected: proved)
-  wrong      a deliberately false helper (expected: caught, which shows the probe is wired)
-  escape     from a hand-picked state that satisfies the assertions but cannot be reached from
-             reset, and that can repeat itself under some input, the assertions fail within
-             `steps` cycles (expected: violation). Such a state can be prepended any number of
-             times, so plain k-induction on the assertions fails for every k: a helper is needed.
-             This is the check to rely on; `p_alone` (Yosys -tempinduct) is reported for reference.
-
-Concurrent assertions of the form  NAME: assert property (@(posedge clk) disable iff (rst) EXPR);
-are rewritten to immediate assertions in a scratch copy, because open-source Yosys does not
-read concurrent SVA. The benchmark's own design.sv is never modified.
-
-Helpers refer to internal signals through a probe module bound after flattening:
-  "probes": {"credits": ["u_src.credits", 5], ...}   local name -> [flattened wire, width]
-
-Usage (from benchmarks/small): python3 tools/yosys_check.py credit_fifo
+Usage (from benchmarks/small): python3 tools/yosys_check.py <name>
 """
 
 from __future__ import annotations
@@ -38,7 +20,6 @@ CONCURRENT = re.compile(
 
 
 def wraps(expr: str) -> bool:
-    """True when the first '(' closes exactly at the last character."""
     if not (expr.startswith("(") and expr.endswith(")")):
         return False
     depth = 0
@@ -60,7 +41,7 @@ def to_immediate(src: str) -> str:
             a, b = expr.split("|->", 1)
             expr = f"!({a.strip()}) || ({b.strip()})"
         return f"always_comb if (!({rst})) {kind} ({expr});"
-    # check-only copy: asynchronous resets become synchronous so registers keep their names
+    # async resets -> sync so register names survive
     src = re.sub(r"\s+or\s+negedge\s+\w+", "", src)
     out, n = CONCURRENT.subn(repl, src)
     if n == 0:
@@ -111,8 +92,8 @@ def run(work: Path, design: str, cfg: dict, k: int, helper_expr: str | None) -> 
 {"chparam " + chparam + " " + top if chparam else ""}
 prep -top {top}
 flatten
-{connects}
 memory_map
+{connects}
 chformal -lower
 opt -fast
 async2sync
@@ -133,12 +114,6 @@ sat -tempinduct -prove-asserts -set-assumes -set-at 1 {cfg.get("reset", "rst")} 
 
 
 def run_escape(work: Path, design: str, cfg: dict) -> str:
-    """Three Yosys sat queries from the hand-picked state S (registers in escape.init):
-    1. persist: with the inputs in escape.hold and no reset, S can stay unchanged for 3 cycles
-    2. safe:    while S stays unchanged, no assertion fails
-    3. reach:   with free inputs, an assertion fails within escape.steps cycles
-    1 and 2 give a path of any length through S on which the assertions hold, so 3 means
-    plain k-induction on the assertions fails for every k."""
     top, params, esc = cfg["top"], cfg.get("params", {}), cfg["escape"]
     (work / "d.sv").write_text(to_immediate(design))
     chparam = " ".join(f"-set {k_} {v}" for k_, v in params.items())
@@ -181,8 +156,6 @@ def main() -> None:
     results = {}
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
-        # -tempinduct reports a base-case failure only up to the depth it reaches,
-        # so the bmc check uses the larger depth and the p_alone check the k limit.
         results["bmc"] = run(work, design, cfg, cfg["bmc_depth"], None)
         results["p_alone"] = run(work, design, cfg, cfg["k_max"], None)
         results["helper"] = run(work, design, cfg, 2, cfg["helper"])

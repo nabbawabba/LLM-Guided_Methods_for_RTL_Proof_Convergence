@@ -39,7 +39,9 @@ module m1 #(
     s9  = '0;
     for (int k = 0; k < p0; k++) begin
       int j;
-      j = (int'(s2) + k) % p0;
+      j = int'(s2) + k;
+      if (j >= p0) j = j - p0;
+      if (j >= p0) j = j - p0;
       if (!s8 && s3[j]) begin
         s8 = 1'b1;
         s9  = j[p1-1:0];

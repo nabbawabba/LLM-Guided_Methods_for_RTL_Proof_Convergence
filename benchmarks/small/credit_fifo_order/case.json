@@ -1,0 +1,7 @@
+{
+  "rtl": "design.sv",
+  "top": "credit_top",
+  "target": "P_order",
+  "clock": "clk",
+  "reset": "rst"
+}

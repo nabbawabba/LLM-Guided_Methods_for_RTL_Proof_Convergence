@@ -16,7 +16,7 @@ import tempfile
 import time
 from uuid import uuid4
 
-from . import claude_provider
+from . import claude_provider, openrouter_provider
 from .codex_provider import read_request
 from .generation import CommandProvider, GenerationResult, digest, json_bytes, unique_object, validate_response
 from .remote import SSHWorkspace, provider_command
@@ -24,10 +24,11 @@ from .remote import SSHWorkspace, provider_command
 
 # "codex" is retained only to reproduce historical runs. New actual generation
 # uses "claude", which requires an exact model, an effort level and a
-# caller-scoped session.
-PROVIDER_KINDS = ("claude", "codex")
+# caller-scoped session. "openrouter" takes the same options (Kimi, DeepSeek).
+PROVIDER_KINDS = ("claude", "codex", "openrouter")
 HISTORICAL_KIND = "codex"
-BACKEND_IDS = {"claude": claude_provider.BACKEND_ID, "codex": "codex-cli"}
+BACKEND_IDS = {"claude": claude_provider.BACKEND_ID, "codex": "codex-cli",
+               "openrouter": openrouter_provider.BACKEND_ID}
 MAX_TIMEOUT = 180
 GRANT_WAIT_SECONDS = 8
 PUBLICATION_RESERVE_SECONDS = 5
@@ -478,6 +479,11 @@ def backend_options(provider_kind, *, effort=None, session_id=None, resume_sessi
 def backend_command(options, model, native_dir, timeout, executable):
     if options["provider_kind"] == HISTORICAL_KIND:
         return provider_command(model, native_dir, timeout, executable)
+    if options["provider_kind"] == "openrouter":
+        return openrouter_provider.command_line(
+            model=model, artifact_dir=native_dir, timeout=timeout,
+            effort=options["effort"], session_id=options["session_id"], resume=options["resume"],
+        )
     return claude_provider.command_line(
         model=model, artifact_dir=native_dir, timeout=timeout, executable=executable,
         effort=options["effort"], session_id=options["session_id"], resume=options["resume"],
@@ -496,7 +502,7 @@ def backend_evidence(directory, native_dir, options):
     else:
         for key in ("completed_turn", "task", "session_id", "session_mode", "usage", "usage_detail",
                     "turn_counters", "session_cumulative", "structured_output_shape",
-                    "answer_source", "per_turn_cost_usd"):
+                    "answer_source", "per_turn_cost_usd", "served_provider", "generation_id"):
             if key in completion:
                 record["reported_" + key] = completion[key]
         scoped = record.get("session_id")

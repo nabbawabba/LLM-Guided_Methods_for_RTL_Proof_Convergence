@@ -1,0 +1,11 @@
+run                                                     property                     status         engine time
+credit_fifo_order_DEPTH16_LAT2__conj                    conj_60s                     proven         1.2 s
+credit_fifo_order_DEPTH16_LAT2__conj                    target_with_conj             undetermined   114.2 s
+credit_fifo_order_DEPTH16_LAT2__mem_long                pre_h_credit_conservation    proven         0.0 s
+credit_fifo_order_DEPTH16_LAT2__mem_long                pre_h_ptr_seq_count_consistency proven         9.9 s
+credit_fifo_order_DEPTH16_LAT2__mem_long                mem_after_helpers_600s       proven         118.3 s
+sync_fifo_data_AW6__conj                                conj_60s                     proven         0.2 s
+sync_fifo_data_AW6__conj                                target_with_conj             undetermined   95.5 s
+sync_fifo_data_AW6__mem_long                            pre_h_occ_ptr_diff           proven         0.0 s
+sync_fifo_data_AW6__mem_long                            pre_h_track_ahead_lt_occ     proven         29.5 s
+sync_fifo_data_AW6__mem_long                            mem_after_helpers_600s       undetermined   537.0 s

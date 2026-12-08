@@ -1,0 +1,7 @@
+{
+  "rtl": "design.sv",
+  "top": "sf_top",
+  "target": "P_data",
+  "clock": "clk",
+  "reset": "rst"
+}

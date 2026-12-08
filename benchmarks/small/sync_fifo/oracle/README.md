@@ -11,8 +11,11 @@ wrap bit. The top keeps an occupancy counter `occ` (accepted pushes minus accept
 ## Helper that closes P (checked)
 
 ```systemverilog
-(occ == {1'b0, wptr - rptr}) && ((wptr - rptr) <= 2**AW)
+(occ == {1'b0, (AW+1)'(wptr - rptr)}) && ((AW+1)'(wptr - rptr) <= (AW+1)'(2**AW))
 ```
+
+The casts matter: without them the difference is evaluated at 32 bits against the literal and
+wraps, and Jasper finds a counterexample to the helper (seen in the first calibration run).
 
 `wptr` and `rptr` are registers in two different modules; `occ` is in the top.
 

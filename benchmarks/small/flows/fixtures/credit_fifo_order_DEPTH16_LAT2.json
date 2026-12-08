@@ -1,0 +1,19 @@
+{
+  "candidates": [
+    {
+      "id": "h_oracle",
+      "expression": "(u_src.credits + u_fifo.count + u_ret.pipe[0] + u_ret.pipe[1] == 16) && (((u_fifo.wptr - u_fifo.rptr) & 15) == (u_fifo.count & 15)) && (((u_src.seq - expect_q) & 255) == (u_fifo.count & 255)) && (((((0 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[0] == ((expect_q + ((0 - u_fifo.rptr) & 15)) & 255))) && (((((1 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[1] == ((expect_q + ((1 - u_fifo.rptr) & 15)) & 255))) && (((((2 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[2] == ((expect_q + ((2 - u_fifo.rptr) & 15)) & 255))) && (((((3 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[3] == ((expect_q + ((3 - u_fifo.rptr) & 15)) & 255))) && (((((4 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[4] == ((expect_q + ((4 - u_fifo.rptr) & 15)) & 255))) && (((((5 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[5] == ((expect_q + ((5 - u_fifo.rptr) & 15)) & 255))) && (((((6 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[6] == ((expect_q + ((6 - u_fifo.rptr) & 15)) & 255))) && (((((7 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[7] == ((expect_q + ((7 - u_fifo.rptr) & 15)) & 255))) && (((((8 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[8] == ((expect_q + ((8 - u_fifo.rptr) & 15)) & 255))) && (((((9 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[9] == ((expect_q + ((9 - u_fifo.rptr) & 15)) & 255))) && (((((10 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[10] == ((expect_q + ((10 - u_fifo.rptr) & 15)) & 255))) && (((((11 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[11] == ((expect_q + ((11 - u_fifo.rptr) & 15)) & 255))) && (((((12 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[12] == ((expect_q + ((12 - u_fifo.rptr) & 15)) & 255))) && (((((13 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[13] == ((expect_q + ((13 - u_fifo.rptr) & 15)) & 255))) && (((((14 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[14] == ((expect_q + ((14 - u_fifo.rptr) & 15)) & 255))) && (((((15 - u_fifo.rptr) & 15) >= u_fifo.count)) || (u_fifo.mem[15] == ((expect_q + ((15 - u_fifo.rptr) & 15)) & 255)))",
+      "rationale": "hand-written oracle helper (pipeline check only)",
+      "signals": [
+        "u_src.credits",
+        "u_fifo.count",
+        "u_ret.pipe",
+        "u_fifo.wptr",
+        "u_fifo.rptr",
+        "u_src.seq",
+        "expect_q",
+        "u_fifo.mem"
+      ]
+    }
+  ]
+}

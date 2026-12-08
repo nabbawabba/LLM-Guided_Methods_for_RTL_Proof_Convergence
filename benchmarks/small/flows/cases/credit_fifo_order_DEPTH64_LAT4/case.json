@@ -1,0 +1,17 @@
+{
+  "top": "credit_top",
+  "target": "P_order",
+  "clock": "clk",
+  "reset": "rst",
+  "rtl": "design.sv",
+  "budgets": {
+    "candidate": 60,
+    "recheck": 60,
+    "sst": 60,
+    "target_retry": 120
+  },
+  "settings": {
+    "watchdog_seconds": 900,
+    "engine_jobs": 8
+  }
+}

@@ -1,0 +1,8 @@
+source [file join $::env(CALIB_DIR) calib.tcl]
+set design [file normalize [file join $::env(CALIB_DIR) .. sync_fifo design.sv]]
+set limit $::env(CALIB_LIMIT)s
+set calib::engine_jobs $::env(CALIB_JOBS)
+calib::setup $design sf_top {AW 2} clk {rst}
+set target [calib::find P]
+calib::prove b0_AW2 $target $limit
+exit
