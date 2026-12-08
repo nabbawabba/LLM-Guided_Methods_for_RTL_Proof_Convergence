@@ -246,7 +246,61 @@ def support_fingerprints(workspace, prepared_serv=False):
     return {str(path): digest(path.read_bytes()) for path in paths}
 
 
-def script_for(job, case, phase, candidates=()):
+# independent: each helper alone. assume_proven: earlier-round helpers re-proved and
+# registered first. joint: also try the conjunction of admitted + undetermined helpers.
+HELPER_MODES = frozenset({"independent", "assume_proven", "joint"})
+
+PRIOR_HELPERS = """
+foreach prior $prior_helpers {
+    lassign $prior name expression
+    assert -name $name $expression
+    set reason [prove -property $name -time_limit ${recheck_seconds}s]
+    civ::emit [dict create event assumed_helper property $name reason $reason]
+    if {($reason ne "proven") || ([get_property_info -list status $name] ne "proven")} {
+        error "Prior helper $name did not re-prove; refusing to assume it"
+    }
+    assert -set_helper $name
+}
+"""
+
+RECHECK_HELPERS_INCREMENTAL = """
+set selected {}
+foreach candidate $candidates {
+    lassign $candidate name expression
+    assert -name $name $expression
+    set reason [prove -property $name -time_limit ${recheck_seconds}s]
+    civ::record $name independent_recheck $reason
+    set info [get_property_info $name]
+    if {($reason ne "proven") || ([dict get $info validity_status] ne "proven")
+        || ([dict get $info target_bound] ne "0")
+        || ([dict get $info sst] ne "0") || ([dict get $info helper] ne "0")} {continue}
+    lappend selected $name
+    assert -set_helper $name
+    if {[get_property_info -list status $name] ne "proven"} {
+        error "Registering $name invalidated its proof"
+    }
+    civ::emit [dict create event selected_helper property $name]
+}
+"""
+
+CASE_BUDGET_KEYS = frozenset({"candidate", "recheck", "sst", "target_retry"})
+CASE_SETTING_LIMITS = {"watchdog_seconds": 3600, "engine_jobs": 8, "queue_timeout_seconds": 3600}
+
+
+def check_case_limits(case):
+    budgets = case.get("budgets", {})
+    if not isinstance(budgets, dict) or budgets.keys() - CASE_BUDGET_KEYS or any(
+        type(value) is not int or not 1 <= value <= 1800 for value in budgets.values()
+    ):
+        raise ValueError("Case budgets must map candidate/recheck/sst/target_retry to 1..1800 seconds")
+    settings = case.get("settings", {})
+    if not isinstance(settings, dict) or settings.keys() - CASE_SETTING_LIMITS.keys() or any(
+        type(value) is not int or not 1 <= value <= CASE_SETTING_LIMITS[key] for key, value in settings.items()
+    ):
+        raise ValueError("Case settings must be watchdog_seconds, engine_jobs (1..8) or queue_timeout_seconds")
+
+
+def script_for(job, case, phase, candidates=(), prior=()):
     prepared_serv = case.get("adapter") == serv_helper.ADAPTER
     if prepared_serv:
         target = case["target"]
@@ -288,6 +342,11 @@ def script_for(job, case, phase, candidates=()):
             lines.append(f"civ::prove $target initialized -time_limit {budget}s")
     elif phase == "candidate":
         candidate, = candidates
+        if prior:
+            lines.append("set prior_helpers {}")
+            for helper in prior:
+                lines.append(f"lappend prior_helpers [list {helper.id} {{{helper.expression}}}]")
+            lines.append(PRIOR_HELPERS)
         lines.extend([
             f"set candidate_name {candidate.id}",
             f"assert -name $candidate_name {{{candidate.expression}}}",
@@ -298,7 +357,8 @@ def script_for(job, case, phase, candidates=()):
         lines.append("set candidates {}")
         for candidate in candidates:
             lines.append(f"lappend candidates [list {candidate.id} {{{candidate.expression}}}]")
-        lines.append(RECHECK_HELPERS)
+        incremental = case.get("helper_mode") == "assume_proven" and phase == "final"
+        lines.append(RECHECK_HELPERS_INCREMENTAL if incremental else RECHECK_HELPERS)
         # SST selects P only. Registered helpers are passive during the step query.
         lines.append(SST_QUERY if phase == "sst" else FINAL_QUERY)
     else:
@@ -373,12 +433,12 @@ class Flow:
             raise ValueError("The connected proof context or source changed")
         return source
 
-    def query(self, phase, candidates=()):
+    def query(self, phase, candidates=(), prior=()):
         self.check_snapshot()
         case = self.state["context"]["case"]
         query_dir = Path(tempfile.mkdtemp(prefix=f"{phase}-", dir=self.job))
         script = query_dir / "run.tcl"
-        source = script_for(self.job, case, phase, candidates)
+        source = script_for(self.job, case, phase, candidates, prior)
         script.write_text(source, encoding="utf-8")
         settings = case.get("settings", {})
         # Refused before the launch when the declared metadata is impossible.
@@ -426,6 +486,38 @@ class Flow:
         self.state.update(stage="finished", verdict=status)
         self.checkpoint()
         return self.state
+
+    def try_joint(self, record, undetermined):
+        state = self.state
+        parts = self.admitted() + list(undetermined)
+        if len(parts) < 2:
+            return
+        signals = sorted({name for part in parts for name in part.signals})
+        try:
+            joint = parse_candidate({
+                "id": f"h_joint_{state['round']}",
+                "expression": " && ".join(f"({part.expression})" for part in parts),
+                "rationale": "Conjunction of " + ", ".join(part.id for part in parts),
+                "signals": signals,
+            })
+        except ValueError as exc:
+            record["helpers"].append({"id": f"h_joint_{state['round']}", "verdict": "not_formed", "error": str(exc)})
+            return
+        result = self.query("candidate", [joint])
+        outcome = verdict(result, joint.id, "independent")
+        record["helpers"].append({
+            "id": joint.id, "expression": joint.expression, "verdict": outcome, "run_id": result["run_id"],
+            "joint_of": [part.id for part in parts],
+            "feedback": helper_feedback.read_candidate_feedback(result, joint.id),
+        })
+        if outcome == "proven":
+            obj = asdict(joint)
+            obj["signals"] = list(joint.signals)
+            state["admitted_helpers"].append({
+                "candidate": obj, "context_sha256": state["context_sha256"],
+                "run_id": result["run_id"], "round": state["round"],
+            })
+        self.checkpoint()
 
     def admitted(self):
         records = self.state["admitted_helpers"]
@@ -513,12 +605,15 @@ class Flow:
         case = json.loads(path.read_text(encoding="utf-8"))
         required = {"rtl", "top", "target", "clock", "reset"}
         if not isinstance(case, dict) or not required <= case.keys() or (
-            case.keys() - required - {"initial_prove_seconds"}
+            case.keys() - required - {"initial_prove_seconds", "budgets", "settings", "helper_mode"}
         ):
             raise ValueError("Case requires rtl, top, target, clock and reset")
         budget = case.get("initial_prove_seconds", 5)
         if type(budget) is not int or not 1 <= budget <= 5:
             raise ValueError("Initial proof budget must be an integer from 1 to 5 seconds")
+        check_case_limits(case)
+        if case.get("helper_mode", "independent") not in HELPER_MODES:
+            raise ValueError(f"helper_mode must be one of {sorted(HELPER_MODES)}")
         for key in required - {"rtl"}:
             if not isinstance(case[key], str) or IDENTIFIER.fullmatch(case[key]) is None:
                 raise ValueError(f"Invalid {key} identifier")
@@ -626,6 +721,7 @@ class Flow:
 
             # A process failure leaves this round in processing_response for inspection.
             existing = {candidate.id: candidate for candidate in self.admitted()}
+            undetermined = []
             for candidate in generated.candidates:
                 helper = {"id": candidate.id, "expression": candidate.expression}
                 if candidate.id in existing:
@@ -633,21 +729,32 @@ class Flow:
                     helper["verdict"] = "already_proven" if same else "conflicting_id"
                     record["helpers"].append(helper)
                     continue
-                result = self.query("candidate", [candidate])
+                prior = ()
+                if self.state["context"]["case"].get("helper_mode") == "assume_proven":
+                    prior = tuple(
+                        parse_candidate(entry["candidate"]) for entry in state["admitted_helpers"]
+                        if entry.get("round", 0) < state["round"]
+                    )
+                result = self.query("candidate", [candidate], prior)
                 outcome = verdict(result, candidate.id, "independent")
                 helper.update(
                     verdict=outcome, run_id=result["run_id"],
                     feedback=helper_feedback.read_candidate_feedback(result, candidate.id),
                 )
                 record["helpers"].append(helper)
+                if outcome == "inconclusive":
+                    undetermined.append(candidate)
                 if outcome == "proven":
                     obj = asdict(candidate)
                     obj["signals"] = list(candidate.signals)
                     state["admitted_helpers"].append({
                         "candidate": obj, "context_sha256": state["context_sha256"],
-                        "run_id": result["run_id"],
+                        "run_id": result["run_id"], "round": state["round"],
                     })
                 self.checkpoint()
+
+            if self.state["context"]["case"].get("helper_mode") == "joint" and undetermined:
+                self.try_joint(record, undetermined)
 
             admitted = self.admitted()
             if admitted:

@@ -1,0 +1,7 @@
+{
+  "rtl": "design.sv",
+  "top": "ibex_pf_top",
+  "target": "IbexFetchFifoPushFull",
+  "clock": "clk_i",
+  "reset": "!rst_ni"
+}

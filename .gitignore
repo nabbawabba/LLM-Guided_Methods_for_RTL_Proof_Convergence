@@ -8,3 +8,9 @@ jgproject*/
 *.vcd.gz
 *.jdb
 .DS_Store
+benchmarks/small/runs/
+benchmarks/small/calibration/results/
+benchmarks/small/calibration/results.tar.gz
+benchmarks/small/cuts/results/
+benchmarks/small/cuts/results.tar.gz
+benchmarks/small/conj/results/

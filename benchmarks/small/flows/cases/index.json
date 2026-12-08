@@ -1,0 +1,52 @@
+[
+  {
+    "case": "sync_fifo_data_AW4",
+    "benchmark": "sync_fifo_data",
+    "parameters": {
+      "AW": 4
+    },
+    "role": "hard"
+  },
+  {
+    "case": "sync_fifo_data_AW6",
+    "benchmark": "sync_fifo_data",
+    "parameters": {
+      "AW": 6
+    },
+    "role": "hard"
+  },
+  {
+    "case": "sync_fifo_data_AW8",
+    "benchmark": "sync_fifo_data",
+    "parameters": {
+      "AW": 8
+    },
+    "role": "hard"
+  },
+  {
+    "case": "credit_fifo_order_DEPTH16_LAT2",
+    "benchmark": "credit_fifo_order",
+    "parameters": {
+      "DEPTH": 16,
+      "LAT": 2
+    },
+    "role": "moderate"
+  },
+  {
+    "case": "credit_fifo_order_DEPTH64_LAT4",
+    "benchmark": "credit_fifo_order",
+    "parameters": {
+      "DEPTH": 64,
+      "LAT": 4
+    },
+    "role": "hard"
+  },
+  {
+    "case": "sync_fifo_AW6",
+    "benchmark": "sync_fifo",
+    "parameters": {
+      "AW": 6
+    },
+    "role": "control"
+  }
+]

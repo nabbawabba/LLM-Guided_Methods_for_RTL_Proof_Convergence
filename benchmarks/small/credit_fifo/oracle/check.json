@@ -1,0 +1,38 @@
+{
+  "top": "credit_top",
+  "params": {
+    "DEPTH": 4,
+    "LAT": 2
+  },
+  "reset": "rst",
+  "bmc_depth": 14,
+  "k_max": 10,
+  "probes": {
+    "credits": [
+      "u_src.credits",
+      3
+    ],
+    "count": [
+      "u_fifo.count",
+      3
+    ],
+    "pipe": [
+      "u_ret.pipe",
+      2
+    ]
+  },
+  "helper": "32'(credits) + 32'(count) + 32'(pipe[0]) + 32'(pipe[1]) == 4",
+  "wrong_helper": "32'(credits) + 32'(count) == 4",
+  "escape": {
+    "init": {
+      "u_src.credits": 4,
+      "u_fifo.count": 4,
+      "u_ret.pipe": 0
+    },
+    "hold": {
+      "want": 0,
+      "out_ready": 0
+    },
+    "steps": 2
+  }
+}

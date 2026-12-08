@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    {
+      "id": "h_oracle",
+      "expression": "(occ == ((wptr - rptr) & 127)) && (((wptr - rptr) & 127) <= 64) && (!tracking || ((ahead < occ) && (u_mem.mem[(rptr + ahead) & 63] == tdata)))",
+      "rationale": "hand-written oracle helper (pipeline check only)",
+      "signals": [
+        "occ",
+        "wptr",
+        "rptr",
+        "tracking",
+        "ahead",
+        "tdata",
+        "u_mem.mem"
+      ]
+    }
+  ]
+}

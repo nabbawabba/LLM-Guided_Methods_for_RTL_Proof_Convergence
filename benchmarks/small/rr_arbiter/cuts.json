@@ -1,0 +1,8 @@
+{
+  "target_instance": "(top)",
+  "cut_candidates": [
+    "u_ptr",
+    "g_cl[0].u_cl",
+    "u_arb"
+  ]
+}

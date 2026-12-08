@@ -1,0 +1,3 @@
+# Cadence setup for this project on the EE144 EDA machines (bash). Only Jasper is needed.
+# Copied from the EE144 lab setup; change the path if the install moves.
+export PATH="/share/instsww/cadence/jasper/bin:$PATH"

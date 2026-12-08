@@ -1,0 +1,68 @@
+{
+  "top": "sf_top",
+  "params": {
+    "AW": 2
+  },
+  "reset": "rst",
+  "bmc_depth": 14,
+  "k_max": 10,
+  "probes": {
+    "occ": [
+      "occ",
+      4
+    ],
+    "wptr": [
+      "wptr",
+      3
+    ],
+    "rptr": [
+      "rptr",
+      3
+    ],
+    "tracking": [
+      "tracking",
+      1
+    ],
+    "ahead": [
+      "ahead",
+      3
+    ],
+    "tdata": [
+      "tdata",
+      8
+    ],
+    "m0": [
+      "u_mem.mem[0]",
+      8
+    ],
+    "m1": [
+      "u_mem.mem[1]",
+      8
+    ],
+    "m2": [
+      "u_mem.mem[2]",
+      8
+    ],
+    "m3": [
+      "u_mem.mem[3]",
+      8
+    ]
+  },
+  "helper": "(occ == {1'b0, 3'(wptr - rptr)}) && (3'(wptr - rptr) <= 3'd4) && (!tracking || (({1'b0, ahead} < occ) && (((2'(rptr + ahead) == 2'd0) ? m0 : (2'(rptr + ahead) == 2'd1) ? m1 : (2'(rptr + ahead) == 2'd2) ? m2 : m3) == tdata)))",
+  "wrong_helper": "(occ == {1'b0, 3'(wptr - rptr)}) && (3'(wptr - rptr) <= 3'd4) && (!tracking || (ahead == 3'd0))",
+  "escape": {
+    "init": {
+      "tracking": 1,
+      "ahead": 0,
+      "occ": 0,
+      "u_wr.wptr": 0,
+      "u_rd.rptr": 0,
+      "tdata": 5
+    },
+    "hold": {
+      "push": 0,
+      "pop": 0
+    },
+    "steps": 4
+  }
+}

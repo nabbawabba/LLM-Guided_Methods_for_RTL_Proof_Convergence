@@ -1,0 +1,74 @@
+{
+  "top": "credit_top",
+  "params": {
+    "DEPTH": 4,
+    "LAT": 2
+  },
+  "reset": "rst",
+  "bmc_depth": 14,
+  "k_max": 10,
+  "probes": {
+    "credits": [
+      "u_src.credits",
+      3
+    ],
+    "count": [
+      "u_fifo.count",
+      3
+    ],
+    "pipe": [
+      "u_ret.pipe",
+      2
+    ],
+    "rptr": [
+      "u_fifo.rptr",
+      2
+    ],
+    "seq": [
+      "u_src.seq",
+      8
+    ],
+    "expq": [
+      "expect_q",
+      8
+    ],
+    "m0": [
+      "u_fifo.mem[0]",
+      8
+    ],
+    "m1": [
+      "u_fifo.mem[1]",
+      8
+    ],
+    "m2": [
+      "u_fifo.mem[2]",
+      8
+    ],
+    "m3": [
+      "u_fifo.mem[3]",
+      8
+    ],
+    "wptr": [
+      "u_fifo.wptr",
+      2
+    ]
+  },
+  "helper": "(32'(credits) + 32'(count) + 32'(pipe[0]) + 32'(pipe[1]) == 4) && (2'(wptr - rptr) == 2'(count)) && (8'(seq - expq) == 8'(count)) && ((3'(2'(0 - rptr)) >= count) || (m0 == 8'(expq + 8'(2'(0 - rptr))))) && ((3'(2'(1 - rptr)) >= count) || (m1 == 8'(expq + 8'(2'(1 - rptr))))) && ((3'(2'(2 - rptr)) >= count) || (m2 == 8'(expq + 8'(2'(2 - rptr))))) && ((3'(2'(3 - rptr)) >= count) || (m3 == 8'(expq + 8'(2'(3 - rptr)))))",
+  "wrong_helper": "(32'(credits) + 32'(count) + 32'(pipe[0]) + 32'(pipe[1]) == 4) && (8'(seq - expq) == 8'd0)",
+  "escape": {
+    "init": {
+      "u_src.credits": 4,
+      "u_fifo.count": 0,
+      "u_ret.pipe": 0,
+      "u_fifo.rptr": 0,
+      "u_fifo.wptr": 0,
+      "u_src.seq": 1,
+      "expect_q": 0
+    },
+    "hold": {
+      "want": 0,
+      "out_ready": 0
+    },
+    "steps": 3
+  }
+}
