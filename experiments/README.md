@@ -1,7 +1,10 @@
 # Experiments
 
 Drivers, dispatchers, readers and collected result data of the December study reported in
-[report/REPORT.md](../report/REPORT.md) (short version: [report/REPORT-SHORT.md](../report/REPORT-SHORT.md)).
+[report/REPORT.md](../report/REPORT.md) (short version: [report/REPORT-SHORT.md](../report/REPORT-SHORT.md)), and of its
+rerun with eight engine jobs in every step, reported in
+[report/all8-rerun-2026-12-07/REPORT.md](../report/all8-rerun-2026-12-07/REPORT.md). The rerun has its own index:
+[all8-rerun-2026-12-07/README.md](all8-rerun-2026-12-07/README.md); the rest of this file describes the earlier series.
 
 Setting: SERV, riscv-formal RD and PC checks for nine instructions (ADD, XORI, SRAI, JALR, SW, BGE, ANDI, SB,
 SLT), Cadence Jasper with eight engine jobs per call, 1,800 s per instruction including all learning.
@@ -11,7 +14,8 @@ Cut 1 frees the outputs of `rf_ram`; Cut 2 frees the outputs of `rf_ram_if`.
 
 ```text
 experiments/
-├── boundary-rfram-2026-12-01/stage-*/   one folder per experiment stage behind the report
+├── all8-rerun-2026-12-07/stage-*/       the rerun: protocols, tools and the records its tables are generated from
+├── boundary-rfram-2026-12-01/stage-*/   one folder per experiment stage behind the earlier report
 │   ├── tools/, tools-global/            drivers, server-side tools, readers, pins, unit tests
 │   ├── dispatch*.py                     launch orchestration for a whole stage
 │   ├── seeds/, contracts/, sets/        small inputs of no-model replays (stages X, R, AD)

@@ -1,5 +1,9 @@
 # Results
 
+The current numbers are those of the rerun with eight engine jobs in every step:
+[report/all8-rerun-2026-12-07/REPORT.md](../report/all8-rerun-2026-12-07/REPORT.md). The sections below summarise the
+earlier series, in which four steps of the global helper loop ran with two engine jobs.
+
 ## December study: `rf_ram` boundary, 1,800 s, eight engine jobs
 
 The current results are in the [report](../report/REPORT.md) ([short version](../report/REPORT-SHORT.md)). Nine SERV instructions, RD and PC each, 18 properties; 1,800 s per instruction including all learning; three independent draws. M3 learns the contract in parallel with BH's helper rounds and runs the final proof on the cut model.
