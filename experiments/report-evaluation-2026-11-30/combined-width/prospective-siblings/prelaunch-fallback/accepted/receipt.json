@@ -1,0 +1,11 @@
+{
+ "base_sha256": "c88325adb16ba553110879f7d3a24b9910101a10752cf6df758322e3db261e5c",
+ "patched_sha256": "61756589d70fbebbbd2a3ccd8963d94602126ccc0bb7689ffd0584378b8eb725",
+ "out": "report-evaluation-2026-11-30/combined-width/prospective-siblings/prelaunch-fallback/accepted/fs_cell.py",
+ "blocks": [
+  "helpers",
+  "duplicate_guard",
+  "response",
+  "finalize_audit"
+ ]
+}

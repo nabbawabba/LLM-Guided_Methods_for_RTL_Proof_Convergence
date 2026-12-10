@@ -1,0 +1,119 @@
+{
+ "bh_alone": {
+  "add": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1237.534,
+   "rd": 447.143,
+   "technically_valid": true
+  },
+  "andi": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "retry"
+   },
+   "pc": 604.934,
+   "rd": 295.715,
+   "technically_valid": true
+  },
+  "bge": {
+   "how": {},
+   "pc": null,
+   "rd": null,
+   "technically_valid": true
+  },
+  "jalr": {
+   "how": {
+    "pc": "retry"
+   },
+   "pc": 283.865,
+   "rd": null,
+   "technically_valid": true
+  },
+  "sb": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 251.538,
+   "rd": 69.073,
+   "technically_valid": true
+  },
+  "slt": {
+   "how": {
+    "pc": "cfinal-bh",
+    "rd": "p0"
+   },
+   "pc": 1782.982,
+   "rd": 66.604,
+   "technically_valid": true
+  },
+  "srai": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1775.633,
+   "rd": 593.585,
+   "technically_valid": true
+  },
+  "sw": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 484.19,
+   "rd": 69.141,
+   "technically_valid": true
+  },
+  "xori": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1556.206,
+   "rd": 507.567,
+   "technically_valid": true
+  }
+ },
+ "draw": 23,
+ "dropped": [],
+ "list": [
+  "add",
+  "xori",
+  "srai",
+  "jalr",
+  "bge",
+  "andi",
+  "slt"
+ ],
+ "pool_key": "d23-T600",
+ "pool_size": 25,
+ "reasons": {
+  "add": {
+   "pc": "1237.5 s > 600"
+  },
+  "andi": {
+   "pc": "604.9 s > 600"
+  },
+  "bge": {
+   "pc": "not proved in 1,800 s",
+   "rd": "not proved in 1,800 s"
+  },
+  "jalr": {
+   "rd": "not proved in 1,800 s"
+  },
+  "slt": {
+   "pc": "1783.0 s > 600"
+  },
+  "srai": {
+   "pc": "1775.6 s > 600"
+  },
+  "xori": {
+   "pc": "1556.2 s > 600"
+  }
+ },
+ "rule": "listed = RD or PC of the instruction not determined at case clock <= 600 in its own phase-1 cell (BH alone, Stage P bh_times with determination stamps)"
+}

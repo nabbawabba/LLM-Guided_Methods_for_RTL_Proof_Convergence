@@ -1,0 +1,437 @@
+{
+ "cell": "a8-bc-jalr-43",
+ "kind": "bc",
+ "case": "jalr",
+ "draw": 43,
+ "problems": [
+  "source_end: None porcelain_lines=None",
+  "final source {}",
+  "cell not technically valid by the Stage O / U / AI reading ({'outcome_completed': True, 'lane_released': False, 'final_status': None, 'final_refusal': None, 'final_problems': None, 'learning_engine_jobs': [8], 'final_engine_jobs': None, 'attribution_attributed': True, 'attribution_problems': [], 'pin': '3bccd14', 'wrapper': '64a8c57b', 'ri_local': 'eac5f665', 'technically_valid': False, 'draw': 43})",
+  "W2 final widths: record 8, tool --jobs None, cut call None (need 8)"
+ ],
+ "settings": {
+  "reference": "boundary-rfram-2026-12-01/stage-ai/cells/rai-bc-jalr-3",
+  "compared": {
+   "arm": {
+    "new": "BC",
+    "ref": "BC",
+    "same": true
+   },
+   "case": {
+    "new": "serv_insn_jalr",
+    "ref": "serv_insn_jalr",
+    "same": true
+   },
+   "kind": {
+    "new": "fresh_local_cell",
+    "ref": "fresh_local_cell",
+    "same": true
+   },
+   "policy.total_seconds": {
+    "new": 1800.0,
+    "ref": 1800.0,
+    "same": true
+   },
+   "policy.learning_seconds": {
+    "new": 1300.0,
+    "ref": 1300.0,
+    "same": true
+   },
+   "policy.final_max_seconds": {
+    "new": 1800,
+    "ref": 1800,
+    "same": true
+   },
+   "policy.final_min_seconds": {
+    "new": 30,
+    "ref": 30,
+    "same": true
+   },
+   "policy.reserve_seconds": {
+    "new": 25.0,
+    "ref": 25.0,
+    "same": true
+   },
+   "policy.engine_jobs_per_call": {
+    "new": 8,
+    "ref": 8,
+    "same": true
+   },
+   "policy.clock": {
+    "new": "local time.monotonic, t0 = guard first step",
+    "ref": "local time.monotonic, t0 = guard first step",
+    "same": true
+   },
+   "stage_i.boundary": {
+    "new": "rf_ram",
+    "ref": "rf_ram",
+    "same": true
+   },
+   "stage_i.final": {
+    "new": "cut",
+    "ref": "cut",
+    "same": true
+   },
+   "stage_i.cut_share": {
+    "new": null,
+    "ref": null,
+    "same": true
+   },
+   "stage_i.clock": {
+    "new": {
+     "final_cap": 1800,
+     "learn": 1300.0,
+     "reserve": 25.0,
+     "total": 1800.0
+    },
+    "ref": {
+     "final_cap": 1800,
+     "learn": 1300.0,
+     "reserve": 25.0,
+     "total": 1800.0
+    },
+    "same": true
+   },
+   "stage_i.tools": {
+    "new": {
+     "fw_attrib.py": "0fdf2a9b660d9557a6880259a73739f3e3c355f7906f3374a986964a5f3bc53f",
+     "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+     "lfi_attrib.py": "098044464487192d3e0d669741b0af39f7f172e92c6f2c4ab94d819ae3c0f73f",
+     "lfs_i.py": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+     "lfs_w8.py": "7c66b39457b7cd4a857584faaec62844fa709020518a00bc3f19e2d9cd50e228",
+     "sessiontime.py": "44175753a82f670c9ce765abef5cda9f03aa1dd783110dc3b0d69d29f0357cb7"
+    },
+    "ref": {
+     "fw_attrib.py": "0fdf2a9b660d9557a6880259a73739f3e3c355f7906f3374a986964a5f3bc53f",
+     "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+     "lfi_attrib.py": "098044464487192d3e0d669741b0af39f7f172e92c6f2c4ab94d819ae3c0f73f",
+     "lfs_i.py": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+     "lfs_w8.py": "7c66b39457b7cd4a857584faaec62844fa709020518a00bc3f19e2d9cd50e228",
+     "sessiontime.py": "44175753a82f670c9ce765abef5cda9f03aa1dd783110dc3b0d69d29f0357cb7"
+    },
+    "same": true
+   },
+   "stage_i.pin.commit": {
+    "new": "3bccd143a0154657d0510c9b77162667749428d4",
+    "ref": "3bccd143a0154657d0510c9b77162667749428d4",
+    "same": true
+   },
+   "stage_i.pin.worktree": {
+    "new": "worktrees/rfram-stagei-3bccd14",
+    "ref": "worktrees/rfram-stagei-3bccd14",
+    "same": true
+   },
+   "stage_i.pin.branch": {
+    "new": "feat/rfram-cutfinal-20261201",
+    "ref": "feat/rfram-cutfinal-20261201",
+    "same": true
+   },
+   "stage_i.wrapper_sha256": {
+    "new": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91",
+    "ref": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91",
+    "same": true
+   },
+   "stage_i.fwl_local_sha256": {
+    "new": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "ref": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "same": true
+   },
+   "fresh_width_local.arm": {
+    "new": "BC",
+    "ref": "BC",
+    "same": true
+   },
+   "fresh_width_local.case": {
+    "new": "jalr",
+    "ref": "jalr",
+    "same": true
+   },
+   "fresh_width_local.driving_property": {
+    "new": "pc",
+    "ref": "pc",
+    "same": true
+   },
+   "fresh_width_local.max_turns": {
+    "new": 2,
+    "ref": 2,
+    "same": true
+   },
+   "fresh_width_local.residual_depth": {
+    "new": null,
+    "ref": null,
+    "same": true
+   },
+   "fresh_width_local.consumer_limits": {
+    "new": "stock 60/60",
+    "ref": "stock 60/60",
+    "same": true
+   },
+   "fresh_width_local.learning_engine_jobs": {
+    "new": 8,
+    "ref": 8,
+    "same": true
+   },
+   "fresh_width_local.final_engine_jobs": {
+    "new": 8,
+    "ref": 8,
+    "same": true
+   },
+   "fresh_width_local.final_tool_sha256": {
+    "new": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "ref": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "same": true
+   },
+   "fresh_width_local.controller_sha256": {
+    "new": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "ref": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "same": true
+   },
+   "fresh_width_local.learn_seconds": {
+    "new": 650.0,
+    "ref": 650.0,
+    "same": true
+   },
+   "source.commit": {
+    "new": "3bccd14",
+    "ref": "3bccd14",
+    "same": true
+   },
+   "source.repository": {
+    "new": "<site-root>/worktrees/rfram-stagei-3bccd14",
+    "ref": "<site-root>/worktrees/rfram-stagei-3bccd14",
+    "same": true
+   },
+   "source.final_tool_sha256": {
+    "new": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "ref": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "same": true
+   },
+   "source.driver_sha256": {
+    "new": "ba53449d44bd54648c1957e8d375f8e4085620315ddad7bcc788dcda8f505b55",
+    "ref": "ba53449d44bd54648c1957e8d375f8e4085620315ddad7bcc788dcda8f505b55",
+    "same": true
+   },
+   "stage_4.ri_local_sha256": {
+    "new": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91",
+    "ref": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91",
+    "same": true
+   },
+   "stage_4.case_table_added": {
+    "new": {
+     "andi": "rd",
+     "sb": "pc",
+     "slt": "rd"
+    },
+    "ref": {
+     "andi": "rd",
+     "sb": "pc",
+     "slt": "rd"
+    },
+    "same": true
+   },
+   "launcher.arm": {
+    "new": "BC",
+    "ref": "BC",
+    "same": true
+   },
+   "launcher.boundary": {
+    "new": "rf_ram",
+    "ref": "rf_ram",
+    "same": true
+   },
+   "launcher.budget_seconds": {
+    "new": 1300.0,
+    "ref": 1300.0,
+    "same": true
+   },
+   "launcher.case": {
+    "new": "serv_insn_jalr",
+    "ref": "serv_insn_jalr",
+    "same": true
+   },
+   "launcher.commit": {
+    "new": "3bccd14",
+    "ref": "3bccd14",
+    "same": true
+   },
+   "launcher.effort": {
+    "new": "high",
+    "ref": "high",
+    "same": true
+   },
+   "launcher.model": {
+    "new": "claude-opus-5-5",
+    "ref": "claude-opus-5-5",
+    "same": true
+   },
+   "launcher.engine_jobs_per_call": {
+    "new": 8,
+    "ref": 8,
+    "same": true
+   },
+   "launcher.execution_class": {
+    "new": "development_control",
+    "ref": "development_control",
+    "same": true
+   },
+   "launcher.m1": {
+    "new": false,
+    "ref": false,
+    "same": true
+   },
+   "launcher.max_c_rounds": {
+    "new": 2,
+    "ref": 2,
+    "same": true
+   },
+   "launcher.max_candidates": {
+    "new": 3,
+    "ref": 3,
+    "same": true
+   },
+   "launcher.max_turns": {
+    "new": 2,
+    "ref": 2,
+    "same": true
+   },
+   "launcher.shapes": {
+    "new": "hold_v1+capture_v1",
+    "ref": "hold_v1+capture_v1",
+    "same": true
+   },
+   "launcher.launcher_sources": {
+    "new": {
+     "guarded_unattended.py": "f8fd866d75690fdbc621a2e0d0db30c68e81f44cb901544696b4687cbab89626",
+     "launch_cell.py": "a86821c2ec1713ce4e7e7e33e2975aac8f4b8d6a4285d24beea9fd4bcaf23193"
+    },
+    "ref": {
+     "guarded_unattended.py": "f8fd866d75690fdbc621a2e0d0db30c68e81f44cb901544696b4687cbab89626",
+     "launch_cell.py": "a86821c2ec1713ce4e7e7e33e2975aac8f4b8d6a4285d24beea9fd4bcaf23193"
+    },
+    "same": true
+   },
+   "launcher.kind": {
+    "new": "matched_serv_cell",
+    "ref": "matched_serv_cell",
+    "same": true
+   },
+   "command.start": {
+    "new": "cd <site-root>/worktrees/rfram-stagei-3bccd14 && source <site-root>/cadencerc && PYTHONPATH=.:src python3 -m civ.serv_hierarchy_native start --case serv_insn_jalr --boundary rf_ram --serv-cill-exp <site-root>/references/cill-exp --job <CELL>/job --workspace-root <site-root> --driving-property pc --engine-jobs 8",
+    "ref": "cd <site-root>/worktrees/rfram-stagei-3bccd14 && source <site-root>/cadencerc && PYTHONPATH=.:src python3 -m civ.serv_hierarchy_native start --case serv_insn_jalr --boundary rf_ram --serv-cill-exp <site-root>/references/cill-exp --job <CELL>/job --workspace-root <site-root> --driving-property pc --engine-jobs 8",
+    "same": true
+   },
+   "command.init": {
+    "new": "cd <site-root>/worktrees/rfram-stagei-3bccd14 && PYTHONPATH=.:src python3 -m civ.serv_bc_loop init --loop <CELL>/loop --job <CELL>/job --workspace-root <site-root> --enable-capture --enable-prev",
+    "ref": "cd <site-root>/worktrees/rfram-stagei-3bccd14 && PYTHONPATH=.:src python3 -m civ.serv_bc_loop init --loop <CELL>/loop --job <CELL>/job --workspace-root <site-root> --enable-capture --enable-prev",
+    "same": true
+   },
+   "command.unattended_argv": {
+    "new": [
+     "<python>",
+     "-B",
+     "<workspace>/matched-serv-2026-11-29/m1/guarded_unattended.py",
+     "--budget-seconds",
+     "1300.0",
+     "--guard-file",
+     "<RUNS>/<ID>/guard.jsonl",
+     "--",
+     "run",
+     "--case-dir",
+     "<RUNS>/<ID>/case",
+     "--host",
+     "<HOST>",
+     "--workspace",
+     "<site-root>",
+     "--repository",
+     "<site-root>/worktrees/rfram-stagei-3bccd14",
+     "--loop",
+     "<CELL>/loop",
+     "--case-id",
+     "serv_insn_jalr",
+     "--model",
+     "claude-opus-5-5",
+     "--effort",
+     "high",
+     "--claude",
+     "claude",
+     "--model-timeout",
+     "300",
+     "--ssh-timeout",
+     "3600",
+     "--max-turns",
+     "2",
+     "--execution-class",
+     "development_control",
+     "--arm",
+     "BC"
+    ],
+    "ref": [
+     "<python>",
+     "-B",
+     "<workspace>/matched-serv-2026-11-29/m1/guarded_unattended.py",
+     "--budget-seconds",
+     "1300.0",
+     "--guard-file",
+     "<RUNS>/<ID>/guard.jsonl",
+     "--",
+     "run",
+     "--case-dir",
+     "<RUNS>/<ID>/case",
+     "--host",
+     "<HOST>",
+     "--workspace",
+     "<site-root>",
+     "--repository",
+     "<site-root>/worktrees/rfram-stagei-3bccd14",
+     "--loop",
+     "<CELL>/loop",
+     "--case-id",
+     "serv_insn_jalr",
+     "--model",
+     "claude-opus-5-5",
+     "--effort",
+     "high",
+     "--claude",
+     "claude",
+     "--model-timeout",
+     "300",
+     "--ssh-timeout",
+     "3600",
+     "--max-turns",
+     "2",
+     "--execution-class",
+     "development_control",
+     "--arm",
+     "BC"
+    ],
+    "same": true
+   },
+   "claude_version": {
+    "new": "2.1.308 (Claude Code)",
+    "ref": "2.1.308 (Claude Code)",
+    "same": true
+   },
+   "peer_sources_sha256": {
+    "new": 56,
+    "ref": 56,
+    "same": true
+   }
+  },
+  "differing": []
+ },
+ "credit_seconds": {
+  "rd": null,
+  "pc": null
+ },
+ "valid_reading": false,
+ "width_server": {
+  "ok": true,
+  "runs": 7,
+  "manifest_widths": {
+   "8": 7
+  },
+  "problems": [],
+  "learning_calls_in_result": 6
+ },
+ "valid": false
+}

@@ -1,0 +1,145 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T103139Z-serv_hierarchy-serv_insn_jalr-cut_final-ca2ca65e79c9": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "11"
+     ],
+     "engines_started": [
+      "11"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8-c-jalr-24-cut-1476s/cut",
+    "label": "serv_hierarchy-serv_insn_jalr-cut_final",
+    "run_id": "20261208T103139Z-serv_hierarchy-serv_insn_jalr-cut_final-ca2ca65e79c9"
+   }
+  ],
+  "learning_calls": 6,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_b517cf8c19f1"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-jalr-24-cut-1476s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2"
+   ],
+   "problems": [],
+   "run_id": "20261208T103139Z-serv_hierarchy-serv_insn_jalr-cut_final-ca2ca65e79c9",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8-m2c-jalr-24",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 170.41426992416382,
+  "F_record": 293.4864608757198,
+  "F_seen": 297.9261860847473,
+  "credit": {
+   "full_case_credited": false,
+   "pc": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 293.0478182081133,
+    "sources": {
+     "final": 312.95254977035523,
+     "learner": null,
+     "prefix": 293.0478182081133
+    },
+    "stage": "prefix_retry",
+    "t": 293.0478182081133
+   },
+   "rd": {
+    "credited": false,
+    "label": "not_proved",
+    "sources": {
+     "final": null,
+     "learner": null,
+     "prefix": null
+    }
+   }
+  },
+  "d_seconds": 8.446004152297974,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_decode_matches_rvfi_insn",
+     "certificate_sha256": "84872fde5b499b72dc5240166b961ffc96ada7fee98c64402d459a09ab3b8eae",
+     "direct_run_id": "20261208T103008Z-serv_hierarchy-serv_insn_jalr-global_h_proof_H1-233b93a8c7e1",
+     "expression": "(wrapper.uut.cpu.gen_debug.debug.rvfi_insn == 32'd0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31]))",
+     "helper_key": "f7f661f6e002d786e5ea06fc609da842bab6b70051c85d0308f18123fb98bba1",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_decode_and_regaddr_match_rvfi_insn",
+     "certificate_sha256": "422a741acc020bf411ba304a0303a4f7642f0bf1062d12b86158e6de8f26dea3",
+     "direct_run_id": "20261208T103015Z-serv_hierarchy-serv_insn_jalr-global_h_proof_H2-0906cc0b63b6",
+     "expression": "(wrapper.uut.cpu.gen_debug.debug.rvfi_insn == 32'd0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31]) && (wrapper.uut.cpu.immdec_en[0] || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[11:7])) && (wrapper.uut.cpu.immdec_en[1] || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[8:4] == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[19:15])) && (wrapper.uut.cpu.immdec_en[2] || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm24_20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[24:20])) && (wrapper.uut.cpu.immdec_en[3] || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm30_25 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:25])))",
+     "helper_key": "bd21bb6c9b79e3348b38f4c729a94280f5b8f559f6ff46007c2fd732fa2d15fc",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 293.4864608757198,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T103135Z-serv_hierarchy-serv_insn_jalr-global_fresh_final-f16e8659ee4b"
+  },
+  "notes": [
+   "credit pc prefix: recorded None, final record 293.0478182081133"
+  ]
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "cac318930dc7d45227dd443f158888fea8720b0d03d05c4a296cfd841c6a2ffc",
+  "before": "cac318930dc7d45227dd443f158888fea8720b0d03d05c4a296cfd841c6a2ffc"
+ },
+ "utc": "2026-12-08T10:57:11Z"
+}

@@ -1,0 +1,258 @@
+{
+ "cells": {
+  "add-21": {
+   "case": "add",
+   "cell": "a8-g-add-21",
+   "config": "roots/add-21/config.json",
+   "outputs": "roots/add-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/add-21"
+  },
+  "add-22": {
+   "case": "add",
+   "cell": "a8-g-add-22",
+   "config": "roots/add-22/config.json",
+   "outputs": "roots/add-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/add-22"
+  },
+  "add-23": {
+   "case": "add",
+   "cell": "a8-g-add-23",
+   "config": "roots/add-23/config.json",
+   "outputs": "roots/add-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/add-23"
+  },
+  "add-24": {
+   "case": "add",
+   "cell": "a8-g-add-24",
+   "config": "roots/add-24/config.json",
+   "outputs": "roots/add-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/add-24"
+  },
+  "andi-21": {
+   "case": "andi",
+   "cell": "a8-g-andi-21",
+   "config": "roots/andi-21/config.json",
+   "outputs": "roots/andi-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/andi-21"
+  },
+  "andi-22": {
+   "case": "andi",
+   "cell": "a8-g-andi-22",
+   "config": "roots/andi-22/config.json",
+   "outputs": "roots/andi-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/andi-22"
+  },
+  "andi-23": {
+   "case": "andi",
+   "cell": "a8-g-andi-23",
+   "config": "roots/andi-23/config.json",
+   "outputs": "roots/andi-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/andi-23"
+  },
+  "andi-24": {
+   "case": "andi",
+   "cell": "a8-g-andi-24",
+   "config": "roots/andi-24/config.json",
+   "outputs": "roots/andi-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/andi-24"
+  },
+  "bge-21": {
+   "case": "bge",
+   "cell": "a8-g-bge-21",
+   "config": "roots/bge-21/config.json",
+   "outputs": "roots/bge-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/bge-21"
+  },
+  "bge-22": {
+   "case": "bge",
+   "cell": "a8-g-bge-22",
+   "config": "roots/bge-22/config.json",
+   "outputs": "roots/bge-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/bge-22"
+  },
+  "bge-23": {
+   "case": "bge",
+   "cell": "a8-g-bge-23",
+   "config": "roots/bge-23/config.json",
+   "outputs": "roots/bge-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/bge-23"
+  },
+  "bge-24": {
+   "case": "bge",
+   "cell": "a8-g-bge-24",
+   "config": "roots/bge-24/config.json",
+   "outputs": "roots/bge-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/bge-24"
+  },
+  "jalr-21": {
+   "case": "jalr",
+   "cell": "a8-g-jalr-21",
+   "config": "roots/jalr-21/config.json",
+   "outputs": "roots/jalr-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/jalr-21"
+  },
+  "jalr-22": {
+   "case": "jalr",
+   "cell": "a8-g-jalr-22",
+   "config": "roots/jalr-22/config.json",
+   "outputs": "roots/jalr-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/jalr-22"
+  },
+  "jalr-23": {
+   "case": "jalr",
+   "cell": "a8-g-jalr-23",
+   "config": "roots/jalr-23/config.json",
+   "outputs": "roots/jalr-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/jalr-23"
+  },
+  "jalr-24": {
+   "case": "jalr",
+   "cell": "a8-g-jalr-24",
+   "config": "roots/jalr-24/config.json",
+   "outputs": "roots/jalr-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/jalr-24"
+  },
+  "sb-21": {
+   "case": "sb",
+   "cell": "a8-g-sb-21",
+   "config": "roots/sb-21/config.json",
+   "outputs": "roots/sb-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sb-21"
+  },
+  "sb-22": {
+   "case": "sb",
+   "cell": "a8-g-sb-22",
+   "config": "roots/sb-22/config.json",
+   "outputs": "roots/sb-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sb-22"
+  },
+  "sb-23": {
+   "case": "sb",
+   "cell": "a8-g-sb-23",
+   "config": "roots/sb-23/config.json",
+   "outputs": "roots/sb-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sb-23"
+  },
+  "sb-24": {
+   "case": "sb",
+   "cell": "a8-g-sb-24",
+   "config": "roots/sb-24/config.json",
+   "outputs": "roots/sb-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sb-24"
+  },
+  "slt-21": {
+   "case": "slt",
+   "cell": "a8-g-slt-21",
+   "config": "roots/slt-21/config.json",
+   "outputs": "roots/slt-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-21"
+  },
+  "slt-22": {
+   "case": "slt",
+   "cell": "a8-g-slt-22",
+   "config": "roots/slt-22/config.json",
+   "outputs": "roots/slt-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-22"
+  },
+  "slt-23": {
+   "case": "slt",
+   "cell": "a8-g-slt-23",
+   "config": "roots/slt-23/config.json",
+   "outputs": "roots/slt-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-23"
+  },
+  "slt-24": {
+   "case": "slt",
+   "cell": "a8-g-slt-24",
+   "config": "roots/slt-24/config.json",
+   "outputs": "roots/slt-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-24"
+  },
+  "srai-21": {
+   "case": "srai",
+   "cell": "a8-g-srai-21",
+   "config": "roots/srai-21/config.json",
+   "outputs": "roots/srai-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/srai-21"
+  },
+  "srai-22": {
+   "case": "srai",
+   "cell": "a8-g-srai-22",
+   "config": "roots/srai-22/config.json",
+   "outputs": "roots/srai-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/srai-22"
+  },
+  "srai-23": {
+   "case": "srai",
+   "cell": "a8-g-srai-23",
+   "config": "roots/srai-23/config.json",
+   "outputs": "roots/srai-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/srai-23"
+  },
+  "srai-24": {
+   "case": "srai",
+   "cell": "a8-g-srai-24",
+   "config": "roots/srai-24/config.json",
+   "outputs": "roots/srai-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/srai-24"
+  },
+  "sw-21": {
+   "case": "sw",
+   "cell": "a8-g-sw-21",
+   "config": "roots/sw-21/config.json",
+   "outputs": "roots/sw-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sw-21"
+  },
+  "sw-22": {
+   "case": "sw",
+   "cell": "a8-g-sw-22",
+   "config": "roots/sw-22/config.json",
+   "outputs": "roots/sw-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sw-22"
+  },
+  "sw-23": {
+   "case": "sw",
+   "cell": "a8-g-sw-23",
+   "config": "roots/sw-23/config.json",
+   "outputs": "roots/sw-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sw-23"
+  },
+  "sw-24": {
+   "case": "sw",
+   "cell": "a8-g-sw-24",
+   "config": "roots/sw-24/config.json",
+   "outputs": "roots/sw-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/sw-24"
+  },
+  "xori-21": {
+   "case": "xori",
+   "cell": "a8-g-xori-21",
+   "config": "roots/xori-21/config.json",
+   "outputs": "roots/xori-21/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/xori-21"
+  },
+  "xori-22": {
+   "case": "xori",
+   "cell": "a8-g-xori-22",
+   "config": "roots/xori-22/config.json",
+   "outputs": "roots/xori-22/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/xori-22"
+  },
+  "xori-23": {
+   "case": "xori",
+   "cell": "a8-g-xori-23",
+   "config": "roots/xori-23/config.json",
+   "outputs": "roots/xori-23/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/xori-23"
+  },
+  "xori-24": {
+   "case": "xori",
+   "cell": "a8-g-xori-24",
+   "config": "roots/xori-24/config.json",
+   "outputs": "roots/xori-24/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/xori-24"
+  }
+ },
+ "label": "All-8 rerun stage 1 (RQ1): BH global cell (shared prefix for M3), nine cases, draws 21-24 (21 void: tool fault, records kept; RQ1 uses 22, 23, 24): a8-g-<case>-<d>; every Jasper call at 8 engine jobs; host chosen at launch",
+ "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md"
+}

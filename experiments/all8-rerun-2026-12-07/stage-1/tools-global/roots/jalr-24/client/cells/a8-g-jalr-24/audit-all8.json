@@ -1,0 +1,191 @@
+{
+ "audited": [
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24"
+ ],
+ "counts": {
+  "by_engine_jobs": {
+   "8": 7
+  },
+  "job_phase_runs": 0,
+  "records": 2,
+  "runs": 7,
+  "with_readback": 7
+ },
+ "dirs": {
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24": {
+   "json_files": 33,
+   "runs": 7
+  }
+ },
+ "host": "eda-2",
+ "ok": true,
+ "problems": [],
+ "records": [
+  {
+   "consumer_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/flow.json",
+   "h_proof_jobs": 8
+  },
+  {
+   "engine_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/job/job.json"
+  }
+ ],
+ "runs": [
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_p0",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T102640Z-serv_hierarchy-serv_insn_jalr-global_p0-b9f9c94d79fb",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/p0/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "4"
+    ],
+    "max_engine_jobs": [
+     "Hp"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_sst",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T102748Z-serv_hierarchy-serv_insn_jalr-global_sst-a2d787d1f469",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/sst/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_gate",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T102934Z-serv_hierarchy-serv_insn_jalr-global_gate-a7c14b6294cc",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/gate/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_h_proof_H1",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T103008Z-serv_hierarchy-serv_insn_jalr-global_h_proof_H1-233b93a8c7e1",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/h-proof-h_decode_matches_rvfi_insn/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_h_proof_H2",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T103015Z-serv_hierarchy-serv_insn_jalr-global_h_proof_H2-0906cc0b63b6",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/h-proof-h_decode_and_regaddr_match_rvfi_insn/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_retry",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T103024Z-serv_hierarchy-serv_insn_jalr-global_retry-7a350a131f86",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/root/retry/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "11"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_jalr-global_fresh_final",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T103135Z-serv_hierarchy-serv_insn_jalr-global_fresh_final-f16e8659ee4b",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-24/a8-g-jalr-24/final-shared/solve/script.tcl",
+   "width_readback": "width-readback.txt"
+  }
+ ],
+ "width": 8
+}

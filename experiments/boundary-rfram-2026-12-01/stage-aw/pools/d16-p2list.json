@@ -1,0 +1,129 @@
+{
+ "bh_alone": {
+  "add": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "retry"
+   },
+   "pc": 1504.091,
+   "rd": 400.246,
+   "technically_valid": true
+  },
+  "andi": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "retry"
+   },
+   "pc": 1491.583,
+   "rd": 427.328,
+   "technically_valid": true
+  },
+  "bge": {
+   "how": {},
+   "pc": null,
+   "rd": null,
+   "technically_valid": true
+  },
+  "jalr": {
+   "how": {
+    "pc": "final-shared (determination stamp)"
+   },
+   "pc": 477.84,
+   "rd": null,
+   "technically_valid": true
+  },
+  "sb": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "p0"
+   },
+   "pc": 1240.198,
+   "rd": 67.692,
+   "technically_valid": true
+  },
+  "slt": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1556.484,
+   "rd": 539.847,
+   "technically_valid": true
+  },
+  "srai": {
+   "how": {
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": null,
+   "rd": 1075.275,
+   "technically_valid": true
+  },
+  "sw": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 436.212,
+   "rd": 68.045,
+   "technically_valid": true
+  },
+  "xori": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1323.547,
+   "rd": 677.525,
+   "technically_valid": true
+  }
+ },
+ "draw": 16,
+ "dropped": [
+  {
+   "helper": "bge/h_no_timer_irq",
+   "same_as": "srai/h_no_timer_irq"
+  }
+ ],
+ "list": [
+  "add",
+  "xori",
+  "srai",
+  "jalr",
+  "bge",
+  "andi",
+  "sb",
+  "slt"
+ ],
+ "pool_key": "d16-T600",
+ "pool_size": 26,
+ "reasons": {
+  "add": {
+   "pc": "1504.1 s > 600"
+  },
+  "andi": {
+   "pc": "1491.6 s > 600"
+  },
+  "bge": {
+   "pc": "not proved in 1,800 s",
+   "rd": "not proved in 1,800 s"
+  },
+  "jalr": {
+   "rd": "not proved in 1,800 s"
+  },
+  "sb": {
+   "pc": "1240.2 s > 600"
+  },
+  "slt": {
+   "pc": "1556.5 s > 600"
+  },
+  "srai": {
+   "pc": "not proved in 1,800 s",
+   "rd": "1075.3 s > 600"
+  },
+  "xori": {
+   "pc": "1323.5 s > 600",
+   "rd": "677.5 s > 600"
+  }
+ },
+ "rule": "listed = RD or PC of the instruction not determined at case clock <= 600 in its own phase-1 cell (BH alone, Stage P bh_times with determination stamps)"
+}

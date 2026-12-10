@@ -1,0 +1,146 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T080809Z-serv_hierarchy-serv_insn_xori-cut_final-7748aa4bba52": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "12"
+     ],
+     "engines_started": [
+      "11"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8-c-xori-22-cut-1452s/cut",
+    "label": "serv_hierarchy-serv_insn_xori-cut_final",
+    "run_id": "20261208T080809Z-serv_hierarchy-serv_insn_xori-cut_final-7748aa4bba52"
+   }
+  ],
+  "learning_calls": 5,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_392eef5aa1ba",
+    "civ_hc_c2_1fff7cbe43d5"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-xori-22-cut-1452s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2"
+   ],
+   "problems": [],
+   "run_id": "20261208T080809Z-serv_hierarchy-serv_insn_xori-cut_final-7748aa4bba52",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8-m2c-xori-22",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 227.00593996047974,
+  "F_record": 318.35180708765984,
+  "F_seen": 322.0749409198761,
+  "credit": {
+   "full_case_credited": false,
+   "pc": {
+    "credited": false,
+    "label": "not_proved",
+    "sources": {
+     "final": null,
+     "learner": null,
+     "prefix": null
+    }
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 317.9227836262435,
+    "sources": {
+     "final": null,
+     "learner": null,
+     "prefix": 317.9227836262435
+    },
+    "stage": "prefix_retry",
+    "t": 317.9227836262435
+   }
+  },
+  "d_seconds": 6.712911367416382,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_decode_matches_rvfi_insn",
+     "certificate_sha256": "f73d2650188f43f064240792777b29d9dbdb85678e97966001246f1012f49314",
+     "direct_run_id": "20261208T080640Z-serv_hierarchy-serv_insn_xori-global_h_proof_H1-b973e76acd0e",
+     "expression": "wrapper.uut.cpu.rvfi_insn == 0 || (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.rvfi_insn[6:2] && wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.rvfi_insn[14:12] && wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.rvfi_insn[30] && wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.rvfi_insn[20] && wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.rvfi_insn[21] && wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.rvfi_insn[22] && wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.rvfi_insn[26] && wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.rvfi_insn[31] && (wrapper.uut.cpu.immdec_en[0] || wrapper.uut.cpu.immdec.o_rd_addr == wrapper.uut.cpu.rvfi_insn[11:7]) && (wrapper.uut.cpu.immdec_en[1] || wrapper.uut.cpu.immdec.o_rs1_addr == wrapper.uut.cpu.rvfi_insn[19:15]) && (wrapper.uut.cpu.immdec_en[2] || wrapper.uut.cpu.immdec.o_rs2_addr == wrapper.uut.cpu.rvfi_insn[24:20]))",
+     "helper_key": "2e669c1687c084b38b4c399c1efc560d2156b9daf733587659bda476f38e2f84",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_retire_flags_after_cnt_wrap",
+     "certificate_sha256": "a12526c5e0507f69c6b271331cdc45fe2c60b34ee057c42c0b8afb5e2c4e738e",
+     "direct_run_id": "20261208T080648Z-serv_hierarchy-serv_insn_xori-global_h_proof_H2-a6e9dbadbaa7",
+     "expression": "(!wrapper.uut.cpu.gen_debug.debug.update_rd && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid) || wrapper.uut.cpu.state.o_cnt == 0",
+     "helper_key": "f20e933687d027f02055ecd77442846a03ce80a410aaa1a551ae7542ed3a6221",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 318.35180708765984,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T080806Z-serv_hierarchy-serv_insn_xori-global_fresh_final-9199ca80322a"
+  },
+  "notes": [
+   "credit rd prefix: recorded None, final record 317.9227836262435"
+  ]
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "686a101ba46643359508ec1c92ffa5f2dbb9294ac7e1181c0b054242e35a381d",
+  "before": "686a101ba46643359508ec1c92ffa5f2dbb9294ac7e1181c0b054242e35a381d"
+ },
+ "utc": "2026-12-08T09:04:50Z"
+}

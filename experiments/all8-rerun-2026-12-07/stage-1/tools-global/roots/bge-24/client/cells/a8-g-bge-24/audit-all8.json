@@ -1,0 +1,262 @@
+{
+ "audited": [
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24"
+ ],
+ "counts": {
+  "by_engine_jobs": {
+   "8": 10
+  },
+  "job_phase_runs": 0,
+  "records": 3,
+  "runs": 10,
+  "with_readback": 10
+ },
+ "dirs": {
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24": {
+   "json_files": 52,
+   "runs": 10
+  }
+ },
+ "host": "eda-2",
+ "ok": true,
+ "problems": [],
+ "records": [
+  {
+   "consumer_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/flow.json",
+   "h_proof_jobs": 8
+  },
+  {
+   "engine_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/job/job.json"
+  },
+  {
+   "consumer_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/child/flow.json",
+   "h_proof_jobs": 8
+  }
+ ],
+ "runs": [
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_p0",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100947Z-serv_hierarchy-serv_insn_bge-global_p0-ce13fb10660b",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/p0/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "4"
+    ],
+    "max_engine_jobs": [
+     "Hp"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_sst",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101055Z-serv_hierarchy-serv_insn_bge-global_sst-25cfd294de69",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/sst/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_gate",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101407Z-serv_hierarchy-serv_insn_bge-global_gate-4812b669a1d5",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/gate/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_h_proof_H1",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101439Z-serv_hierarchy-serv_insn_bge-global_h_proof_H1-865d0abe14d9",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/h-proof-h_decode_matches_rvfi_insn/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_retry",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101447Z-serv_hierarchy-serv_insn_bge-global_retry-7a6349899e0a",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/root/retry/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "4"
+    ],
+    "max_engine_jobs": [
+     "Hp"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_sst",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101556Z-serv_hierarchy-serv_insn_bge-global_sst-41368c24ba26",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/child/sst/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_gate",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101717Z-serv_hierarchy-serv_insn_bge-global_gate-5612425cfd05",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/child/gate/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_h_proof_H1",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101752Z-serv_hierarchy-serv_insn_bge-global_h_proof_H1-20e9a23128d2",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/child/h-proof-h_no_spurious_timer_irq/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_h_proof_H2",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101800Z-serv_hierarchy-serv_insn_bge-global_h_proof_H2-8c5cabeec526",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/child/h-proof-h_fetch_wait_quiescent/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "12"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_bge-global_fresh_final",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T101814Z-serv_hierarchy-serv_insn_bge-global_fresh_final-60ab2ca0b1da",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-24/a8-g-bge-24/final-shared/solve/script.tcl",
+   "width_readback": "width-readback.txt"
+  }
+ ],
+ "width": 8
+}

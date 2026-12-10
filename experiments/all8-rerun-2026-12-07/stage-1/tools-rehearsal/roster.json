@@ -1,0 +1,69 @@
+{
+ "cells": {
+  "add-91": {
+   "case": "add",
+   "cell": "a8-g-add-91",
+   "config": "roots/add-91/config.json",
+   "outputs": "roots/add-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/add-91"
+  },
+  "andi-91": {
+   "case": "andi",
+   "cell": "a8-g-andi-91",
+   "config": "roots/andi-91/config.json",
+   "outputs": "roots/andi-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/andi-91"
+  },
+  "bge-91": {
+   "case": "bge",
+   "cell": "a8-g-bge-91",
+   "config": "roots/bge-91/config.json",
+   "outputs": "roots/bge-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/bge-91"
+  },
+  "jalr-91": {
+   "case": "jalr",
+   "cell": "a8-g-jalr-91",
+   "config": "roots/jalr-91/config.json",
+   "outputs": "roots/jalr-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/jalr-91"
+  },
+  "sb-91": {
+   "case": "sb",
+   "cell": "a8-g-sb-91",
+   "config": "roots/sb-91/config.json",
+   "outputs": "roots/sb-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/sb-91"
+  },
+  "slt-91": {
+   "case": "slt",
+   "cell": "a8-g-slt-91",
+   "config": "roots/slt-91/config.json",
+   "outputs": "roots/slt-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/slt-91"
+  },
+  "srai-91": {
+   "case": "srai",
+   "cell": "a8-g-srai-91",
+   "config": "roots/srai-91/config.json",
+   "outputs": "roots/srai-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/srai-91"
+  },
+  "sw-91": {
+   "case": "sw",
+   "cell": "a8-g-sw-91",
+   "config": "roots/sw-91/config.json",
+   "outputs": "roots/sw-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/sw-91"
+  },
+  "xori-91": {
+   "case": "xori",
+   "cell": "a8-g-xori-91",
+   "config": "roots/xori-91/config.json",
+   "outputs": "roots/xori-91/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/xori-91"
+  }
+ },
+ "label": "All-8 stage 1 no-model cell rehearsal (a8_gr.py)",
+ "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md"
+}

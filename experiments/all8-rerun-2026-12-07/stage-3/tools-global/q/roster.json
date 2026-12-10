@@ -1,0 +1,83 @@
+{
+ "cells": {
+  "add-31": {
+   "case": "add",
+   "cell": "a8q-g-add-31",
+   "config": "roots/add-31/config.json",
+   "outputs": "roots/add-31/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/add-31"
+  },
+  "add-32": {
+   "case": "add",
+   "cell": "a8q-g-add-32",
+   "config": "roots/add-32/config.json",
+   "outputs": "roots/add-32/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/add-32"
+  },
+  "bge-31": {
+   "case": "bge",
+   "cell": "a8q-g-bge-31",
+   "config": "roots/bge-31/config.json",
+   "outputs": "roots/bge-31/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/bge-31"
+  },
+  "bge-32": {
+   "case": "bge",
+   "cell": "a8q-g-bge-32",
+   "config": "roots/bge-32/config.json",
+   "outputs": "roots/bge-32/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/bge-32"
+  },
+  "bge-33": {
+   "case": "bge",
+   "cell": "a8q-g-bge-33",
+   "config": "roots/bge-33/config.json",
+   "outputs": "roots/bge-33/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/bge-33"
+  },
+  "bge-34": {
+   "case": "bge",
+   "cell": "a8q-g-bge-34",
+   "config": "roots/bge-34/config.json",
+   "outputs": "roots/bge-34/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/bge-34"
+  },
+  "bge-35": {
+   "case": "bge",
+   "cell": "a8q-g-bge-35",
+   "config": "roots/bge-35/config.json",
+   "outputs": "roots/bge-35/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/bge-35"
+  },
+  "sw-31": {
+   "case": "sw",
+   "cell": "a8q-g-sw-31",
+   "config": "roots/sw-31/config.json",
+   "outputs": "roots/sw-31/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/sw-31"
+  },
+  "sw-32": {
+   "case": "sw",
+   "cell": "a8q-g-sw-32",
+   "config": "roots/sw-32/config.json",
+   "outputs": "roots/sw-32/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/sw-32"
+  },
+  "xori-31": {
+   "case": "xori",
+   "cell": "a8q-g-xori-31",
+   "config": "roots/xori-31/config.json",
+   "outputs": "roots/xori-31/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/xori-31"
+  },
+  "xori-32": {
+   "case": "xori",
+   "cell": "a8q-g-xori-32",
+   "config": "roots/xori-32/config.json",
+   "outputs": "roots/xori-32/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/xori-32"
+  }
+ },
+ "label": "stage-3 cap-4 global cells a8q-g-<case>-<d> (all-8)",
+ "protocol": "all8-rerun-2026-12-07/stage-3/PROTOCOL.md"
+}

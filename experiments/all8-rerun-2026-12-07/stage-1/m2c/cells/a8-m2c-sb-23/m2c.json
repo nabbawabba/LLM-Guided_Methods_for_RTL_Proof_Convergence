@@ -1,0 +1,631 @@
+{
+ "alignment": {
+  "C": 90.43214702606201,
+  "F_seen": 255.7187478542328,
+  "bound_by": "F",
+  "d_seconds": 8.660661458969116,
+  "global_t0_epoch": 1796724199.0,
+  "global_t0_resolution": "whole seconds, truncated (offsets overstated by < 1 s)",
+  "limit": 1518,
+  "max_F_C": 255.7187478542328,
+  "offset": 256.14048409461975,
+  "ok": true,
+  "problems": [],
+  "wait_after_max_F_C": 0.4217362403869629
+ },
+ "bh_host": "eda-2",
+ "case": "sb",
+ "cell": "a8-m2c-sb-23",
+ "created_utc": "2026-12-08T10:03:20Z",
+ "credit": {
+  "full_case_credited": true,
+  "pc": {
+   "clock": "case clock (global t0)",
+   "credited": true,
+   "offset_seconds": 267.18598097610476,
+   "seconds_from_tool_start": 10.213,
+   "sources": {
+    "final": 267.18598097610476,
+    "learner": null,
+    "prefix": null
+   },
+   "stage": "final_cut",
+   "t": 267.18598097610476,
+   "time_source": "on_determined"
+  },
+  "rd": {
+   "clock": "case clock (global t0)",
+   "credited": true,
+   "learner_offset": 69.91285979188979,
+   "offset_seconds": 78.5735212508589,
+   "sources": {
+    "final": 264.93898097610474,
+    "learner": 78.5735212508589,
+    "prefix": null
+   },
+   "stage": "learner_learning",
+   "t": 78.5735212508589
+  }
+ },
+ "draw": 23,
+ "execution_class": "fresh_cell",
+ "final": {
+  "command": "cd <site-root>/worktrees/rfram-stagem-1b2a138 && source <site-root>/cadencerc >/dev/null 2>&1 && PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=.:src python3 -B <site-root>/artifacts/all8-rerun-20261207/stage-1/con/tools/lfs_l.py run <site-root> a8-c-sb-23 --seconds 1518 --final cut --jobs 8 --cell-area artifacts/all8-rerun-20261207/stage-1/con/cells --out-area artifacts/all8-rerun-20261207/stage-1/con/finals-m2c --worktree worktrees/rfram-stagem-1b2a138 --commit 1b2a138 --imports-spec <site-root>/artifacts/all8-rerun-20261207/stage-1/con/imports/a8-m2c-sb-23.json --offset 256.14048409461975",
+  "dispatch": 256.97298097610474,
+  "dispatch_utc": "2026-12-08T10:07:35Z",
+  "end_case_clock": 271.07038497924805,
+  "end_utc": "2026-12-08T10:07:50Z",
+  "imports_spec": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/imports/a8-m2c-sb-23.json",
+  "label": "final_completed",
+  "launched": true,
+  "limit": 1518,
+  "offset": 256.14048409461975,
+  "out_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-sb-23-cut-1518s",
+  "report": {
+   "adapter": "stage-i local final",
+   "cell": "a8-c-sb-23",
+   "cut_share": null,
+   "final": "cut",
+   "immutability": {
+    "after": {
+     "files": 35,
+     "sha256": "1c41cf8488113100dd41a80529698290df3b848aa8eafaec9b0590b0b53179c0"
+    },
+    "before": {
+     "files": 35,
+     "sha256": "1c41cf8488113100dd41a80529698290df3b848aa8eafaec9b0590b0b53179c0"
+    },
+    "unchanged": true
+   },
+   "imports": {
+    "offset_seconds": 256.14048409461975,
+    "offset_seconds_in_spec": 256.14048409461975,
+    "spec": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/imports/a8-m2c-sb-23.json",
+    "verified": {
+     "global_cell": "a8-g-sb-23",
+     "imported": [
+      {
+       "assume": "civ_ih_1",
+       "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 0)",
+       "proof": {
+        "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+        "candidate_id": "h_valid_cnt_wrapped",
+        "certificate_assume": "civ_gh_cert_1",
+        "direct_engine_jobs": 8,
+        "direct_property": "civ_gh_1",
+        "direct_run_id": "20261208T100625Z-serv_hierarchy-serv_insn_sb-global_h_proof_H1-8f59058ac8eb",
+        "direct_script_sha256": "fff3f54ff4afffc7e4cf37d64c0b5e82d2e74f4596b1197184d802b88535413e",
+        "engine": "Hp",
+        "engine_local_seconds": "0.017637968063354492",
+        "helper_key": "5781d35d483ba6209b487922abda86044094a4a34c39c159f5fca7726ea2741d",
+        "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+        "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+       }
+      },
+      {
+       "assume": "civ_ih_2",
+       "expression": "(!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.ctrl_pc_en)) && (wrapper.uut.cpu.i_rst || wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))",
+       "proof": {
+        "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+        "candidate_id": "h_valid_idle_pc_sync",
+        "certificate_assume": "civ_gh_cert_2",
+        "direct_engine_jobs": 8,
+        "direct_property": "civ_gh_2",
+        "direct_run_id": "20261208T100633Z-serv_hierarchy-serv_insn_sb-global_h_proof_H2-0b4ebd41362e",
+        "direct_script_sha256": "9c82526a1de35ec75415cfa9d83797327fcb4bcfe02a68a1687b0a1c2fb1a548",
+        "engine": "AM",
+        "engine_local_seconds": "14.517146110534668",
+        "helper_key": "6d8ac44b98ec47772d4e6e7945dff4657ca2143d152ad2650258f0041dbb1b18",
+        "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+        "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+       }
+      }
+     ],
+     "not_imported": [],
+     "offset_seconds": 256.14048409461975,
+     "refused": [],
+     "shared_final_run_id": null,
+     "source": {
+      "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+      "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+      "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+     }
+    }
+   },
+   "jobs": 8,
+   "launched": true,
+   "mapping": {
+    "basis": {
+     "contracts": "frozen load_certified (gate-bound provider re-derivation) + transfer_check over the last consumer's connected module/parameter/clock readbacks",
+     "local_helpers": "frozen load_local re-derivation (proved_local in a valid-cut consumer) with every contract it used included here; connected traces are consumer traces"
+    },
+    "boundary": "rf_ram",
+    "case_id": "serv_insn_sb",
+    "contracts": [],
+    "excluded": [],
+    "guard": {
+     "allowed": {
+      "rvfi_macros.vh": [
+       "`define RISCV_FORMAL_VALIDADDR(addr) 1"
+      ]
+     },
+     "definitions": {
+      "rvfi_macros.vh": [
+       "`define RISCV_FORMAL_VALIDADDR(addr) 1"
+      ]
+     },
+     "effective_guard": "`rvformal_addr_valid(a)` reduces to 1",
+     "file": "rvfi_macros.vh",
+     "scanned_sources": [
+      "defines.sv",
+      "design.sv",
+      "insn_sb.v",
+      "rvfi_insn_check.sv",
+      "rvfi_macros.vh",
+      "serv_alu.v",
+      "serv_bufreg.v",
+      "serv_bufreg2.v",
+      "serv_csr.v",
+      "serv_ctrl.v",
+      "serv_debug.v",
+      "serv_decode.v",
+      "serv_immdec.v",
+      "serv_mem_if.v",
+      "serv_rf_if.v",
+      "serv_rf_ram.v",
+      "serv_rf_ram_if.v",
+      "serv_rf_top.v",
+      "serv_state.v",
+      "serv_top.v",
+      "tb.sv",
+      "wrapper.sv"
+     ],
+     "sha256": "e8c3933048eb64a0beef15f7541a451ae6b0ea9e51daf0ef7f7f2e81eca46d68"
+    },
+    "instance": "wrapper.uut.rf_ram",
+    "jasper_version": "2024.12p002 64 bits",
+    "job": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-sb-23/job",
+    "last_consumer": {
+     "imports": [],
+     "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-sb-23/job/phases/consumer-6a8f89354bc3",
+     "run_id": "20261208T100328Z-serv_hierarchy-serv_insn_sb-consumer-d04237076b30",
+     "targets": {
+      "pc": "pending",
+      "rd": "proved"
+     }
+    },
+    "local_helpers": [],
+    "port_map": {
+     "i_clk": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_clk",
+       "wrapper.uut.clk",
+       "wrapper.clock",
+       "clock"
+      ],
+      "path": "wrapper.uut.rf_ram.i_clk",
+      "width": 1
+     },
+     "i_raddr": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_raddr",
+       "wrapper.uut.raddr",
+       "wrapper.uut.rf_ram_if.o_raddr"
+      ],
+      "path": "wrapper.uut.rf_ram.i_raddr",
+      "width": 10
+     },
+     "i_ren": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_ren",
+       "wrapper.uut.ren",
+       "wrapper.uut.rf_ram_if.o_ren",
+       "wrapper.uut.rf_ram_if.rgate"
+      ],
+      "path": "wrapper.uut.rf_ram.i_ren",
+      "width": 1
+     },
+     "i_waddr": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_waddr",
+       "wrapper.uut.waddr",
+       "wrapper.uut.rf_ram_if.o_waddr"
+      ],
+      "path": "wrapper.uut.rf_ram.i_waddr",
+      "width": 10
+     },
+     "i_wdata": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_wdata",
+       "wrapper.uut.wdata",
+       "wrapper.uut.rf_ram_if.o_wdata"
+      ],
+      "path": "wrapper.uut.rf_ram.i_wdata",
+      "width": 2
+     },
+     "i_wen": {
+      "direction": "input",
+      "equiv": [
+       "wrapper.uut.rf_ram.i_wen",
+       "wrapper.uut.wen",
+       "wrapper.uut.rf_ram_if.o_wen"
+      ],
+      "path": "wrapper.uut.rf_ram.i_wen",
+      "width": 1
+     },
+     "o_rdata": {
+      "direction": "output",
+      "equiv": [
+       "wrapper.uut.rf_ram.o_rdata"
+      ],
+      "path": "wrapper.uut.rf_ram.o_rdata",
+      "width": 2
+     }
+    },
+    "transfer": null
+   },
+   "mode": "run",
+   "original_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-sb-23",
+   "out": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-sb-23-cut-1518s",
+   "parts": {
+    "cut": {
+     "assumed": {
+      "contracts": [],
+      "imported_helpers": [
+       "civ_ih_1",
+       "civ_ih_2"
+      ],
+      "local_helpers": []
+     },
+     "call": {
+      "clean": true,
+      "elapsed_seconds_including_queue": 13.221955140121281,
+      "engine_jobs": 8,
+      "label": "serv_hierarchy-serv_insn_sb-cut_final",
+      "outcome": "completed",
+      "prove_limits_seconds": {
+       "consumer": 1518
+      },
+      "purpose": "cut_final_original_targets",
+      "queue_seconds": 0.01277573499828577,
+      "returncode": 0,
+      "run_dir": "<site-root>/artifacts/runs/20261208T100736Z-serv_hierarchy-serv_insn_sb-cut_final-35b96734cc05",
+      "run_id": "20261208T100736Z-serv_hierarchy-serv_insn_sb-cut_final-35b96734cc05",
+      "script_sha256": "e686c25b83f014f6af5a946d4b616c0024856d97bedfd61a327bb773e276bd58",
+      "watchdog_seconds": 1638
+     },
+     "evidence": {
+      "budget": {
+       "engine_jobs": 8,
+       "limits": {
+        "consumer": 1518
+       },
+       "watchdog_seconds": 1638
+      },
+      "cut_valid": true,
+      "imported_helpers": [
+       {
+        "assume": "civ_ih_1",
+        "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 0)",
+        "proof": {
+         "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+         "candidate_id": "h_valid_cnt_wrapped",
+         "certificate_assume": "civ_gh_cert_1",
+         "direct_engine_jobs": 8,
+         "direct_property": "civ_gh_1",
+         "direct_run_id": "20261208T100625Z-serv_hierarchy-serv_insn_sb-global_h_proof_H1-8f59058ac8eb",
+         "direct_script_sha256": "fff3f54ff4afffc7e4cf37d64c0b5e82d2e74f4596b1197184d802b88535413e",
+         "engine": "Hp",
+         "engine_local_seconds": "0.017637968063354492",
+         "helper_key": "5781d35d483ba6209b487922abda86044094a4a34c39c159f5fca7726ea2741d",
+         "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+         "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+        }
+       },
+       {
+        "assume": "civ_ih_2",
+        "expression": "(!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.ctrl_pc_en)) && (wrapper.uut.cpu.i_rst || wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))",
+        "proof": {
+         "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+         "candidate_id": "h_valid_idle_pc_sync",
+         "certificate_assume": "civ_gh_cert_2",
+         "direct_engine_jobs": 8,
+         "direct_property": "civ_gh_2",
+         "direct_run_id": "20261208T100633Z-serv_hierarchy-serv_insn_sb-global_h_proof_H2-0b4ebd41362e",
+         "direct_script_sha256": "9c82526a1de35ec75415cfa9d83797327fcb4bcfe02a68a1687b0a1c2fb1a548",
+         "engine": "AM",
+         "engine_local_seconds": "14.517146110534668",
+         "helper_key": "6d8ac44b98ec47772d4e6e7945dff4657ca2143d152ad2650258f0041dbb1b18",
+         "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+         "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+        }
+       }
+      ],
+      "problems": [],
+      "run_clean": true,
+      "stamps": {
+       "prove_end_epoch_ms": 1796724467898,
+       "prove_start_epoch_ms": 1796724461886,
+       "targets": {
+        "pc": {
+         "determined_epoch_ms": 1796724466684,
+         "determined_seconds_from_prove_start": 4.798,
+         "determined_time_source": "on_determined",
+         "engine": "Hp",
+         "engine_local_seconds": "4.44323992729187",
+         "on_determined": {
+          "arguments": "determined <embedded>::testbench.checker_inst.o_pc_wdata_match 2",
+          "engine": "Hp",
+          "epoch_ms": "1796724466684",
+          "event": "cf_determined",
+          "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+          "status": "proven",
+          "time": "4.44323992729187",
+          "trace_length": "0",
+          "validity_status": "proven"
+         },
+         "verdict": "proved"
+        },
+        "rd": {
+         "determined_epoch_ms": 1796724464437,
+         "determined_seconds_from_prove_start": 2.551,
+         "determined_time_source": "on_determined",
+         "engine": "Mpcustom2",
+         "engine_local_seconds": "1.9266722202301025",
+         "on_determined": {
+          "arguments": "determined <embedded>::testbench.checker_inst.o_rd_wdata_match 2",
+          "engine": "Mpcustom2",
+          "epoch_ms": "1796724464437",
+          "event": "cf_determined",
+          "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+          "status": "proven",
+          "time": "1.9266722202301025",
+          "trace_length": "0",
+          "validity_status": "proven"
+         },
+         "verdict": "proved"
+        }
+       }
+      },
+      "transfer": null,
+      "usable": true
+     },
+     "seconds": 1518,
+     "targets": {
+      "pc": {
+       "credited_kind": "proved_on_cut_under_certified_assumptions",
+       "determined_seconds_from_prove_start": 4.798,
+       "determined_time_source": "on_determined",
+       "engine": "Hp",
+       "engine_local_seconds": "4.44323992729187",
+       "seconds_from_tool_start": 10.213,
+       "session_brackets": [
+        {
+         "console_line": 12236,
+         "engine": "Hp",
+         "engine_local_seconds": 4.44,
+         "property": "testbench.checker_inst.o_pc_wdata_match",
+         "session_lower_s": 0.28,
+         "session_upper_s": 4.46
+        }
+       ],
+       "verdict": "proved"
+      },
+      "rd": {
+       "credited_kind": "proved_on_cut_under_certified_assumptions",
+       "determined_seconds_from_prove_start": 2.551,
+       "determined_time_source": "on_determined",
+       "engine": "Mpcustom2",
+       "engine_local_seconds": "1.9266722202301025",
+       "seconds_from_tool_start": 7.966,
+       "session_brackets": [
+        {
+         "console_line": 12181,
+         "engine": "Mpcustom2",
+         "engine_local_seconds": 1.93,
+         "property": "testbench.checker_inst.o_rd_wdata_match",
+         "session_lower_s": 0.28,
+         "session_upper_s": 4.46
+        }
+       ],
+       "verdict": "proved"
+      }
+     },
+     "width": {
+      "jg_log_max": [
+       "auto"
+      ],
+      "jobs": 8,
+      "launch_jobs": [
+       "8"
+      ],
+      "manifest_jobs": 8,
+      "problems": [],
+      "readback": {
+       "end": [
+        {
+         "max_jobs": "8",
+         "max_local_jobs": "8",
+         "requested": "8"
+        }
+       ],
+       "start": [
+        {
+         "max_jobs": "8",
+         "max_local_jobs": "8",
+         "requested": "8"
+        }
+       ]
+      },
+      "use": {
+       "engine_jobs_started": [
+        "8"
+       ],
+       "engines_started": [
+        "8"
+       ]
+      }
+     }
+    }
+   },
+   "problems": [],
+   "seconds": 1518,
+   "source": {
+    "clean": true,
+    "head": "1b2a13830e6d4d4917b0760f2fc21c84bd8dbb32"
+   },
+   "source_after": {
+    "clean": true,
+    "head": "1b2a13830e6d4d4917b0760f2fc21c84bd8dbb32"
+   },
+   "status": "completed",
+   "targets": {
+    "pc": {
+     "first": {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 10.213,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     },
+     "parts": [
+      {
+       "part": "cut",
+       "proved": true,
+       "seconds_from_tool_start": 10.213,
+       "time_source": "on_determined",
+       "verdict": "proved"
+      }
+     ],
+     "proved": true
+    },
+    "rd": {
+     "first": {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 7.966,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     },
+     "parts": [
+      {
+       "part": "cut",
+       "proved": true,
+       "seconds_from_tool_start": 7.966,
+       "time_source": "on_determined",
+       "verdict": "proved"
+      }
+     ],
+     "proved": true
+    }
+   },
+   "tool_start_epoch_ms": 1796724456471,
+   "tool_wall_seconds": 13.63595307408832
+  },
+  "returncode": 0,
+  "ssh_seconds": 14.096618374809623,
+  "stderr_tail": "",
+  "timed_out": false
+ },
+ "finished_utc": "2026-12-08T10:07:50Z",
+ "global_cell": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/sb-23/client/cells/a8-g-sb-23",
+ "global_cell_id": "a8-g-sb-23",
+ "global_server_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23",
+ "host": "eda-1",
+ "imports": {
+  "not_imported": [],
+  "refused": [],
+  "source": {
+   "base_script_sha256": "9932c5faa5cf515d3609e4833e437242b0958bef937af69e2a6bb8d75877667f",
+   "request_sha256": "b7a7fa2fbdcf35bd7d58fa49113f799f71f3e3ca035100c58b2d2e382de1a050",
+   "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared"
+  },
+  "spec": {
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_valid_cnt_wrapped",
+     "certificate_sha256": "ec2ebea9ac49698bf38a2923b00aad96216e6fddbafbfa2eaef6e48311e5b063",
+     "direct_run_id": "20261208T100625Z-serv_hierarchy-serv_insn_sb-global_h_proof_H1-8f59058ac8eb",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 0)",
+     "helper_key": "5781d35d483ba6209b487922abda86044094a4a34c39c159f5fca7726ea2741d",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_valid_idle_pc_sync",
+     "certificate_sha256": "901a5c17bad69253b01cb1fc3ef046b06c245ee5a99c2c22f787874955678dfd",
+     "direct_run_id": "20261208T100633Z-serv_hierarchy-serv_insn_sb-global_h_proof_H2-0b4ebd41362e",
+     "expression": "(!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.ctrl_pc_en)) && (wrapper.uut.cpu.i_rst || wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))",
+     "helper_key": "6d8ac44b98ec47772d4e6e7945dff4657ca2143d152ad2650258f0041dbb1b18",
+     "kind": "direct_global"
+    }
+   ],
+   "global_cell": "a8-g-sb-23",
+   "global_server_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23",
+   "offset_seconds": 256.14048409461975,
+   "shared_final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-23/a8-g-sb-23/final-shared",
+   "stage_p": {
+    "C": 90.43214702606201,
+    "F_seen": 255.7187478542328,
+    "arm": "M2-con (real time)",
+    "final_dir": "final-shared",
+    "offset": 256.14048409461975
+   }
+  },
+  "verified": [
+   "civ_ih_1",
+   "civ_ih_2"
+  ]
+ },
+ "kind": "stage_p_m2con_realtime_final",
+ "learner_cell": "a8-c-sb-23",
+ "learner_cell_area": "artifacts/all8-rerun-20261207/stage-1/con/cells",
+ "learner_clock": {
+  "launcher_end_offset": 69.91285979188979,
+  "learning_end_epoch": 1796724289.432147,
+  "learning_end_utc": "2026-12-08T10:04:49.432147+00:00",
+  "learning_seconds": 81.7714856248349,
+  "ok": true,
+  "t0_epoch": 1796724207.6606615,
+  "t0_utc": "2026-12-08T10:03:27.660661Z"
+ },
+ "learner_problems": [],
+ "load": {
+  "cpus": 96,
+  "load1": 20.18,
+  "problems": []
+ },
+ "outcome": "completed",
+ "pin": {
+  "area": "artifacts/all8-rerun-20261207/stage-1/con",
+  "base": "1dd8587e9efd861a165199cfa97f0b656181d0d5",
+  "branch": "feat/rfram-cutfinal-20261201",
+  "commit": "1b2a13830e6d4d4917b0760f2fc21c84bd8dbb32",
+  "worktree": "worktrees/rfram-stagem-1b2a138"
+ },
+ "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md",
+ "same_host": false,
+ "seen": {
+  "C": 132.2945568561554,
+  "F": 255.7187478542328,
+  "final_dir": "final-shared"
+ },
+ "tools": {
+  "fw_attrib.py": "0fdf2a9b660d9557a6880259a73739f3e3c355f7906f3374a986964a5f3bc53f",
+  "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+  "lfi_attrib.py": "098044464487192d3e0d669741b0af39f7f172e92c6f2c4ab94d819ae3c0f73f",
+  "lfs_l.py": "c81990dcf93cf25dc0370fb7b5d436e3a59a3ab341d787cfe6f288c30e8be3ec",
+  "lfs_w8.py": "7c66b39457b7cd4a857584faaec62844fa709020518a00bc3f19e2d9cd50e228",
+  "rl_attrib.py": "cef1a010d0994110fa522f87ec02746511aff673a978fbbe56b30ec841252bec",
+  "rl_imports.py": "063d6fa1632f9c8b6bee65aded26ef471a04d20b14afd1a5ed59797d2be7a4b0",
+  "rl_rehearse.py": "4e465549c3045332212d4b3a9997c7f0230991431717cd05cc9a9e6588913c5e",
+  "sessiontime.py": "44175753a82f670c9ce765abef5cda9f03aa1dd783110dc3b0d69d29f0357cb7"
+ },
+ "wrapper_sha256": "695eebcc65f7a959e9bc7fff79af9835c5bf34f68e003554bb92167640520ae4"
+}

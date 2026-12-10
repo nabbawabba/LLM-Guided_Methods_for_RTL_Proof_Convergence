@@ -1,0 +1,174 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T104845Z-serv_hierarchy-serv_insn_xori-cut_final-7b74e63c2cb2": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "11"
+     ],
+     "engines_started": [
+      "11"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8-c-xori-24-cut-1307s/cut",
+    "label": "serv_hierarchy-serv_insn_xori-cut_final",
+    "run_id": "20261208T104845Z-serv_hierarchy-serv_insn_xori-cut_final-7b74e63c2cb2"
+   }
+  ],
+  "learning_calls": 5,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_28dc6700065b"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-xori-24-cut-1307s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2",
+    "civ_ih_3",
+    "civ_ih_4"
+   ],
+   "problems": [],
+   "run_id": "20261208T104845Z-serv_hierarchy-serv_insn_xori-cut_final-7b74e63c2cb2",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8-m2c-xori-24",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 208.4963879585266,
+  "F_record": 456.69414670579135,
+  "F_seen": 467.1931850910187,
+  "credit": {
+   "full_case_credited": true,
+   "pc": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 1453.5856149539948,
+    "seconds_from_tool_start": 985.086,
+    "sources": {
+     "final": 1453.5856149539948,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 1453.5856149539948,
+    "time_source": "on_determined"
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 477.04061495399475,
+    "seconds_from_tool_start": 8.541,
+    "sources": {
+     "final": 477.04061495399475,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 477.04061495399475,
+    "time_source": "on_determined"
+   }
+  },
+  "d_seconds": 5.443047761917114,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_update_rd_cnt_wrap",
+     "certificate_sha256": "a5357e3658d7849af2452fc0594083b8db02c93d8b1f9cfd0b79dc5711359128",
+     "direct_run_id": "20261208T104454Z-serv_hierarchy-serv_insn_xori-global_h_proof_H1-ce1a192f39bd",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.update_rd || (wrapper.uut.cpu.state.o_cnt == 0)",
+     "helper_key": "b1c39272d9d019049e38e5ec6ef7b70a8d99b2eb49ea20f91e306b9fc512c41d",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_decode_matches_rvfi_insn",
+     "certificate_sha256": "a27077ed8e03b98629877847cfecded0a41ac31a23d071da86e0a4f74b0dec5e",
+     "direct_run_id": "20261208T104502Z-serv_hierarchy-serv_insn_xori-global_h_proof_H2-47c570e8a945",
+     "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.o_ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31:31]) && (!wrapper.uut.cpu.decode.o_rd_op || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[11:7])))",
+     "helper_key": "6718e49a7c39c904c6f2f65901f2dd01f924799d2369c97ff38dcbff3fee7bd8",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_3",
+     "batch": "child",
+     "candidate_id": "h_fetch_excludes_execute",
+     "certificate_sha256": "7c4fe459f501bac04c3aaad75a8bf4b1329d369446971142bde436ebf3b7a832",
+     "direct_run_id": "20261208T104816Z-serv_hierarchy-serv_insn_xori-global_h_proof_H1-da7efee921ff",
+     "expression": "!wrapper.uut.cpu.o_ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.rf_ram_if.rgnt)",
+     "helper_key": "050ae4461c0727bc727d2eac68aa19656c324b33fe1ad8acbb7044e84f0ad5cd",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_4",
+     "batch": "child",
+     "candidate_id": "h_no_timer_irq",
+     "certificate_sha256": "95c791dd5eaf8430be1ad1ed09c58c914acf894f02547443618a863705caacbf",
+     "direct_run_id": "20261208T104826Z-serv_hierarchy-serv_insn_xori-global_h_proof_H2-da26fbeb1a8b",
+     "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+     "helper_key": "5e68ff1fc8e5acf7c13927519c86ba30f162260ee10d6662ca98431222779eab",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 456.69414670579135,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T104842Z-serv_hierarchy-serv_insn_xori-global_fresh_final-56c2639d8796"
+  },
+  "notes": []
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2",
+   "civ_ih_3",
+   "civ_ih_4"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "4cf894620e68d3ec5ca2bbe57e5941f88000c5acf4215c443ae941350953f0fc",
+  "before": "4cf894620e68d3ec5ca2bbe57e5941f88000c5acf4215c443ae941350953f0fc"
+ },
+ "utc": "2026-12-08T11:06:50Z"
+}

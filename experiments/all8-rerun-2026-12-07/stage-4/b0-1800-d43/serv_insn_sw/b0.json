@@ -1,0 +1,129 @@
+{
+  "case_id": "serv_insn_sw",
+  "case_wall_seconds": 1805.1416266199667,
+  "classification": {
+    "case_label": "censored_at_deadline",
+    "case_seconds_from_anchor": null,
+    "censored_at_seconds": 1800.0,
+    "engine_jobs": 8,
+    "evidence_usable": true,
+    "fairness": {
+      "console_setting": "1s * 10 ^ scan",
+      "native_time_limit_matches": true,
+      "per_property_stop_possible": false,
+      "readback_factor": "10",
+      "readback_limit": "1s",
+      "requested_limit_consistent": true,
+      "single_prove_of_both_targets": true,
+      "width_readback_matches": true
+    },
+    "problems": [],
+    "prove_result": "time_limit",
+    "proven_within_deadline": [
+      "<embedded>::testbench.checker_inst.o_rd_wdata_match"
+    ],
+    "run_clean": true,
+    "run_outcome": "completed",
+    "targets": {
+      "<embedded>::testbench.checker_inst.o_pc_wdata_match": {
+        "determined_epoch_ms": null,
+        "determined_seconds_from_anchor": null,
+        "determined_time_source": null,
+        "jasper_final": {
+          "engine": "Bm",
+          "event": "property",
+          "helper": "0",
+          "max_length": "infinite",
+          "min_length": "175",
+          "num_traces": "0",
+          "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+          "query_kind": "initialized",
+          "raw_reason": "time_limit",
+          "sst": "0",
+          "status": "undetermined",
+          "target_bound": "0",
+          "time": "1728.1282498836517",
+          "trace_id": "",
+          "trace_length": "0",
+          "validity_status": "undetermined"
+        },
+        "jasper_time_seconds": 1728.1282498836517,
+        "label": "censored_at_deadline",
+        "on_determined": null
+      },
+      "<embedded>::testbench.checker_inst.o_rd_wdata_match": {
+        "determined_epoch_ms": 1796743024033,
+        "determined_seconds_from_anchor": 35.749,
+        "determined_time_source": "on_determined",
+        "jasper_final": {
+          "engine": "N",
+          "event": "property",
+          "helper": "0",
+          "max_length": "infinite",
+          "min_length": "infinite",
+          "num_traces": "0",
+          "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+          "query_kind": "initialized",
+          "raw_reason": "time_limit",
+          "sst": "0",
+          "status": "proven",
+          "target_bound": "0",
+          "time": "10.143712997436523",
+          "trace_id": "",
+          "trace_length": "0",
+          "validity_status": "proven"
+        },
+        "jasper_time_seconds": 10.143712997436523,
+        "label": "proven",
+        "on_determined": {
+          "arguments": "determined <embedded>::testbench.checker_inst.o_rd_wdata_match 2",
+          "engine": "N",
+          "epoch_ms": "1796743024033",
+          "event": "b0_determined",
+          "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+          "status": "proven",
+          "time": "10.143712997436523",
+          "trace_length": "0",
+          "validity_status": "proven"
+        }
+      }
+    },
+    "timing": {
+      "anchor_kind": "run_start_before_prepare",
+      "anchor_to_script_start_seconds": 2.001,
+      "case_seconds": 1800.0,
+      "drain_seconds": 2.927985042333603e-05,
+      "load_seconds": 0.665,
+      "prove_wall_seconds": 1800.2,
+      "queue_seconds": 0.020072421990334988,
+      "record_and_report_seconds": 0.032,
+      "requested_prove_limit_seconds": 1797.0,
+      "runner_elapsed_seconds": 1804.7832405900117,
+      "script_end_after_deadline_seconds": 2.91,
+      "tail_reserve_seconds": 0.0
+    }
+  },
+  "deadline_overrun_seconds": 5.141626619966701,
+  "kind": "serv_b0",
+  "launch_sha256": "258bc9a293c84f0300e9c40af3725478e63300857262d886f5cab096f30462f6",
+  "launch_time_integrity_errors": [],
+  "load_average_after": [
+    28.28,
+    27.55,
+    26.67
+  ],
+  "run": {
+    "artifact_sha256": {
+      "b0-report.json": "d995421e08717b021f69eefdfd80eb0cc672decea5b9295567a701b62a3bcc71",
+      "console.log": "b7ef8cd0c258053f8044fd74e8650679749bd735e033884faaae60c5c9b892d8",
+      "events.jsonl": "1fde69fc8fc0cd5286e49beb3e8a16284d3e04d763d54d5f44b5f054a92f1a6b",
+      "manifest.json": "ee3743c28c8d1d26db93b310c66e7603a78ff230b8ca60771e0f202434b4b97a",
+      "result.json": "18600f7a5c8641a4317a1ee36f06a0807f15dc4b29f8ae8f1cff2fbe22ade2da",
+      "width-readback.txt": "a4c947b6609edb74b292a8c59ca0cd7667bcdf6abde8034a520de2b52215789f"
+    },
+    "run_dir": "<site-root>/artifacts/runs/20261208T151628Z-serv-b0-serv_insn_sw-f9640f83416d",
+    "run_id": "20261208T151628Z-serv-b0-serv_insn_sw-f9640f83416d"
+  },
+  "schema_version": 1,
+  "status": "admissible"
+}

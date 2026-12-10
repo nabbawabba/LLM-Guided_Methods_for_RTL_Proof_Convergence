@@ -1,0 +1,26 @@
+{
+ "cell": "s2c-d23-bge",
+ "checked_utc": "2026-12-08T11:57:47Z",
+ "local_only": false,
+ "notes": [],
+ "peak_jasper_sessions": 2,
+ "problems": [],
+ "server_checked": true,
+ "valid": true,
+ "width_audit": {
+  "a8_audit": {
+   "bad": null,
+   "n_runs": 11,
+   "ok": true,
+   "ran": true,
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "bad": [],
+  "flows": 3,
+  "jobs": 1,
+  "notes": [],
+  "ok": true,
+  "runs": 11
+ }
+}

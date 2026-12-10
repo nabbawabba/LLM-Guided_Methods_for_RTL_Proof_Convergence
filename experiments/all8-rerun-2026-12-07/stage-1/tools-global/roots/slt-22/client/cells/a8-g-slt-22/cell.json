@@ -1,0 +1,1087 @@
+{
+  "all8": {
+    "audit_width_binding": {
+      "prefix_sha256": "5779301606dce9085cbdc57d31d5e676bf54207ba63b593e1b64e2604ae2d3ea"
+    },
+    "checked_calls": {
+      "gate": 8,
+      "h-proof-h_decode_matches_rvfi_insn": 8,
+      "h-proof-h_pc_shift_tracks_debug_pc": 8,
+      "p0": 8,
+      "retry": 8,
+      "sst": 8
+    },
+    "commit": "b5c24768abec192d45da6302544593adfd7031ba",
+    "driving_rule": {
+      "drove": "pc",
+      "job_pin": null,
+      "p0": {
+        "pc": "pending",
+        "rd": "proved"
+      },
+      "pin": "rd",
+      "rule": "pinned target kept; if the pinned target is proved in P0 and the other is pending, the other drives (PROTOCOL.md rule decision 3)",
+      "tool_sha256": "2674426796a0ccae09971081fe7ad6a0d74ec7665d85fe659fc78e03568333a6",
+      "why": "rd proved in P0 and pc pending: pc drives (rule)"
+    },
+    "flags": {
+      "init": [
+        "--consumer-jobs",
+        "8",
+        "--h-proof-jobs",
+        "8"
+      ],
+      "start": [
+        "--engine-jobs",
+        "8"
+      ]
+    },
+    "init": {
+      "init": {
+        "consumer_jobs": 8,
+        "h_proof_jobs": 8
+      }
+    },
+    "job": {
+      "driving_property": null,
+      "engine_jobs": 8
+    },
+    "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md",
+    "server_map": {
+      "b2_final.py": "bgcl8a8v.py",
+      "longc.py": "lccw8v.py",
+      "longh.py": "lccw8v.py",
+      "pair_final.py": "bgcl8a8v.py",
+      "prem.py": "pscw8v.py"
+    },
+    "server_sha256": {
+      "a8o.py": "d2bddbc91243ef8c93d018cd69b04b296fef9d788b83f203384916bf9120b6f3",
+      "a8w.py": "46963a54ddbc8bcbdb823e4fb28d4f792d8b502cca74fe75ec3d9672884f248d",
+      "bgcl8a8u.py": "c81488a86950dbba646301cf29b514f1a96de1cb7b1f8919380ba803066e01e9",
+      "bgcl8a8v.py": "76c5dc75916f49cac17e7a94d091560b93dd64e0348404897a31c1b72b313a17",
+      "lccw8u.py": "abedcf566b99a03cbe2479b05b57bab36ff2b593e9cd063639e248ff3f1fd177",
+      "lccw8v.py": "87677032fe9c55ec5fe80e950f8db89e5818e24c23ab5a0b4dd1114a9df35bf1",
+      "pscw8u.py": "1858123875a688592e20d0a594d8bc044b6f5f42e6f11afb49ff74b0171c5fad",
+      "pscw8v.py": "e0a827919942df5c143200f8f973296e2cf1291de9759b97ec3ed7b8255b8c47",
+      "retag.py": "e0910cdd522322c9b0e95a6ef9bb98cc2ea20b1fc6a6a71c04f4952d62c47cdd"
+    },
+    "width": 8,
+    "worktree": "worktrees/all8-rerun-20261207",
+    "wrapper_sha256": "2808e2c097fd75641c33b512332d9a568003bd22e5f5e66b3daf4249a9c97303"
+  },
+  "arm": "M2",
+  "audit_failures": [],
+  "audit_ok": true,
+  "b2": {
+    "batch1": {
+      "candidates": [
+        "h_decode_matches_rvfi_insn",
+        "h_pc_shift_tracks_debug_pc"
+      ],
+      "certified": [
+        "h_decode_matches_rvfi_insn",
+        "h_pc_shift_tracks_debug_pc"
+      ],
+      "direct": {
+        "h_decode_matches_rvfi_insn": "proved_global",
+        "h_pc_shift_tracks_debug_pc": "proved_global"
+      },
+      "eligible": [
+        "h_decode_matches_rvfi_insn",
+        "h_pc_shift_tracks_debug_pc"
+      ],
+      "end_t": 362.00107758305967,
+      "outcome": "certified",
+      "pending": [],
+      "session_id": "65c3b08b-2836-4cd8-973a-96456ee1ee6b"
+    },
+    "child": null,
+    "opportunity": null,
+    "retry": {
+      "end_t": 379.5922862906009,
+      "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+      "status": "finished",
+      "targets": {
+        "pc": "proved_under_certified_h",
+        "rd": "proved_under_certified_h"
+      }
+    }
+  },
+  "boundary": "rf_ram",
+  "branches": {
+    "shared": {
+      "credited": {
+        "pc": {
+          "stage": "retry",
+          "t": 379.5922862906009
+        },
+        "rd": {
+          "stage": "p0",
+          "t": 67.08784670755267
+        }
+      },
+      "final": {
+        "audit_ok": true,
+        "audit_status": "audit_ok",
+        "certificates": [
+          {
+            "assume": "civ_gh_cert_1",
+            "candidate_id": "h_decode_matches_rvfi_insn",
+            "certificate_sha256": "9c2c8b9d39cadf2e058645dbcd9075796ccdd2105c67b1036c57d439ae6207de",
+            "direct_run_id": "20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d",
+            "expression": "wrapper.uut.cpu.i_rst || ((!wrapper.uut.cpu.cnt_en || !wrapper.uut.cpu.state.ibus_cyc) && ((wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.cnt_en && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid) || (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2] && wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12] && wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30])))",
+            "helper_key": "c112c64dce2f1adc4039533f034b1ba60a900bee5004e6899d404d7a0ef5acc4",
+            "kind": "direct_global"
+          },
+          {
+            "assume": "civ_gh_cert_2",
+            "candidate_id": "h_pc_shift_tracks_debug_pc",
+            "certificate_sha256": "c8877e12d7e799761fb3f264f087e22af956ac890903b76dba584d18c1e34ac9",
+            "direct_run_id": "20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7",
+            "expression": "wrapper.uut.cpu.i_rst || ((wrapper.uut.cpu.state.cnt_r == 4'd0 || wrapper.uut.cpu.state.cnt_r == 4'd1 || wrapper.uut.cpu.state.cnt_r == 4'd2 || wrapper.uut.cpu.state.cnt_r == 4'd4 || wrapper.uut.cpu.state.cnt_r == 4'd8) && (wrapper.uut.cpu.state.cnt_r != 4'd0 || wrapper.uut.cpu.state.o_cnt == 3'd0) && (!wrapper.uut.cpu.jump || wrapper.uut.cpu.branch_op) && !wrapper.uut.cpu.new_irq && (!wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r || wrapper.uut.cpu.branch_op || wrapper.uut.cpu.dbus_en) && (wrapper.uut.cpu.gen_debug.debug.rvfi_valid ? (!wrapper.uut.cpu.cnt_en && wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata == wrapper.uut.cpu.gen_debug.debug.pc && (wrapper.uut.cpu.branch_op || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || wrapper.uut.cpu.ctrl.o_ibus_adr == wrapper.uut.cpu.gen_debug.debug.pc + 32'd4)) : (!wrapper.uut.cpu.ctrl_pc_en ? wrapper.uut.cpu.ctrl.o_ibus_adr == wrapper.uut.cpu.gen_debug.debug.pc : ((wrapper.uut.cpu.ctrl.o_ibus_adr << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) == ((wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) && (wrapper.uut.cpu.branch_op || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || ((wrapper.uut.cpu.ctrl.o_ibus_adr >> (32'd32 - (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0)))) == ((wrapper.uut.cpu.gen_debug.debug.pc + 32'd4) & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1)) && wrapper.uut.cpu.ctrl.pc_plus_4_cy_r == ((((wrapper.uut.cpu.gen_debug.debug.pc & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1)) + (32'd4 & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1))) >> (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) & 32'd1)))))))",
+            "helper_key": "fcef0a9eba1cdb19f96aac620c4d162c64eb63fad620577ea6e90e2856a8209a",
+            "kind": "direct_global"
+          }
+        ],
+        "condition": "certified",
+        "decision_t": 380.0308312084526,
+        "dispatch_t": 380.03300787322223,
+        "end_t": 398.11987766623497,
+        "expected": [
+          "h_decode_matches_rvfi_insn",
+          "h_pc_shift_tracks_debug_pc"
+        ],
+        "extra": [],
+        "launched": true,
+        "local_limit_estimate": 1394,
+        "native": {
+          "call": {
+            "clean": true,
+            "drain_seconds": 3.042980097234249e-05,
+            "elapsed_seconds_including_queue": 14.319244217826054,
+            "engine_jobs": 8,
+            "error": null,
+            "label": "serv_hierarchy-serv_insn_slt-global_fresh_final",
+            "outcome": "completed",
+            "prove_limit_seconds": 1393,
+            "queue_seconds": 0.011081775883212686,
+            "returncode": 0,
+            "run_dir": "<site-root>/artifacts/runs/20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+            "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+            "script_sha256": "ccc1b9ec7623c7299a804a2027d0ba2931a40f16af8d5c502571f389b11af9a5",
+            "sources_changed": false,
+            "watchdog_seconds": 1513.0
+          },
+          "hostname": "eda-3.EECS.Berkeley.EDU",
+          "jasper_version": "2024.12p002 64 bits",
+          "problems": [],
+          "proof_policy": [
+            {
+              "engine_mode": "engineHp engineHt engineN engineB",
+              "prove_time_limit": "1393s",
+              "purpose": "consumer"
+            }
+          ],
+          "rosters": {
+            "asserts": 2,
+            "assumes": 7,
+            "helper_assumes": [
+              "civ_gh_cert_1",
+              "civ_gh_cert_2"
+            ]
+          },
+          "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4"
+        },
+        "prove_limit_seconds": 1393,
+        "rc": 0,
+        "refusal": null,
+        "remaining_at_decision": 1419.969161292538,
+        "server_status": "completed",
+        "status": "completed",
+        "timing": {
+          "native_call_wall_seconds": 14.3615606718231,
+          "prelaunch_validation_seconds": 1.6448282089550048,
+          "total_seconds": 16.087307574925944
+        },
+        "within_budget": true,
+        "witness_target": "pc"
+      },
+      "full_case_credited": true,
+      "observations": [
+        {
+          "completed_t": 398.11987766623497,
+          "native_time": [
+            "0.041732072830200195"
+          ],
+          "outcome": "proved_under_certified_h",
+          "rederived_native_time": [
+            "0.041732072830200195"
+          ],
+          "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+          "stage": "final-shared",
+          "target": "pc",
+          "validated": true,
+          "within_budget": true
+        },
+        {
+          "completed_t": 398.11987766623497,
+          "native_time": [
+            "7.387754201889038"
+          ],
+          "outcome": "proved_under_certified_h",
+          "rederived_native_time": [
+            "7.387754201889038"
+          ],
+          "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+          "stage": "final-shared",
+          "target": "rd",
+          "validated": true,
+          "within_budget": true
+        }
+      ],
+      "real_start_since_t0": 380.0291089601815,
+      "targets": {
+        "pc": {
+          "completed_t": 379.5922862906009,
+          "credited": true,
+          "first_defensible_t": 379.5922862906009,
+          "native_time": [
+            "0.042330026626586914"
+          ],
+          "outcome": "proved_under_certified_h",
+          "rederived_native_time": [
+            "0.042330026626586914"
+          ],
+          "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+          "stage": "retry",
+          "target": "pc",
+          "validated": true,
+          "within_budget": true
+        },
+        "rd": {
+          "completed_t": 67.08784670755267,
+          "credited": true,
+          "first_defensible_t": 67.08784670755267,
+          "native_time": [
+            "59.34195399284363"
+          ],
+          "outcome": "proved",
+          "rederived_native_time": [
+            "59.34195399284363"
+          ],
+          "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+          "stage": "p0",
+          "target": "rd",
+          "validated": true,
+          "within_budget": true
+        }
+      },
+      "virtual_end_t": 398.55558004043996,
+      "virtual_start_t": 380.02907441556454
+    }
+  },
+  "budget_seconds": 1800.0,
+  "capabilities": {
+    "boundary rf_ram": true,
+    "helper objective strengthen": true,
+    "loop init --goal-run-dir": true,
+    "loop natural outcome h_certified_by_decomposition": true,
+    "natural Q=H goal binding (helper_goal, GoalIneligible)": true,
+    "serv_global verbs": true,
+    "verify_modular": true
+  },
+  "case": "serv_insn_slt",
+  "cell": "a8-g-slt-22",
+  "combined_width": {
+    "continuation_tool": "lccw.py",
+    "final_jobs": 8,
+    "final_tool": "bgcw8.py",
+    "label": "acceptance of the two width knobs together on one from-zero clock; one draw; not a causal comparison with any other draw",
+    "other_jobs": 8,
+    "pin": "b5c24768abec192d45da6302544593adfd7031ba",
+    "screen_jobs": 8,
+    "tools_sha256": {
+      "bgcw8.py": "d1ec9ac15959fa5d8d0888e538ba8a6e6b0c62d9f2d2bdb997e9cfe693d1ab1d",
+      "fixed_retry.py": "340f776c72065267b02e12fd97efdc3c8dafdc4f7bce5952c36bf6f876421728",
+      "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+      "lccw.py": "23951a6ea66f4b79be61f8863acd496660e9ea7edc7ca948ebe5707669886af9"
+    }
+  },
+  "companion": {
+    "decisions": [
+      {
+        "at": "p0",
+        "decision": "switch rd->pc",
+        "outcomes": {
+          "pc": "pending",
+          "rd": "proved"
+        },
+        "t": 67.58103574998677,
+        "target_before": "rd"
+      },
+      {
+        "at": "retry",
+        "decision": "keep (pinned pc job: no switch)",
+        "outcomes": {
+          "pc": "proved_under_certified_h",
+          "rd": "proved_under_certified_h"
+        },
+        "t": 380.02733104117215,
+        "target_before": "pc"
+      }
+    ],
+    "lead": "rd",
+    "switch": {
+      "at": "p0",
+      "from": "rd",
+      "t": 67.58107420802116,
+      "to": "pc"
+    },
+    "switch_rule": "unpinned job (stock rd, pc); one switch rd->pc at P0 only when rd is proved and pc pending; no switch at the retry"
+  },
+  "effort": "high",
+  "elapsed_since_t0": 398.5587557069957,
+  "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+  "final": {
+    "launched": false,
+    "status": null
+  },
+  "formal": {
+    "credit": "first validated on-time proof",
+    "model_timeout": 300.0
+  },
+  "fresh_policy": {
+    "arm": "M2",
+    "budget_seconds": 1800.0,
+    "capture": true,
+    "clock": "local monotonic t0 immediately before the P0 dispatch",
+    "document": "serv-proof-pilot-2026-11-29/PROTOCOL.md step 3",
+    "engine_jobs": 2,
+    "final_max_seconds": 1800,
+    "final_reserve_seconds": 345.0,
+    "max_c_rounds": 2,
+    "max_helpers": 2,
+    "max_modular_goals": 2,
+    "modular": "frozen launch_cell.natural_modular (natural only)",
+    "server_reserve_seconds": 25.0,
+    "short_retry": "not run (the final connected solve replaces it)",
+    "sst_depth": 2,
+    "sst_depth_support": {
+      "cli_flag": true,
+      "default": 2,
+      "depths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "init_param": true
+    },
+    "tools": {
+      "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools",
+      "sha256": {
+        "a8o.py": "d2bddbc91243ef8c93d018cd69b04b296fef9d788b83f203384916bf9120b6f3",
+        "a8w.py": "46963a54ddbc8bcbdb823e4fb28d4f792d8b502cca74fe75ec3d9672884f248d",
+        "b2_final.py": "864f0e079bbe0a9a2d7efd9ef5adf3b7cc6975ed03c3184303f7d3134717738f",
+        "bgcl8.py": "93d664f6e91f8e4c2a90c1b6859d2a7a2f4f43f9f7190fa76aba04e248f4bf18",
+        "bgcl8a8u.py": "c81488a86950dbba646301cf29b514f1a96de1cb7b1f8919380ba803066e01e9",
+        "bgcl8a8v.py": "76c5dc75916f49cac17e7a94d091560b93dd64e0348404897a31c1b72b313a17",
+        "bgcl8u.py": "193a4c53866104987a4252d904a153ede321961643ae8c3e3b8f6ab9f77ed974",
+        "bgcw8.py": "d1ec9ac15959fa5d8d0888e538ba8a6e6b0c62d9f2d2bdb997e9cfe693d1ab1d",
+        "bgfc.py": "bb83df4e655182a5549a6d6fcc272a8e561d48af7ea6c60ac98fdd89c96b646c",
+        "bgpc.py": "9c2bbd54c4448529dd4e13a70a69e3432653397af964075e85be38d748df118c",
+        "cw_attrib.py": "b49f15780b0a8bf720de164cf2a42839541e7119a4ec95ff78b11d4da3727e4c",
+        "detstamp.py": "f4dd0046ad73e6c1a957a0c68e31597d8708de1bacf337462d873222a3c24a25",
+        "extend_solve.py": "acc97df59b3200d8bdbf51b85e1f94896cd878d572c03f6b1fee2520f4f6560d",
+        "final_m2.py": "c4eb1c6a4aec259dbd673f01a0a9a94438a1ae9c83b2c140741c982b2fc42240",
+        "final_solve.py": "20b14535d573747034b4ac7bb4f5959610a7fd3db69fd6bcf7a7abc40c2173a1",
+        "fixed_retry.py": "340f776c72065267b02e12fd97efdc3c8dafdc4f7bce5952c36bf6f876421728",
+        "fs_pure.py": "70ac2598af3bf6641c7980d6534a2f034a41429b1f2dac4b17a6115f75e804f6",
+        "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+        "lccw.py": "23951a6ea66f4b79be61f8863acd496660e9ea7edc7ca948ebe5707669886af9",
+        "lccw8u.py": "abedcf566b99a03cbe2479b05b57bab36ff2b593e9cd063639e248ff3f1fd177",
+        "lccw8v.py": "87677032fe9c55ec5fe80e950f8db89e5818e24c23ab5a0b4dd1114a9df35bf1",
+        "lccwu.py": "903e248912ece84fba8b8b876c98ca540556156d8d1d8b59ebc219e87ce629cd",
+        "lcgc.py": "d560e308d3df9780ea39fc84a149c364dfb3371d93e21eed972ac153ba7f97c0",
+        "lcpc.py": "edbf0ddb52f45a8a1eda4812c7ab8ff5900750e17e168ebffc09e75140205a62",
+        "longc.py": "961b2a1134f17b54242a56fa72d05fbd10fe06996b333bbfb60ca88f1c6c8810",
+        "longh.py": "51cb9e930c3d333fdc96ee26f910110bfd7101d16b76770f6dbaceebc7ede768",
+        "pair_final.py": "3a3c48207c1079dbe10953fe194416588c25291d87bbd4d59b629589dd67ed0f",
+        "portable.json": "81d36f2f48d9f6e1c604daade73890de76569902cb8375e225f236acda94d4a1",
+        "portcfg.py": "078516e81bd36b477d7c5bf35772495a9dc5e8951bc1695552b339cdf5a58f02",
+        "prem.py": "4388b111e45ddca0a66f2408aadb967801d1266e45e1fe54073b015f26900e2f",
+        "pscw.py": "db7c927d555a75f138147cc7f099cbf4071cfd7011654c92263fd28823f49b23",
+        "pscw8u.py": "1858123875a688592e20d0a594d8bc044b6f5f42e6f11afb49ff74b0171c5fad",
+        "pscw8v.py": "e0a827919942df5c143200f8f973296e2cf1291de9759b97ec3ed7b8255b8c47",
+        "pscwu.py": "ac2c9f5b7945133eeec744e21f52c09b10d3f942eed2cd093608dbba17746261",
+        "retag.py": "e0910cdd522322c9b0e95a6ef9bb98cc2ea20b1fc6a6a71c04f4952d62c47cdd",
+        "shim.py": "c1cd5850b80c9ef0623fda1b567ce7f64e57ab08368df9ae02818d2b1c50abbb",
+        "sicap.py": "5751e2e4ad236304886210d76fd6fe8b0de1e059878f724c9fe2f63333597944",
+        "ucase.py": "30e0715a13a441ef1a90c37116198fccbdcab471fdc58c6a37145b8bb87efbf3"
+      }
+    }
+  },
+  "grants": [],
+  "h_continuation": null,
+  "helper_objective": "strengthen",
+  "helper_phase": {
+    "candidates": [
+      "h_decode_matches_rvfi_insn",
+      "h_pc_shift_tracks_debug_pc"
+    ],
+    "ended_t": 361.99938675016165,
+    "model_timeout_seconds": 300.0,
+    "outcome": "certified",
+    "proved": [
+      "h_decode_matches_rvfi_insn",
+      "h_pc_shift_tracks_debug_pc"
+    ]
+  },
+  "helpers": {
+    "h_decode_matches_rvfi_insn": {
+      "direct": "proved_global",
+      "eligible": true
+    },
+    "h_pc_shift_tracks_debug_pc": {
+      "direct": "proved_global",
+      "eligible": true
+    }
+  },
+  "host": "eda-3",
+  "model": "claude-opus-5-5",
+  "modular": {},
+  "modular_phase": {
+    "outcome": null
+  },
+  "native_calls": {
+    "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096": {
+      "drain_seconds": 3.872998058795929e-05,
+      "elapsed_seconds": 66.4752601578366,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_p0",
+      "outcome": "completed",
+      "queue_seconds": 0.01943926583044231,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "p0",
+      "watchdog_seconds": 150
+    },
+    "20261208T091703Z-serv_hierarchy-serv_insn_slt-global_sst-6f38ee79bd12": {
+      "drain_seconds": 3.3460091799497604e-05,
+      "elapsed_seconds": 4.90647274418734,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_sst",
+      "outcome": "completed",
+      "queue_seconds": 0.019393955124542117,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "sst",
+      "watchdog_seconds": 150
+    },
+    "20261208T092055Z-serv_hierarchy-serv_insn_slt-global_gate-3853ebb91b1d": {
+      "drain_seconds": 4.5070890337228775e-05,
+      "elapsed_seconds": 32.54674694593996,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_gate",
+      "outcome": "completed",
+      "queue_seconds": 0.011511649005115032,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "gate",
+      "watchdog_seconds": 150
+    },
+    "20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d": {
+      "drain_seconds": 3.3220043405890465e-05,
+      "elapsed_seconds": 7.302541663870215,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_h_proof_H1",
+      "outcome": "completed",
+      "queue_seconds": 0.01108880597166717,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "h-proof-h_decode_matches_rvfi_insn",
+      "watchdog_seconds": 150
+    },
+    "20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7": {
+      "drain_seconds": 3.1299889087677e-05,
+      "elapsed_seconds": 17.231052485993132,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_h_proof_H2",
+      "outcome": "completed",
+      "queue_seconds": 0.0193904060870409,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "h-proof-h_pc_shift_tracks_debug_pc",
+      "watchdog_seconds": 150
+    },
+    "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc": {
+      "drain_seconds": 3.400002606213093e-05,
+      "elapsed_seconds": 15.173373847035691,
+      "engine_jobs": 8,
+      "error": null,
+      "hostname": "eda-3.EECS.Berkeley.EDU",
+      "label": "serv_hierarchy-serv_insn_slt-global_retry",
+      "outcome": "completed",
+      "queue_seconds": 0.01968069700524211,
+      "retained_slot": null,
+      "returncode": 0,
+      "stage": "retry",
+      "watchdog_seconds": 150
+    }
+  },
+  "observations": [
+    {
+      "completed_t": 67.08784670755267,
+      "native_time": [
+        "59.22143888473511"
+      ],
+      "outcome": "pending",
+      "rederived_native_time": [
+        "59.22143888473511"
+      ],
+      "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+      "stage": "p0",
+      "target": "pc",
+      "validated": true,
+      "within_budget": true
+    },
+    {
+      "completed_t": 67.08784670755267,
+      "native_time": [
+        "59.34195399284363"
+      ],
+      "outcome": "proved",
+      "rederived_native_time": [
+        "59.34195399284363"
+      ],
+      "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+      "stage": "p0",
+      "target": "rd",
+      "validated": true,
+      "within_budget": true
+    },
+    {
+      "completed_t": 379.5922862906009,
+      "native_time": [
+        "0.042330026626586914"
+      ],
+      "outcome": "proved_under_certified_h",
+      "rederived_native_time": [
+        "0.042330026626586914"
+      ],
+      "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+      "stage": "retry",
+      "target": "pc",
+      "validated": true,
+      "within_budget": true
+    },
+    {
+      "completed_t": 379.5922862906009,
+      "native_time": [
+        "8.8440580368042"
+      ],
+      "outcome": "proved_under_certified_h",
+      "rederived_native_time": [
+        "8.8440580368042"
+      ],
+      "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+      "stage": "retry",
+      "target": "rd",
+      "validated": true,
+      "within_budget": true
+    }
+  ],
+  "outcome": "pair_identical_downstream",
+  "overruns": [],
+  "pair": {
+    "arms": {
+      "bh": {
+        "branch": "shared",
+        "credited": {
+          "pc": {
+            "stage": "retry",
+            "t": 379.5922862906009
+          },
+          "rd": {
+            "stage": "p0",
+            "t": 67.08784670755267
+          }
+        },
+        "full_case_credited": true
+      },
+      "m2": {
+        "branch": "shared",
+        "credited": {
+          "pc": {
+            "stage": "retry",
+            "t": 379.5922862906009
+          },
+          "rd": {
+            "stage": "p0",
+            "t": 67.08784670755267
+          }
+        },
+        "full_case_credited": true
+      }
+    },
+    "classification": "identical_downstream",
+    "common": [
+      "h_decode_matches_rvfi_insn",
+      "h_pc_shift_tracks_debug_pc"
+    ],
+    "fork_t": 380.02907441556454,
+    "note": "no naturally pending H: both arms' downstream is the same final; run once",
+    "p0": {
+      "pc": "pending",
+      "rd": "proved"
+    },
+    "reason": "no_child:retry_proved_under_certified_h",
+    "target": "pc",
+    "witness_target": "pc"
+  },
+  "peer_files_checked": 56,
+  "portable": {
+    "bundle_manifest_sha256": "8a41cc6f071ab5ec67ad026b62b66d34bad5913be6077ea468a2966e3712ff9a",
+    "config": {
+      "claude": "claude",
+      "commit": "b5c24768abec192d45da6302544593adfd7031ba",
+      "fp": "<site-root>",
+      "h_proof_jobs": 8,
+      "host": "eda-3",
+      "peer": "<workspace>/all8-rerun-2026-12-07/client",
+      "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-22",
+      "worktree": "worktrees/all8-rerun-20261207"
+    },
+    "direct": {
+      "h-proof-h_decode_matches_rvfi_insn": {
+        "clean": true,
+        "engine_jobs": 8,
+        "queue_seconds": 0.01108880597166717,
+        "run_id": "20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d",
+        "verdict": "proved_global",
+        "wall_including_queue": 7.302541663870215
+      },
+      "h-proof-h_pc_shift_tracks_debug_pc": {
+        "clean": true,
+        "engine_jobs": 8,
+        "queue_seconds": 0.0193904060870409,
+        "run_id": "20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7",
+        "verdict": "proved_global",
+        "wall_including_queue": 17.231052485993132
+      }
+    },
+    "h_proof_engine_jobs": 8,
+    "init": {
+      "init": {
+        "h_proof_jobs": 8,
+        "out": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22/root"
+      }
+    },
+    "other_engine_jobs": 8
+  },
+  "prospective_siblings": {
+    "label": "prospective use of the certified-sibling premise rule on one from-zero 900 s clock; one draw; not a superiority trial; saved-state results keep their own denominators",
+    "protocol": "report-evaluation-2026-11-30/combined-width/prospective-siblings/README.md",
+    "reused_fresh_sibling_hooks": [
+      "s_ids",
+      "paired",
+      "bh_long",
+      "m2_modular",
+      "branch_final",
+      "finalize"
+    ],
+    "sha256": {
+      "a8o.py": "d2bddbc91243ef8c93d018cd69b04b296fef9d788b83f203384916bf9120b6f3",
+      "a8w.py": "46963a54ddbc8bcbdb823e4fb28d4f792d8b502cca74fe75ec3d9672884f248d",
+      "bgcl8.py": "93d664f6e91f8e4c2a90c1b6859d2a7a2f4f43f9f7190fa76aba04e248f4bf18",
+      "bgcl8a8u.py": "c81488a86950dbba646301cf29b514f1a96de1cb7b1f8919380ba803066e01e9",
+      "bgcl8a8v.py": "76c5dc75916f49cac17e7a94d091560b93dd64e0348404897a31c1b72b313a17",
+      "bgcl8u.py": "193a4c53866104987a4252d904a153ede321961643ae8c3e3b8f6ab9f77ed974",
+      "cw_attrib.py": "b49f15780b0a8bf720de164cf2a42839541e7119a4ec95ff78b11d4da3727e4c",
+      "detstamp.py": "f4dd0046ad73e6c1a957a0c68e31597d8708de1bacf337462d873222a3c24a25",
+      "fs_cell.py": "61756589d70fbebbbd2a3ccd8963d94602126ccc0bb7689ffd0584378b8eb725",
+      "fs_pure.py": "70ac2598af3bf6641c7980d6534a2f034a41429b1f2dac4b17a6115f75e804f6",
+      "lccw8u.py": "abedcf566b99a03cbe2479b05b57bab36ff2b593e9cd063639e248ff3f1fd177",
+      "lccw8v.py": "87677032fe9c55ec5fe80e950f8db89e5818e24c23ab5a0b4dd1114a9df35bf1",
+      "lccwu.py": "903e248912ece84fba8b8b876c98ca540556156d8d1d8b59ebc219e87ce629cd",
+      "prem.py": "4388b111e45ddca0a66f2408aadb967801d1266e45e1fe54073b015f26900e2f",
+      "pscw.py": "db7c927d555a75f138147cc7f099cbf4071cfd7011654c92263fd28823f49b23",
+      "pscw8u.py": "1858123875a688592e20d0a594d8bc044b6f5f42e6f11afb49ff74b0171c5fad",
+      "pscw8v.py": "e0a827919942df5c143200f8f973296e2cf1291de9759b97ec3ed7b8255b8c47",
+      "pscwu.py": "ac2c9f5b7945133eeec744e21f52c09b10d3f942eed2cd093608dbba17746261",
+      "retag.py": "e0910cdd522322c9b0e95a6ef9bb98cc2ea20b1fc6a6a71c04f4952d62c47cdd",
+      "sicap.py": "5751e2e4ad236304886210d76fd6fe8b0de1e059878f724c9fe2f63333597944",
+      "ucase.py": "30e0715a13a441ef1a90c37116198fccbdcab471fdc58c6a37145b8bb87efbf3"
+    },
+    "tool_map": {
+      "b2_final.py": "bgcl8a8v.py",
+      "longc.py": "lccw8v.py",
+      "longh.py": "lccw8v.py",
+      "pair_final.py": "bgcl8a8v.py",
+      "prem.py": "pscw8v.py"
+    },
+    "widths": {
+      "bh_h_query_with_premises": 8,
+      "conditional_final": 8,
+      "m2_h_query_with_premises": 8,
+      "other": 8,
+      "shared_direct_h_screen": 8,
+      "stock_bh_continuation": 8,
+      "stock_final": 8,
+      "stock_m2_loop": 8
+    }
+  },
+  "role_study": {
+    "branch_order": [
+      "bh",
+      "m2"
+    ],
+    "child_sst_depth": 3,
+    "clock": "virtual per branch = shared upstream F + own elapsed; F charged to both",
+    "companion": "lead proved at P0 or at the one retry, companion pending, child guard fits: the single child batch drives the companion (once)",
+    "engine_jobs": 2,
+    "final_rule": "L = min(300, floor(remaining - 25)), skipped if < 30",
+    "grant": "grant i ends at F + (i+1)(A+20); a first native H query needs >= A s left (both routes)",
+    "guards": {
+      "child_after_model": 120.0,
+      "child_model_min": 60.0,
+      "child_setup": 20.0,
+      "proof": 60.0,
+      "retry": 75.0
+    },
+    "h_continuation": {
+      "allowance": "min(300, floor((P - 20 n) / n)); skip both if < 61",
+      "m2_guards": {
+        "c_turn": 270.0,
+        "contract_step": 240.0,
+        "plain_step": 80.0
+      }
+    },
+    "h_proof_engine_jobs": 8,
+    "helper_objective": "strengthen",
+    "learning_mark_seconds": 1300.0,
+    "m2_first_query": "serv_bc_loop init --goal-query-seconds A (phase-bound native limit A, watchdog A + 90)",
+    "max_helpers": 2,
+    "policy": "matched-global: first batch -> 60 s retry under its certified H -> ONE SST3 child batch; symmetric BH/M2 continuation only on a naturally pending eligible H",
+    "protocol": "portable-case/global bundle (frozen fresh-companion controller)",
+    "session": "one case session (child H and C turns resume it)",
+    "source": {
+      "commit": "b5c24768abec192d45da6302544593adfd7031ba",
+      "driving": "unpinned job, stock order (rd, pc): a8_gd.py driving rule",
+      "worktree": "worktrees/all8-rerun-20261207"
+    },
+    "sst_depth": 2,
+    "target": "rd",
+    "target_map": {
+      "add": "rd",
+      "andi": "rd",
+      "bge": "pc",
+      "jalr": "pc",
+      "sb": "pc",
+      "slt": "rd",
+      "srai": "rd",
+      "sw": "pc",
+      "xori": "rd"
+    },
+    "target_source": "map"
+  },
+  "route": {},
+  "server_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22",
+  "server_head": "b5c24768abec192d45da6302544593adfd7031ba",
+  "session_id": "65c3b08b-2836-4cd8-973a-96456ee1ee6b",
+  "sibling": {
+    "status": null
+  },
+  "stage_l": {
+    "bound": {
+      "b2.RESERVE": 500.0,
+      "fb.BUDGET": 1800.0,
+      "fb.MAX_FINAL": 1800,
+      "fb.SERVER_RESERVE": 25.0,
+      "mg.H_MAX": 300,
+      "mg.LEARNING_MARK": 1300.0
+    },
+    "boundary": "rf_ram",
+    "clock": {
+      "allowance_cap": 300,
+      "budget": 1800.0,
+      "final_max": 1800,
+      "final_reserve": 25.0,
+      "learning_cutoff": 1300.0
+    },
+    "credit_time": "first_defensible_t: controller-local monotonic seconds since t0 (taken just before the P0 dispatch) at which the ssh call returning the first validated proof ended; branch times are virtual (shared prefix F + branch elapsed). Not Jasper's time.",
+    "host": "eda-3",
+    "m2_loop_init_extra": [
+      "--enable-prev"
+    ],
+    "pin": "b5c24768abec192d45da6302544593adfd7031ba",
+    "protocol": "boundary-rfram-2026-12-01/stage-p/PROTOCOL.md",
+    "sha256": {
+      "a8o.py": "d2bddbc91243ef8c93d018cd69b04b296fef9d788b83f203384916bf9120b6f3",
+      "a8w.py": "46963a54ddbc8bcbdb823e4fb28d4f792d8b502cca74fe75ec3d9672884f248d",
+      "bgcl8.py": "93d664f6e91f8e4c2a90c1b6859d2a7a2f4f43f9f7190fa76aba04e248f4bf18",
+      "bgcl8a8u.py": "c81488a86950dbba646301cf29b514f1a96de1cb7b1f8919380ba803066e01e9",
+      "bgcl8a8v.py": "76c5dc75916f49cac17e7a94d091560b93dd64e0348404897a31c1b72b313a17",
+      "bgcl8u.py": "193a4c53866104987a4252d904a153ede321961643ae8c3e3b8f6ab9f77ed974",
+      "detstamp.py": "f4dd0046ad73e6c1a957a0c68e31597d8708de1bacf337462d873222a3c24a25",
+      "lccw8u.py": "abedcf566b99a03cbe2479b05b57bab36ff2b593e9cd063639e248ff3f1fd177",
+      "lccw8v.py": "87677032fe9c55ec5fe80e950f8db89e5818e24c23ab5a0b4dd1114a9df35bf1",
+      "lccwu.py": "903e248912ece84fba8b8b876c98ca540556156d8d1d8b59ebc219e87ce629cd",
+      "prem.py": "4388b111e45ddca0a66f2408aadb967801d1266e45e1fe54073b015f26900e2f",
+      "pscw.py": "db7c927d555a75f138147cc7f099cbf4071cfd7011654c92263fd28823f49b23",
+      "pscw8u.py": "1858123875a688592e20d0a594d8bc044b6f5f42e6f11afb49ff74b0171c5fad",
+      "pscw8v.py": "e0a827919942df5c143200f8f973296e2cf1291de9759b97ec3ed7b8255b8c47",
+      "pscwu.py": "ac2c9f5b7945133eeec744e21f52c09b10d3f942eed2cd093608dbba17746261",
+      "retag.py": "e0910cdd522322c9b0e95a6ef9bb98cc2ea20b1fc6a6a71c04f4952d62c47cdd",
+      "sicap.py": "5751e2e4ad236304886210d76fd6fe8b0de1e059878f724c9fe2f63333597944",
+      "sl.py": "0fe372b6f9638b87dfa2e7a755a052b79837760dff2ce3115c14424e7f08640e",
+      "ucase.py": "30e0715a13a441ef1a90c37116198fccbdcab471fdc58c6a37145b8bb87efbf3"
+    },
+    "stage_p_prem_fix": "again = derive_premises(a, [c[\"candidate_id\"] for c in saved[\"derived\"][\"candidates\"]])   # Stage P fix",
+    "tool_map": {
+      "b2_final.py": "bgcl8a8v.py",
+      "longc.py": "lccw8v.py",
+      "longh.py": "lccw8v.py",
+      "pair_final.py": "bgcl8a8v.py"
+    },
+    "widths": {
+      "bh_continuation": 8,
+      "conditional_final": 8,
+      "connected_final": 8,
+      "gate": 8,
+      "m2_loop_other_phases": 8,
+      "m2_q_eq_h": 8,
+      "p0": 8,
+      "retry_60s": 8,
+      "shared_screen": 8,
+      "sst": 8
+    }
+  },
+  "stages": {
+    "bundle": {
+      "end_t": 74.55822633393109,
+      "rc": 0,
+      "within_budget": true
+    },
+    "final-shared": {
+      "call": {
+        "clean": true,
+        "drain_seconds": 3.042980097234249e-05,
+        "elapsed_seconds_including_queue": 14.319244217826054,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_fresh_final",
+        "outcome": "completed",
+        "prove_limit_seconds": 1393,
+        "queue_seconds": 0.011081775883212686,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+        "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+        "script_sha256": "ccc1b9ec7623c7299a804a2027d0ba2931a40f16af8d5c502571f389b11af9a5",
+        "sources_changed": false,
+        "watchdog_seconds": 1513.0
+      },
+      "dispatch_t": 380.03300787322223,
+      "end_t": 398.11987766623497,
+      "rc": 0,
+      "within_budget": true
+    },
+    "gate": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 32.54674694593996,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_gate",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.011511649005115032,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T092055Z-serv_hierarchy-serv_insn_slt-global_gate-3853ebb91b1d",
+        "run_id": "20261208T092055Z-serv_hierarchy-serv_insn_slt-global_gate-3853ebb91b1d",
+        "script_sha256": "3f0d1c4677ce033885c2e338c35672d33efcd55135a12709bc4fc586155190c6",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 334.4815219156444,
+      "rc": 0,
+      "within_budget": true
+    },
+    "h-proof-h_decode_matches_rvfi_insn": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 7.302541663870215,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_h_proof_H1",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.01108880597166717,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d",
+        "run_id": "20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d",
+        "script_sha256": "af98e6a733f40943f5b8f4e2918c65381ee630f8ef1c02e5a79ba65ff05dea23",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 343.0719982497394,
+      "rc": 0,
+      "within_budget": true
+    },
+    "h-proof-h_pc_shift_tracks_debug_pc": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 17.231052485993132,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_h_proof_H2",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.0193904060870409,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7",
+        "run_id": "20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7",
+        "script_sha256": "894a57f57d66d6a1ada8cd74fdd20fce17de69c28625cc10de91f186a06b1e94",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 361.555622542277,
+      "rc": 0,
+      "within_budget": true
+    },
+    "init": {
+      "end_t": null,
+      "rc": 0,
+      "within_budget": null
+    },
+    "p0": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 66.4752601578366,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_p0",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.01943926583044231,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+        "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+        "script_sha256": "2820956578c963529e0890c162f1a45064e61e6b8907b2b71782714dde72cac6",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 67.08784670755267,
+      "rc": 0,
+      "within_budget": true
+    },
+    "request": {
+      "end_t": 75.09770808368921,
+      "rc": 0,
+      "within_budget": true
+    },
+    "retry": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 15.173373847035691,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_retry",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.01968069700524211,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+        "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+        "script_sha256": "8b1238f2f21c1482ec0eb932973a3703c533f19fc00fae06d90fc32b994f5520",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 379.5922862906009,
+      "rc": 0,
+      "within_budget": true
+    },
+    "sst": {
+      "call": {
+        "clean": true,
+        "elapsed_seconds_including_queue": 4.90647274418734,
+        "engine_jobs": 8,
+        "error": null,
+        "label": "serv_hierarchy-serv_insn_slt-global_sst",
+        "outcome": "completed",
+        "prove_limit_seconds": 60,
+        "queue_seconds": 0.019393955124542117,
+        "returncode": 0,
+        "run_dir": "<site-root>/artifacts/runs/20261208T091703Z-serv_hierarchy-serv_insn_slt-global_sst-6f38ee79bd12",
+        "run_id": "20261208T091703Z-serv_hierarchy-serv_insn_slt-global_sst-6f38ee79bd12",
+        "script_sha256": "f45e5222804e1fc9bc489faece187c9e54c59715a0d115394527b4f3270e121d",
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      "end_t": 73.58800924941897,
+      "rc": 0,
+      "within_budget": true
+    },
+    "start": {
+      "end_t": null,
+      "rc": 0,
+      "within_budget": null
+    }
+  },
+  "t0_utc": "2026-12-08T09:15:54Z",
+  "targets": {
+    "pc": {
+      "completed_t": 379.5922862906009,
+      "credited": true,
+      "first_defensible_t": 379.5922862906009,
+      "native_time": [
+        "0.042330026626586914"
+      ],
+      "outcome": "proved_under_certified_h",
+      "rederived_native_time": [
+        "0.042330026626586914"
+      ],
+      "run_id": "20261208T092158Z-serv_hierarchy-serv_insn_slt-global_retry-63eef65f78bc",
+      "stage": "retry",
+      "target": "pc",
+      "validated": true,
+      "within_budget": true
+    },
+    "rd": {
+      "completed_t": 67.08784670755267,
+      "credited": true,
+      "first_defensible_t": 67.08784670755267,
+      "native_time": [
+        "59.34195399284363"
+      ],
+      "outcome": "proved",
+      "rederived_native_time": [
+        "59.34195399284363"
+      ],
+      "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+      "stage": "p0",
+      "target": "rd",
+      "validated": true,
+      "within_budget": true
+    }
+  },
+  "wall": {
+    "branch_virtual_end_t": {
+      "shared": 398.55558004043996
+    },
+    "real_seconds_since_t0": 398.5587557069957,
+    "shared_upstream_t": 380.02907441556454
+  },
+  "worktree": "<site-root>/worktrees/all8-rerun-20261207"
+}

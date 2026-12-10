@@ -1,0 +1,524 @@
+{
+  "accounting_dir": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/accounting",
+  "cell": "rx-m1r-jalr-rcasfs-bge-1",
+  "child_pid": 66269,
+  "child_returncode": 0,
+  "cutoff": null,
+  "drain": {
+    "drained": true,
+    "inflight_marker_retained": false,
+    "live_processes": [],
+    "local_child_exited": true,
+    "native_runs": 10,
+    "note": "drained = the local coordinator exited, no server process names this cell or one of its unfinished native runs, and every native run of this cell has a result. A retained inflight marker additionally needs the parent's `civ.unattended reconcile`.",
+    "phases_without_record": [],
+    "retained_slots": [],
+    "unfinished_runs": [],
+    "utc": "2026-12-03T02:49:03.706841+00:00"
+  },
+  "finished_utc": "2026-12-03T02:49:03.706982+00:00",
+  "guard_events": 8,
+  "lane_released": true,
+  "launcher_ssh_calls": [
+    {
+      "op": "mkdir",
+      "returncode": 0,
+      "seconds": 0.4702315405011177,
+      "started_utc": "2026-12-03T02:43:15.120562+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "start",
+      "returncode": 0,
+      "seconds": 0.8190191239118576,
+      "started_utc": "2026-12-03T02:43:15.592215+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "init",
+      "returncode": 0,
+      "seconds": 0.5995636247098446,
+      "started_utc": "2026-12-03T02:43:16.413874+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "audit",
+      "returncode": 0,
+      "seconds": 1.7062693741172552,
+      "started_utc": "2026-12-03T02:48:53.748473+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "drain",
+      "returncode": 0,
+      "seconds": 8.247181748971343,
+      "started_utc": "2026-12-03T02:48:55.457967+00:00",
+      "timed_out": false
+    }
+  ],
+  "loop_m1": {
+    "h_after_c_rounds": 1,
+    "label": "development_pilot",
+    "max_h_batches": 1,
+    "max_helpers": 2,
+    "residual_depth": 3
+  },
+  "loop_outcome": "unresolved_no_usable_cex",
+  "loop_policy": {
+    "max_c_rounds": 4,
+    "max_candidates": 3,
+    "shapes": [
+      "hold_v1",
+      "capture_v1",
+      "prev_v1",
+      "hist_v1"
+    ]
+  },
+  "model_pause_seconds": [
+    68.585974
+  ],
+  "native_calls": {
+    "all_engine_jobs_2": true,
+    "calls": [
+      {
+        "created_utc": "2026-12-03T02:43:20.093689+00:00",
+        "drain_seconds": 3.360980190336704e-05,
+        "elapsed_seconds": 17.383975581964478,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "seed_provider",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/provider-4396217a77c8",
+        "prove_limits_seconds": {
+          "contract": 30,
+          "smoke": 10
+        },
+        "queue_seconds": 0.020154895959421992,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024320Z-serv_hierarchy-serv_insn_jalr-provider-76e6ee003038",
+        "seconds": 17.383975581964478,
+        "sources_changed": false,
+        "watchdog_seconds": 180
+      },
+      {
+        "created_utc": "2026-12-03T02:43:37.606384+00:00",
+        "drain_seconds": 2.5150133296847343e-05,
+        "elapsed_seconds": 17.383074804907665,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "seed_provider",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/provider-f7b9783e74c3",
+        "prove_limits_seconds": {
+          "contract": 30,
+          "smoke": 10
+        },
+        "queue_seconds": 0.019623042084276676,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024337Z-serv_hierarchy-serv_insn_jalr-provider-2a71d12ad124",
+        "seconds": 17.383074804907665,
+        "sources_changed": false,
+        "watchdog_seconds": 180
+      },
+      {
+        "created_utc": "2026-12-03T02:43:55.119418+00:00",
+        "drain_seconds": 2.5409972295165062e-05,
+        "elapsed_seconds": 16.872852387838066,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "seed_provider",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/provider-b13604635369",
+        "prove_limits_seconds": {
+          "contract": 30,
+          "smoke": 10
+        },
+        "queue_seconds": 0.011526655871421099,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024355Z-serv_hierarchy-serv_insn_jalr-provider-97e70e87b39f",
+        "seconds": 16.872852387838066,
+        "sources_changed": false,
+        "watchdog_seconds": 180
+      },
+      {
+        "created_utc": "2026-12-03T02:44:12.119742+00:00",
+        "drain_seconds": 2.4501001462340355e-05,
+        "elapsed_seconds": 13.376045864075422,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "seed_provider",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/provider-b1eae30edef7",
+        "prove_limits_seconds": {
+          "contract": 30,
+          "smoke": 10
+        },
+        "queue_seconds": 0.019589852076023817,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024412Z-serv_hierarchy-serv_insn_jalr-provider-f66886128513",
+        "seconds": 13.376045864075422,
+        "sources_changed": false,
+        "watchdog_seconds": 180
+      },
+      {
+        "created_utc": "2026-12-03T02:44:26.261869+00:00",
+        "drain_seconds": 2.541998401284218e-05,
+        "elapsed_seconds": 67.62128491513431,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "consumer",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/consumer-1169bd91b697",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.01912092906422913,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024426Z-serv_hierarchy-serv_insn_jalr-consumer-fd22162386c1",
+        "seconds": 67.62128491513431,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-03T02:45:34.241027+00:00",
+        "drain_seconds": 4.103989340364933e-05,
+        "elapsed_seconds": 4.856006021145731,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "sst",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/sst-d229579a7385",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.018824078142642975,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024534Z-serv_hierarchy-serv_insn_jalr-sst-e93cecf44464",
+        "seconds": 4.856006021145731,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-03T02:46:49.216708+00:00",
+        "drain_seconds": 3.937003202736378e-05,
+        "elapsed_seconds": 33.29836337896995,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "hgate",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/hgate-bcd38391ddc1",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.01977624394930899,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024649Z-serv_hierarchy-serv_insn_jalr-hgate-baf76b196a1c",
+        "seconds": 33.29836337896995,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-03T02:47:31.246846+00:00",
+        "drain_seconds": 3.660004585981369e-05,
+        "elapsed_seconds": 6.4090091220568866,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "hproof",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/hproof-39575ea3240f",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.020053565967828035,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024731Z-serv_hierarchy-serv_insn_jalr-hproof-ed7a52a0e2e8",
+        "seconds": 6.4090091220568866,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-03T02:47:23.689646+00:00",
+        "drain_seconds": 3.6150915548205376e-05,
+        "elapsed_seconds": 6.40071295411326,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "hproof",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/hproof-44b9dc4eaa28",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.011060463031753898,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024723Z-serv_hierarchy-serv_insn_jalr-hproof-24bf799198f5",
+        "seconds": 6.40071295411326,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-03T02:47:40.263250+00:00",
+        "drain_seconds": 3.464100882411003e-05,
+        "elapsed_seconds": 66.37511409679428,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-2.EECS.Berkeley.EDU",
+        "kind": "consumer",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/consumer-7ad51afbed35",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.018605686957016587,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T024740Z-serv_hierarchy-serv_insn_jalr-consumer-279f5fcee064",
+        "seconds": 66.37511409679428,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      }
+    ],
+    "count": 10,
+    "note": "server wall stamps are used only to check that native runs did not overlap; budget times use the local monotonic clock",
+    "overlapping_runs": [],
+    "serial_checked_calls": 10,
+    "summed_seconds_including_queue": 249.97643912700005
+  },
+  "native_index_complete": true,
+  "outcome": "finished",
+  "policy_as_declared": false,
+  "session_id": "8d44a23d-1b70-4028-8366-af69ae6c0005",
+  "stage": "unattended",
+  "targets": {
+    "note": "a proof counts only if the frozen revalidate_consumer re-derives verdict proved from an attributable (usable) consumer; its time is the guard's monotonic end of the step whose report first lists that consumer (an upper bound: a step may also run its replay)",
+    "pc": {
+      "consumer_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-jalr-rcasfs-bge-1/job/phases/consumer-7ad51afbed35",
+      "offset_seconds": 328.89933275058866,
+      "proved": true,
+      "status": "proved_before_deadline",
+      "validated": true
+    },
+    "rd": {
+      "censored_at_seconds": 1300.0,
+      "proved": false,
+      "status": "censored_unsolved"
+    }
+  },
+  "timing": {
+    "budget_seconds": 1300.0,
+    "censored": false,
+    "clock": "time.monotonic (one machine clock, shared by the guard in the coordinator process and the launcher); offsets are seconds after t0",
+    "clock_suspect": false,
+    "crossed_deadline": [],
+    "cutoff": null,
+    "deadline_offset": 1300.0,
+    "elapsed_seconds": 328.89933275058866,
+    "end_definition": "the last guard step_end or turn_end (last required step); the coordinator's final read-only status, its summary and this launcher's audit are not counted",
+    "end_offset": 328.89933275058866,
+    "launch_offset": -2.4385230001062155,
+    "observed_model_turns": [
+      {
+        "end_seen_offset": 205.45256779156625,
+        "launch": "exited",
+        "provider_process_seconds": 63.23686312511563,
+        "returncode": 0,
+        "start_before_offset": 142.1444163750857,
+        "timed_out": false,
+        "turn": "helper-1-0b868362a6ed7993"
+      }
+    ],
+    "observed_ssh_calls": [
+      {
+        "end_seen_offset": -1.6677052080631256,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "fingerprint",
+        "seq": "001",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-001-fingerprint",
+          "op": "fingerprint",
+          "returncode": 0,
+          "seconds": 0.5690332911908627,
+          "timed_out": false
+        },
+        "start_before_offset": -2.434531208127737,
+        "start_seen_offset": -2.1786191649734974
+      },
+      {
+        "end_seen_offset": -1.156250623986125,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "loop",
+        "seq": "002",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-002-loop",
+          "op": "loop",
+          "returncode": 0,
+          "seconds": 0.5628552529960871,
+          "timed_out": false
+        },
+        "start_before_offset": -1.9231591653078794,
+        "start_seen_offset": -1.6677052080631256
+      },
+      {
+        "end_seen_offset": -0.3928970005363226,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "claim",
+        "seq": "003",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-003-claim",
+          "op": "claim",
+          "returncode": 0,
+          "seconds": 0.5176255814731121,
+          "timed_out": false
+        },
+        "start_before_offset": -1.411937789991498,
+        "start_seen_offset": -1.156250623986125
+      },
+      {
+        "end_seen_offset": 0.11866829171776772,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "status",
+        "seq": "004",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-004-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 0.565178457647562,
+          "timed_out": false
+        },
+        "start_before_offset": -0.644989624619484,
+        "start_seen_offset": -0.3928970005363226
+      },
+      {
+        "end_seen_offset": 140.1038803346455,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "step",
+        "seq": "005",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-005-step",
+          "op": "step",
+          "returncode": 0,
+          "seconds": 140.02250137738883,
+          "timed_out": false
+        },
+        "start_before_offset": -0.13689987547695637,
+        "start_seen_offset": 0.11866829171776772
+      },
+      {
+        "end_seen_offset": 141.63709887489676,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "status",
+        "seq": "006",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-006-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 1.4932891260832548,
+          "timed_out": false
+        },
+        "start_before_offset": 139.8474343754351,
+        "start_seen_offset": 140.1038803346455
+      },
+      {
+        "end_seen_offset": 142.1444163750857,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "request",
+        "seq": "007",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-007-request",
+          "op": "request",
+          "returncode": 0,
+          "seconds": 0.6133277080953121,
+          "timed_out": false
+        },
+        "start_before_offset": 141.380289375782,
+        "start_seen_offset": 141.63709887489676
+      },
+      {
+        "end_seen_offset": 206.47277295961976,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "stage",
+        "seq": "008",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-008-stage",
+          "op": "stage",
+          "returncode": 0,
+          "seconds": 0.9359526671469212,
+          "timed_out": false
+        },
+        "start_before_offset": 205.19565991684794,
+        "start_seen_offset": 205.45256779156625
+      },
+      {
+        "end_seen_offset": 206.98454208299518,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "digests",
+        "seq": "009",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-009-digests",
+          "op": "digests",
+          "returncode": 0,
+          "seconds": 0.5641527492552996,
+          "timed_out": false
+        },
+        "start_before_offset": 206.22061746008694,
+        "start_seen_offset": 206.47277295961976
+      },
+      {
+        "end_seen_offset": 328.9631040431559,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "step",
+        "seq": "010",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-010-step",
+          "op": "step",
+          "returncode": 0,
+          "seconds": 121.97604166902602,
+          "timed_out": false
+        },
+        "start_before_offset": 206.72869508340955,
+        "start_seen_offset": 206.98454208299518
+      },
+      {
+        "end_seen_offset": 334.3014979995787,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh",
+        "op": "status",
+        "seq": "011",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-m1r-jalr-rcasfs-bge-1/case/segments/001-1908df1a/ssh/ssh-011-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 5.241310000419617,
+          "timed_out": false
+        },
+        "start_before_offset": 328.7100714985281,
+        "start_seen_offset": 328.9631040431559
+      }
+    ],
+    "overrun_note": "only a step or turn dispatched before the cutoff can end after it (a native step drains, a model wait is capped at the remaining time)",
+    "overrun_seconds": 0.0,
+    "process_exit_offset": 334.30400883592665,
+    "t0": "guard: monotonic entry of the first controller step (first native solve)",
+    "t0_monotonic": 10225957.36296804,
+    "wall_minus_monotonic_drift_seconds": -0.018584787845611572,
+    "within_budget": true
+  },
+  "unattended_outcome": "finished:unresolved_no_usable_cex",
+  "unattended_stop": null
+}

@@ -1,0 +1,35 @@
+{
+ "call_sh_sha256": "b87b2c934f4fc7c4408238493c0d5b404ca7592d7cd047d4d0d704df8589d0ce",
+ "civ_tcl_sha256": "8773f23a1f72cdcd57c36f0273b7a58ba02edd155f6add4b8d781092f13ae59d",
+ "engine_jobs": 8,
+ "final_limit_s": 300,
+ "group": "D",
+ "helper_limit_s": 60,
+ "helpers": [
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "certificate_sha256": "0a3fbb4b26369219e47abef8f4dc411ebb752f178f06cd290608796578f6f00e",
+   "sha256": "627fa3065bc8f22acee7e11552b5419a7fe929953e7a80d0a5bcc1d3a8ee1d70",
+   "source": "stage-1/tools-global/roots/bge-22/client/cells/a8-g-bge-22/cell.json#branches.bh.cfinal.roster[0]",
+   "unit": "bge-22"
+  }
+ ],
+ "id": "D-22-own",
+ "left_out": null,
+ "load_tcl": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-22/a8-g-bge-22/job/prepared/load.tcl",
+ "queue_timeout_s": 1800,
+ "schema": "stage5-run-1",
+ "script": "<site-root>/artifacts/all8-rerun-20261207/stage-5/runs/D-22-own/script.tcl",
+ "script_sha256": "e29dba787af6e0cecb5a29801bf1d5d397034352eba71d9cb4af91d979ddd0ae",
+ "set": "own (1)",
+ "tag": "s5-D-22-own",
+ "template": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-35/a8q-g-bge-35/final-shared/solve/script.tcl",
+ "template_sha256": "320c1a11211dcd137e350e569aae3ac613e2a03e40663ead6fa3123a8b9417f0",
+ "tool_sha256": "dcc6d8cab98c4a6817e596b7c7ea4296407e9a2451d2a3d59ff16c18a57c1d32",
+ "unit": "bge-22",
+ "watchdog_s": 660,
+ "worktree": "<site-root>/worktrees/all8-rerun-20261207",
+ "worktree_head": "b5c24768abec192d45da6302544593adfd7031ba"
+}

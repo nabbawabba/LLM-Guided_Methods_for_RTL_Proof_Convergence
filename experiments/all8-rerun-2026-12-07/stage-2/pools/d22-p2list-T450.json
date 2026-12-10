@@ -1,0 +1,127 @@
+{
+ "bh_alone": {
+  "add": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1257.901,
+   "rd": 466.016,
+   "technically_valid": true
+  },
+  "andi": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 707.074,
+   "rd": 464.335,
+   "technically_valid": true
+  },
+  "bge": {
+   "how": {},
+   "pc": null,
+   "rd": null,
+   "technically_valid": true
+  },
+  "jalr": {
+   "how": {
+    "pc": "final-shared (determination stamp)"
+   },
+   "pc": 499.675,
+   "rd": null,
+   "technically_valid": true
+  },
+  "sb": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "p0"
+   },
+   "pc": 451.808,
+   "rd": 68.681,
+   "technically_valid": true
+  },
+  "slt": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 379.592,
+   "rd": 67.088,
+   "technically_valid": true
+  },
+  "srai": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 885.153,
+   "rd": 655.952,
+   "technically_valid": true
+  },
+  "sw": {
+   "how": {
+    "pc": "final-bh (determination stamp)",
+    "rd": "p0"
+   },
+   "pc": 867.217,
+   "rd": 68.572,
+   "technically_valid": true
+  },
+  "xori": {
+   "how": {
+    "rd": "retry"
+   },
+   "pc": null,
+   "rd": 317.923,
+   "technically_valid": true
+  }
+ },
+ "draw": 22,
+ "dropped": [],
+ "list": [
+  "add",
+  "xori",
+  "srai",
+  "jalr",
+  "sw",
+  "bge",
+  "andi",
+  "sb"
+ ],
+ "pool_key": "d22-T450",
+ "pool_size": 24,
+ "reasons": {
+  "add": {
+   "pc": "1257.9 s > 450",
+   "rd": "466.0 s > 450"
+  },
+  "andi": {
+   "pc": "707.1 s > 450",
+   "rd": "464.3 s > 450"
+  },
+  "bge": {
+   "pc": "not proved in 1,800 s",
+   "rd": "not proved in 1,800 s"
+  },
+  "jalr": {
+   "pc": "499.7 s > 450",
+   "rd": "not proved in 1,800 s"
+  },
+  "sb": {
+   "pc": "451.8 s > 450"
+  },
+  "srai": {
+   "pc": "885.2 s > 450",
+   "rd": "656.0 s > 450"
+  },
+  "sw": {
+   "pc": "867.2 s > 450"
+  },
+  "xori": {
+   "pc": "not proved in 1,800 s"
+  }
+ },
+ "rule": "listed = RD or PC of the instruction not determined at case clock <= 450 in its own phase-1 cell (the bh_alone times of d22-p2list.json)",
+ "source": "d22-helpers.json, d22-p2list.json"
+}

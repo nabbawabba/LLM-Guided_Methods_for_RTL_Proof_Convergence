@@ -1,0 +1,300 @@
+{
+  "branch": "shared",
+  "case": "slt",
+  "case_id": "serv_insn_slt",
+  "child_long": [],
+  "child_modular": [],
+  "condition": "certified",
+  "diagnostic": "mechanism-iteration B2 shared final",
+  "driving": "pc",
+  "drivings": {
+    "child": "pc",
+    "root": "pc"
+  },
+  "engine_jobs": 8,
+  "expect": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_shift_tracks_debug_pc"
+  ],
+  "expect_child": null,
+  "gate": {
+    "direct": {
+      "h_decode_matches_rvfi_insn": "proved_global",
+      "h_pc_shift_tracks_debug_pc": "proved_global"
+    },
+    "eligible": [
+      "h_decode_matches_rvfi_insn",
+      "h_pc_shift_tracks_debug_pc"
+    ],
+    "order": [
+      "h_decode_matches_rvfi_insn",
+      "h_pc_shift_tracks_debug_pc"
+    ],
+    "run_id": "20261208T092055Z-serv_hierarchy-serv_insn_slt-global_gate-3853ebb91b1d"
+  },
+  "immutability": {
+    "after": {
+      "cell": {
+        "files": 28,
+        "sha256": "895ff8ee2ac548a0a36b93ed49ed6fd18b4141d6e50e8af8770b3d4c32e4c9b1"
+      },
+      "runs": [
+        {
+          "files": 9,
+          "sha256": "fd8b8f7b48794eae6428408cf76315a99b6178d8c8b47fc7faf0ae91f3350a8b"
+        },
+        {
+          "files": 9,
+          "sha256": "12482ac677497795f00e0efb1fd61f460f1a3c14abf4535f88770242012a7aff"
+        },
+        {
+          "files": 9,
+          "sha256": "42e51475b7ff70c9ceff75c05658c2a0b7c6e3994c60da5a011e38afa4824add"
+        }
+      ]
+    },
+    "before": {
+      "cell": {
+        "files": 28,
+        "sha256": "895ff8ee2ac548a0a36b93ed49ed6fd18b4141d6e50e8af8770b3d4c32e4c9b1"
+      },
+      "runs": [
+        {
+          "files": 9,
+          "sha256": "fd8b8f7b48794eae6428408cf76315a99b6178d8c8b47fc7faf0ae91f3350a8b"
+        },
+        {
+          "files": 9,
+          "sha256": "12482ac677497795f00e0efb1fd61f460f1a3c14abf4535f88770242012a7aff"
+        },
+        {
+          "files": 9,
+          "sha256": "42e51475b7ff70c9ceff75c05658c2a0b7c6e3994c60da5a011e38afa4824add"
+        }
+      ]
+    },
+    "unchanged": true
+  },
+  "launched": true,
+  "long_requested": [],
+  "max_seconds": 1800,
+  "mode": "run",
+  "modular": {
+    "present_files": [],
+    "used": []
+  },
+  "modular_requested": [],
+  "native": {
+    "call": {
+      "clean": true,
+      "drain_seconds": 3.042980097234249e-05,
+      "elapsed_seconds_including_queue": 14.319244217826054,
+      "engine_jobs": 8,
+      "error": null,
+      "label": "serv_hierarchy-serv_insn_slt-global_fresh_final",
+      "outcome": "completed",
+      "prove_limit_seconds": 1393,
+      "queue_seconds": 0.011081775883212686,
+      "returncode": 0,
+      "run_dir": "<site-root>/artifacts/runs/20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+      "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4",
+      "script_sha256": "ccc1b9ec7623c7299a804a2027d0ba2931a40f16af8d5c502571f389b11af9a5",
+      "sources_changed": false,
+      "watchdog_seconds": 1513.0
+    },
+    "hostname": "eda-3.EECS.Berkeley.EDU",
+    "jasper_version": "2024.12p002 64 bits",
+    "problems": [],
+    "proof_policy": [
+      {
+        "engine_mode": "engineHp engineHt engineN engineB",
+        "prove_time_limit": "1393s",
+        "purpose": "consumer"
+      }
+    ],
+    "rosters": {
+      "asserts": 2,
+      "assumes": 7,
+      "helper_assumes": [
+        "civ_gh_cert_1",
+        "civ_gh_cert_2"
+      ]
+    },
+    "run_id": "20261208T092216Z-serv_hierarchy-serv_insn_slt-global_fresh_final-5aa410e5a9b4"
+  },
+  "no_short_retry": true,
+  "original": {
+    "certificates": [
+      {
+        "assume": "civ_gh_cert_1",
+        "candidate_id": "h_decode_matches_rvfi_insn",
+        "certificate_sha256": "9c2c8b9d39cadf2e058645dbcd9075796ccdd2105c67b1036c57d439ae6207de",
+        "direct_run_id": "20261208T092130Z-serv_hierarchy-serv_insn_slt-global_h_proof_H1-8f211600782d",
+        "expression": "wrapper.uut.cpu.i_rst || ((!wrapper.uut.cpu.cnt_en || !wrapper.uut.cpu.state.ibus_cyc) && ((wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.cnt_en && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid) || (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2] && wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12] && wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30])))",
+        "helper_key": "c112c64dce2f1adc4039533f034b1ba60a900bee5004e6899d404d7a0ef5acc4",
+        "kind": "direct_global"
+      },
+      {
+        "assume": "civ_gh_cert_2",
+        "candidate_id": "h_pc_shift_tracks_debug_pc",
+        "certificate_sha256": "c8877e12d7e799761fb3f264f087e22af956ac890903b76dba584d18c1e34ac9",
+        "direct_run_id": "20261208T092138Z-serv_hierarchy-serv_insn_slt-global_h_proof_H2-aa77bc83f7e7",
+        "expression": "wrapper.uut.cpu.i_rst || ((wrapper.uut.cpu.state.cnt_r == 4'd0 || wrapper.uut.cpu.state.cnt_r == 4'd1 || wrapper.uut.cpu.state.cnt_r == 4'd2 || wrapper.uut.cpu.state.cnt_r == 4'd4 || wrapper.uut.cpu.state.cnt_r == 4'd8) && (wrapper.uut.cpu.state.cnt_r != 4'd0 || wrapper.uut.cpu.state.o_cnt == 3'd0) && (!wrapper.uut.cpu.jump || wrapper.uut.cpu.branch_op) && !wrapper.uut.cpu.new_irq && (!wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r || wrapper.uut.cpu.branch_op || wrapper.uut.cpu.dbus_en) && (wrapper.uut.cpu.gen_debug.debug.rvfi_valid ? (!wrapper.uut.cpu.cnt_en && wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata == wrapper.uut.cpu.gen_debug.debug.pc && (wrapper.uut.cpu.branch_op || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || wrapper.uut.cpu.ctrl.o_ibus_adr == wrapper.uut.cpu.gen_debug.debug.pc + 32'd4)) : (!wrapper.uut.cpu.ctrl_pc_en ? wrapper.uut.cpu.ctrl.o_ibus_adr == wrapper.uut.cpu.gen_debug.debug.pc : ((wrapper.uut.cpu.ctrl.o_ibus_adr << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) == ((wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) && (wrapper.uut.cpu.branch_op || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || ((wrapper.uut.cpu.ctrl.o_ibus_adr >> (32'd32 - (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0)))) == ((wrapper.uut.cpu.gen_debug.debug.pc + 32'd4) & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1)) && wrapper.uut.cpu.ctrl.pc_plus_4_cy_r == ((((wrapper.uut.cpu.gen_debug.debug.pc & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1)) + (32'd4 & ((32'd1 << (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) - 32'd1))) >> (wrapper.uut.cpu.state.o_cnt * 32'd4 + (wrapper.uut.cpu.state.cnt_r == 4'd2 ? 32'd1 : wrapper.uut.cpu.state.cnt_r == 4'd4 ? 32'd2 : wrapper.uut.cpu.state.cnt_r == 4'd8 ? 32'd3 : 32'd0))) & 32'd1)))))))",
+        "helper_key": "fcef0a9eba1cdb19f96aac620c4d162c64eb63fad620577ea6e90e2856a8209a",
+        "kind": "direct_global"
+      }
+    ],
+    "condition": "certified",
+    "global_run_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22/root",
+    "jasper_version": "2024.12p002 64 bits",
+    "p0": {
+      "run_id": "20261208T091554Z-serv_hierarchy-serv_insn_slt-global_p0-26bf0f3a4096",
+      "targets": {
+        "pc": "pending",
+        "rd": "proved"
+      }
+    },
+    "prove_limit_seconds": 60
+  },
+  "original_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22/root",
+  "out": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22/final-shared",
+  "pin": {
+    "cell": "a8-g-slt-22",
+    "source": "map",
+    "switch": {
+      "at": "p0",
+      "from": "rd",
+      "t": 67.58107420802116,
+      "to": "pc"
+    },
+    "target": "rd"
+  },
+  "prove_limit_seconds": 1393,
+  "remaining_seconds": 1419.969,
+  "reserve_seconds": 25.0,
+  "script": {
+    "base": "p_script(job, verified H)",
+    "base_sha256": "8b1238f2f21c1482ec0eb932973a3703c533f19fc00fae06d90fc32b994f5520",
+    "diff": [
+      {
+        "after": "set_prove_time_limit 1393s",
+        "before": "set_prove_time_limit 60s",
+        "line": 18
+      }
+    ],
+    "label": "serv_hierarchy-serv_insn_slt-global_fresh_final",
+    "sha256": "ccc1b9ec7623c7299a804a2027d0ba2931a40f16af8d5c502571f389b11af9a5"
+  },
+  "server_cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/a8-g-slt-22",
+  "source": {
+    "civ": "<site-root>/worktrees/all8-rerun-20261207/src/civ",
+    "clean": true,
+    "head": "b5c24768abec192d45da6302544593adfd7031ba",
+    "porcelain_lines": 0
+  },
+  "source_after": {
+    "clean": true,
+    "head": "b5c24768abec192d45da6302544593adfd7031ba",
+    "porcelain_lines": 0
+  },
+  "status": "completed",
+  "targets": {
+    "pc": {
+      "engine": "Hp",
+      "native_problem": null,
+      "outcome": "proved_under_certified_h",
+      "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+      "raw_reason": "proven",
+      "status": "proven",
+      "time": "0.041732072830200195",
+      "trace_length": "0"
+    },
+    "rd": {
+      "engine": "Hp",
+      "native_problem": null,
+      "outcome": "proved_under_certified_h",
+      "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+      "raw_reason": "proven",
+      "status": "proven",
+      "time": "7.387754201889038",
+      "trace_length": "0"
+    }
+  },
+  "timing": {
+    "native_call_wall_seconds": 14.3615606718231,
+    "prelaunch_validation_seconds": 1.6448282089550048,
+    "total_seconds": 16.087307574925944
+  },
+  "tools": {
+    "b2_final.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/b2_final.py",
+      "sha256": "864f0e079bbe0a9a2d7efd9ef5adf3b7cc6975ed03c3184303f7d3134717738f"
+    },
+    "extend_solve.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/extend_solve.py",
+      "sha256": "acc97df59b3200d8bdbf51b85e1f94896cd878d572c03f6b1fee2520f4f6560d"
+    },
+    "final_m2.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/final_m2.py",
+      "sha256": "c4eb1c6a4aec259dbd673f01a0a9a94438a1ae9c83b2c140741c982b2fc42240"
+    },
+    "final_solve.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/final_solve.py",
+      "sha256": "20b14535d573747034b4ac7bb4f5959610a7fd3db69fd6bcf7a7abc40c2173a1"
+    },
+    "fixed_retry.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/fixed_retry.py",
+      "sha256": "340f776c72065267b02e12fd97efdc3c8dafdc4f7bce5952c36bf6f876421728"
+    },
+    "longc.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/longc.py",
+      "sha256": "961b2a1134f17b54242a56fa72d05fbd10fe06996b333bbfb60ca88f1c6c8810"
+    },
+    "longh.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/longh.py",
+      "sha256": "51cb9e930c3d333fdc96ee26f910110bfd7101d16b76770f6dbaceebc7ede768"
+    },
+    "pair_final.py": {
+      "path": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-22/tools/pair_final.py",
+      "sha256": "3a3c48207c1079dbe10953fe194416588c25291d87bbd4d59b629589dd67ed0f"
+    }
+  },
+  "watchdog_seconds": 1513.0,
+  "whole_case_proved": true,
+  "width": {
+    "jg_log_max": [
+      "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+      "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+      "end": [
+        {
+          "max_jobs": "8",
+          "max_local_jobs": "8",
+          "requested": "8"
+        }
+      ],
+      "start": [
+        {
+          "max_jobs": "8",
+          "max_local_jobs": "8",
+          "requested": "8"
+        }
+      ]
+    },
+    "use": {
+      "engine_jobs_started": [
+        "8"
+      ],
+      "engines_started": [
+        "8"
+      ]
+    }
+  },
+  "witness_target": "pc"
+}

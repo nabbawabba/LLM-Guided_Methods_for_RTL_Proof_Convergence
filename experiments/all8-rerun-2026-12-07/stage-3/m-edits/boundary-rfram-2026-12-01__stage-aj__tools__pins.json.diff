@@ -1,0 +1,15 @@
+--- <workspace>/boundary-rfram-2026-12-01/stage-aj/tools/pins.json	2026-12-03 03:02:55
++++ <workspace>/all8-rerun-2026-12-07/stage-3/m/boundary-rfram-2026-12-01/stage-aj/tools/pins.json	2026-12-07 23:25:05
+@@ -1,9 +1,9 @@
+ {
+  "stage-ag/tools/ag_con.py": "dba0e85ce1b071135954160504a53be68ad54ff877ba18941ff572003b0246d4",
+- "stage-ag/tools/ag_g.py": "008f680bafa71b1b967532afa16236e3c15eb4e43b39703079049d290d5e6c01",
++ "stage-ag/tools/ag_g.py": "9fc1fdbb0cc494e946614db563931a53262d8ba7c422a6ad47fa8505362d36df",
+  "stage-ag/tools/ag_show.py": "35d23e0a73ca50cd3b38302bfef0db0088c2082c3e0e1bc84ccc5a61689fd3be",
+  "stage-ag/tools/pins.json": "c9d1d1d0eeaa568504b0f47b6c92fe9bba8d31387a11d56df005fdba8acc1c32",
+  "stage-ag/tools/server/ag_attrib.py": "2f92645feb4ffe635320665271fa42d63cb89704c812277167a2f883924988b8",
+- "stage-ag/tools/server/agaudit_tail.py": "f85b012b8acfa5fd2161fb14df286b0bc1d62be287d13fc7a6d1dbbc968824c3",
+- "stage-ag/tools/server/bgcl8g.py": "a96a39a052a53a86a621d7ba9023b800ab19f2138a5e3ba1b82d2e7985cd431c"
++ "stage-ag/tools/server/agaudit_tail.py": "0e320548dafbc82e49f1d0f29bcf1520e00273b92f18593d975668afb8f7c7a3",
++ "stage-ag/tools/server/bgcl8g.py": "6f37757a25e409a544c9550e75509e11a96439323b31fc30dc0ab4bfd0f60eb2"
+ }

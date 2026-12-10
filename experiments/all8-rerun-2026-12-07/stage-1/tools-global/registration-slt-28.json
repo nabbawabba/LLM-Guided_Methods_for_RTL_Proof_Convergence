@@ -1,0 +1,7 @@
+{
+ "reason": "slt-25 stopped at child-sst with witness_target_mismatch (target pc, sst_target rd): a tool fault (the core chose the child's driving target from the retry outcomes, ignoring the P0 switch); repeated once with the next free draw id, on core e2aa201 (--drive-past-p0-proved)",
+ "repeats": "slt-25",
+ "root": "slt-28",
+ "series": "bh-only",
+ "slt_25_record": "tools-global/roots/slt-25/client/cells/a8-g-slt-25/cell.json (kept, not used)"
+}

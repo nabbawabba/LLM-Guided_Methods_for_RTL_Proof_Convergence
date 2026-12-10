@@ -1,0 +1,174 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T093209Z-serv_hierarchy-serv_insn_add-cut_final-f65b1734aed0": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "12"
+     ],
+     "engines_started": [
+      "12"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8-c-add-23-cut-1334s/cut",
+    "label": "serv_hierarchy-serv_insn_add-cut_final",
+    "run_id": "20261208T093209Z-serv_hierarchy-serv_insn_add-cut_final-f65b1734aed0"
+   }
+  ],
+  "learning_calls": 5,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_212a6e27bddb"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-add-23-cut-1334s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2",
+    "civ_ih_3",
+    "civ_ih_4"
+   ],
+   "problems": [],
+   "run_id": "20261208T093209Z-serv_hierarchy-serv_insn_add-cut_final-f65b1734aed0",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8-m2c-add-23",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 213.89591598510742,
+  "F_record": 428.7448529172689,
+  "F_seen": 440.22565507888794,
+  "credit": {
+   "full_case_credited": true,
+   "pc": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 1553.3282150039672,
+    "seconds_from_tool_start": 1111.801,
+    "sources": {
+     "final": 1553.3282150039672,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 1553.3282150039672,
+    "time_source": "on_determined"
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 448.2722150039673,
+    "seconds_from_tool_start": 6.745,
+    "sources": {
+     "final": 448.2722150039673,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 448.2722150039673,
+    "time_source": "on_determined"
+   }
+  },
+  "d_seconds": 8.491947174072266,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_decode_matches_rvfi_insn",
+     "certificate_sha256": "c1d3592fd54e20429fc62bddf5d5c0d811d66dbd1ce203f47a5b46059fdb1e13",
+     "direct_run_id": "20261208T092808Z-serv_hierarchy-serv_insn_add-global_h_proof_H1-f9a58f3f593d",
+     "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.rvfi_insn[26]))",
+     "helper_key": "723e7d6a825538d4470171536f3281e44cf63c34eaee9ae1ecbe04326b4f4697",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_immdec_addr_matches_rvfi_insn",
+     "certificate_sha256": "d57e7120f24631da60f1b254002874f8288b2d19c4fa0b80909fb3fa18e4c716",
+     "direct_run_id": "20261208T092816Z-serv_hierarchy-serv_insn_add-global_h_proof_H2-31f6961c0565",
+     "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((!(wrapper.uut.cpu.rvfi_insn[4] || (wrapper.uut.cpu.rvfi_insn[6] && wrapper.uut.cpu.rvfi_insn[2]) || (!wrapper.uut.cpu.rvfi_insn[5] && !wrapper.uut.cpu.rvfi_insn[2])) || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == wrapper.uut.cpu.rvfi_insn[11:7])) && ((wrapper.uut.cpu.rvfi_insn[6:2] != 5'b01100) || ((wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[8:4] == wrapper.uut.cpu.rvfi_insn[19:15]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm24_20 == wrapper.uut.cpu.rvfi_insn[24:20]))))",
+     "helper_key": "71bca8b0f8b770e8735efb1890478d88b9d24b43b1098ba05469e752c0b568a4",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_3",
+     "batch": "child",
+     "candidate_id": "h_fetch_wait_is_idle",
+     "certificate_sha256": "2b89eaa108b573c3b01510ff17612f0d26808615949beb8428a4f753643010e2",
+     "direct_run_id": "20261208T093140Z-serv_hierarchy-serv_insn_add-global_h_proof_H1-f8626f40b69a",
+     "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'b0000) && (wrapper.uut.cpu.state.o_cnt == 3'b000) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)",
+     "helper_key": "54aee267efb3b387a2e183686adeac156ac87ad56e6cb53f335c875609cc563b",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_4",
+     "batch": "child",
+     "candidate_id": "h_no_irq_and_cnt_consistent",
+     "certificate_sha256": "ef58e11f7486cfdd3fdf5d48a5e8352f2ae101d75427b9a73dc98eee7c005d73",
+     "direct_run_id": "20261208T093149Z-serv_hierarchy-serv_insn_add-global_h_proof_H2-fd95a832f1b8",
+     "expression": "wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'b0000) || (wrapper.uut.cpu.state.o_cnt == 3'b000)))",
+     "helper_key": "95a74082042f8a8fbe3e2cbc80944c8e617001f2a3939ca5af3a369658e663c7",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 428.7448529172689,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T093206Z-serv_hierarchy-serv_insn_add-global_fresh_final-d8f11858022b"
+  },
+  "notes": []
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2",
+   "civ_ih_3",
+   "civ_ih_4"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "a6a499a9652890c419f57cd1cf814df61937024a9c02634c348ee2808011b189",
+  "before": "a6a499a9652890c419f57cd1cf814df61937024a9c02634c348ee2808011b189"
+ },
+ "utc": "2026-12-08T09:51:33Z"
+}

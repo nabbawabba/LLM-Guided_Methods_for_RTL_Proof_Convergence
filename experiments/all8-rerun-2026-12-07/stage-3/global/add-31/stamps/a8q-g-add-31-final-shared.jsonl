@@ -1,0 +1,8 @@
+{"argv": ["run", "--ws", "<site-root>", "--case", "add", "--server-cell", "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/add-31/a8q-g-add-31", "--driving", "rd", "--branch", "shared", "--expect", "h_decode_matches_rvfi_insn", "--expect", "h_no_update_rd_at_cnt_done", "--expect-child", "h_no_ibus_cyc_while_counting", "--expect-child", "h_init_done_consistent", "--remaining", "1310.854", "--reserve", "25.0"], "cell": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/add-31/a8q-g-add-31", "event": "wrapper_start", "final_dir": "final-shared", "note": "Stage L determination stamps; elapsed = seen - wrapper_start", "t": 1796731865.8234525}
+{"event": "run_dir", "run_dir": "<site-root>/artifacts/runs/20261208T121114Z-serv_hierarchy-serv_insn_add-global_fresh_final-cb136c3a5a79", "run_id": "20261208T121114Z-serv_hierarchy-serv_insn_add-global_fresh_final-cb136c3a5a79", "t": 1796731875.5801327}
+{"event": "log", "line": "INFO (IPF036): Starting proof on task: \"<embedded>\", 2 properties to prove with 0 already proven/unreachable", "t": 1796731877.087609}
+{"event": "log", "line": "INFO (IPF057): 2.0.Hp: The property \"testbench.checker_inst.o_rd_wdata_match\" was proven in 7.53 s.", "t": 1796731885.1171746}
+{"event": "log", "line": "INFO (IPF057): 2.0.Hp: The property \"testbench.checker_inst.o_pc_wdata_match\" was proven in 167.74 s.", "t": 1796732045.089673}
+{"event": "log", "line": "INFO (IPF144): 2: Initiating shutdown of proof [167.75 s]", "t": 1796732045.089673}
+{"event": "log", "line": "INFO (IPF059): 2: Completed proof on task: \"<embedded>\"", "t": 1796732045.5951538}
+{"event": "wrapper_end", "t": 1796732050.1045969}

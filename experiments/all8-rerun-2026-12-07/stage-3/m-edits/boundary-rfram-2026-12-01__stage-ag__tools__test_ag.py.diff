@@ -1,0 +1,26 @@
+--- <workspace>/boundary-rfram-2026-12-01/stage-ag/tools/test_ag.py	2026-12-03 00:21:25
++++ <workspace>/all8-rerun-2026-12-07/stage-3/m/boundary-rfram-2026-12-01/stage-ag/tools/test_ag.py	2026-12-07 22:46:27
+@@ -284,7 +284,8 @@
+         self.record["stages"][label] = {}
+         if label.endswith("-init"):
+             self.init_args = [str(a) for a in args]
+-            return {"out": "x", "h_proof_jobs": 8}
++            return {"out": "x", "h_proof_jobs": 8, "consumer_jobs": getattr(self, "flow_consumer", 8)}
++        self.record["stages"][label] = {"call": {"engine_jobs": getattr(self, "width", 8), "clean": True}}
+         return dict(self.sst)
+ 
+ 
+@@ -315,9 +316,10 @@
+         self.assertFalse(info["requested"])
+         self.assertEqual(c.steps, ["ag3-init", "ag3-sst"])
+         self.assertEqual(c.init_args[c.init_args.index("--parent") + 1], "/S/cell/child")
+-        self.assertEqual(c.init_args[-8:], ["--h-batch-cap", "4", "--batch", "3", "--sst-depth", "3",
+-                                            "--h-proof-jobs", "8"])
+-        self.assertEqual(c.record["portable"]["init"]["ag3-init"], {"out": "x", "h_proof_jobs": 8})
++        self.assertEqual(c.init_args[-10:], ["--h-batch-cap", "4", "--batch", "3", "--sst-depth", "3",
++                                             "--h-proof-jobs", "8", "--consumer-jobs", "8"])
++        self.assertEqual(c.record["portable"]["init"]["ag3-init"], {"out": "x", "h_proof_jobs": 8, "consumer_jobs": 8})
++        self.assertEqual(c.record["ag"]["widths"], {"ag3-sst": 8})
+ 
+     def test_new_cti_goes_on(self):
+         c = StepCell(self.SST)

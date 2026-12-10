@@ -1,0 +1,17 @@
+--- <workspace>/boundary-rfram-2026-12-01/stage-ag/tools/server/agaudit_tail.py	2026-12-03 00:15:30
++++ <workspace>/all8-rerun-2026-12-07/stage-3/m/boundary-rfram-2026-12-01/stage-ag/tools/server/agaudit_tail.py	2026-12-07 22:39:25
+@@ -32,8 +32,13 @@
+             script = g.p_script(job, helpers)
+             on_disk = (out / "retry" / "script.tcl").read_bytes()
+             result, manifest = cti.reread(out / "retry")
++            # all-8 (stage-3): re-derived against the run's declared consumer width, as serv_global.retry does; a
++            # retry not declared at 8 is a problem here (no credit from it)
++            jobs = g.c_jobs(record)
+             problems, version = g.connected_checks(result, manifest, out / "retry" / "script.tcl",
+-                                                   g.label(job, "retry"))
++                                                   g.label(job, "retry"), jobs=jobs)
++            if jobs != 8:
++                problems.append(f"all-8: the run declares consumer_jobs {jobs!r}, not 8")
+             events = result.get("events") or []
+             problems += cti.roster_problems(events, list(h.TARGETS.values()),
+                                             list(h.ASSUMPTIONS) + [cti.embedded(x["assume"]) for x in helpers])

@@ -1,0 +1,147 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T100736Z-serv_hierarchy-serv_insn_sb-cut_final-35b96734cc05": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "8"
+     ],
+     "engines_started": [
+      "8"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8-c-sb-23-cut-1518s/cut",
+    "label": "serv_hierarchy-serv_insn_sb-cut_final",
+    "run_id": "20261208T100736Z-serv_hierarchy-serv_insn_sb-cut_final-35b96734cc05"
+   }
+  ],
+  "learning_calls": 1,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/finals-m2c/a8-c-sb-23-cut-1518s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2"
+   ],
+   "problems": [],
+   "run_id": "20261208T100736Z-serv_hierarchy-serv_insn_sb-cut_final-35b96734cc05",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8-m2c-sb-23",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 90.43214702606201,
+  "F_record": 251.9673872049898,
+  "F_seen": 255.7187478542328,
+  "credit": {
+   "full_case_credited": true,
+   "pc": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 251.53795391507447,
+    "sources": {
+     "final": 267.18598097610476,
+     "learner": null,
+     "prefix": 251.53795391507447
+    },
+    "stage": "prefix_retry",
+    "t": 251.53795391507447
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 69.07338178902864,
+    "sources": {
+     "final": 264.93898097610474,
+     "learner": 78.5735212508589,
+     "prefix": 69.07338178902864
+    },
+    "stage": "prefix_p0",
+    "t": 69.07338178902864
+   }
+  },
+  "d_seconds": 8.660661458969116,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_valid_cnt_wrapped",
+     "certificate_sha256": "ec2ebea9ac49698bf38a2923b00aad96216e6fddbafbfa2eaef6e48311e5b063",
+     "direct_run_id": "20261208T100625Z-serv_hierarchy-serv_insn_sb-global_h_proof_H1-8f59058ac8eb",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 0)",
+     "helper_key": "5781d35d483ba6209b487922abda86044094a4a34c39c159f5fca7726ea2741d",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_valid_idle_pc_sync",
+     "certificate_sha256": "901a5c17bad69253b01cb1fc3ef046b06c245ee5a99c2c22f787874955678dfd",
+     "direct_run_id": "20261208T100633Z-serv_hierarchy-serv_insn_sb-global_h_proof_H2-0b4ebd41362e",
+     "expression": "(!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.ctrl_pc_en)) && (wrapper.uut.cpu.i_rst || wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))",
+     "helper_key": "6d8ac44b98ec47772d4e6e7945dff4657ca2143d152ad2650258f0041dbb1b18",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 251.9673872049898,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T100734Z-serv_hierarchy-serv_insn_sb-global_fresh_final-9510dfbdd90f"
+  },
+  "notes": [
+   "credit rd prefix: recorded None, final record 69.07338178902864",
+   "credit pc prefix: recorded None, final record 251.53795391507447"
+  ]
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "a6f1fe6721f05a62827f9bea5df7ab060b6344e152ab068facb76e9a1294dceb",
+  "before": "a6f1fe6721f05a62827f9bea5df7ab060b6344e152ab068facb76e9a1294dceb"
+ },
+ "utc": "2026-12-08T10:09:34Z"
+}

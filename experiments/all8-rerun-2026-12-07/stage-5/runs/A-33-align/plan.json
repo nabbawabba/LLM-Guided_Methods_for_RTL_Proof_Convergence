@@ -1,0 +1,89 @@
+{
+ "call_sh_sha256": "b87b2c934f4fc7c4408238493c0d5b404ca7592d7cd047d4d0d704df8589d0ce",
+ "civ_tcl_sha256": "8773f23a1f72cdcd57c36f0273b7a58ba02edd155f6add4b8d781092f13ae59d",
+ "engine_jobs": 8,
+ "final_limit_s": 300,
+ "group": "A",
+ "helper_limit_s": 60,
+ "helpers": [
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_rvfi_valid_cnt_wrapped",
+   "certificate_sha256": "ed05886e34e7ea7f8dd1e8f22b532435fe9791346c39f620cec3cf811ed7d323",
+   "sha256": "a06b20897b356514f0694fac295a69aa5cad8d1ca93358787a8df97c736c9a51",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[0]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_cnt_lsb_onehot0",
+   "certificate_sha256": "73708e488a62b774486321ab0f638cfe609f3fd0a23d85e4e03f0ca41edf6dc3",
+   "sha256": "4b4aebc3008ce2ad7b6ae3ee69c91081c260e3fe424d6af61e45c45ee735d2b1",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[1]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_no_spurious_irq",
+   "certificate_sha256": "6a0f118c90f31216c02d2395cc913fcea009e9bcef72631c550e8b085690c8b0",
+   "sha256": "ab4197dd03bf23af38da03738c86f844d2bc06a3d675b971fcd4d7380faeccd3",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[2]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_fetch_wait_idle",
+   "certificate_sha256": "9f780e2415842c2f53d8c193de44dfbd3ea68e5e60672fd26689a86f9bd747d0",
+   "sha256": "6a2537a8798965ad9a665dab54c1459305eac02e301beebc15dd6357461cd91e",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[3]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_5",
+   "batch": "batch3",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "certificate_sha256": "b015f6ad1e4748ed6ffacb01630c1d39b0aa1421320671b93000b2208b2b4f16",
+   "sha256": "5e2693900c6c8376cb39dd5611b4fea92ef1b50f8900e4696ba1e7f140088c91",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[4]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_6",
+   "batch": "batch3",
+   "candidate_id": "h_debug_pc_tracks_ibus_adr",
+   "certificate_sha256": "d96861e436b2a213e03c9618dbdcef3498ab65c23c6f984ff514faece9f7b71e",
+   "sha256": "3d5c83215f492cb9ffdedd7a3106795b74a5596ea2e74b9fd5384c0f8d24abf1",
+   "source": "stage-3/tools-global/q/roots/bge-33/client/cells/a8q-g-bge-33/final-shared.json#original.certificates[5]",
+   "unit": "bge-33"
+  },
+  {
+   "assume": "civ_gh_cert_6",
+   "batch": "batch3",
+   "candidate_id": "h_pc_word_aligned",
+   "certificate_sha256": "b8789f009a25604cca998d9005f693f2040ec0bc91f5cc694c6b2cf84cc5ce90",
+   "sha256": "d34c83aa41b761abce70201722c12504cbe0e9a54963a382755e1197834e29a8",
+   "source": "stage-3/tools-global/q/roots/bge-35/client/cells/a8q-g-bge-35/final-shared.json#original.certificates[5]",
+   "unit": "bge-35"
+  }
+ ],
+ "id": "A-33-align",
+ "left_out": null,
+ "load_tcl": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-33/a8q-g-bge-33/job/prepared/load.tcl",
+ "queue_timeout_s": 1800,
+ "schema": "stage5-run-1",
+ "script": "<site-root>/artifacts/all8-rerun-20261207/stage-5/runs/A-33-align/script.tcl",
+ "script_sha256": "a5b38748884cfecc31eb91ad3212adfc5b99fa06f6b91babf968836bd30c81c4",
+ "set": "own (6) + h_pc_word_aligned of bge-35",
+ "tag": "s5-A-33-align",
+ "template": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-35/a8q-g-bge-35/final-shared/solve/script.tcl",
+ "template_sha256": "320c1a11211dcd137e350e569aae3ac613e2a03e40663ead6fa3123a8b9417f0",
+ "tool_sha256": "dcc6d8cab98c4a6817e596b7c7ea4296407e9a2451d2a3d59ff16c18a57c1d32",
+ "unit": "bge-33",
+ "watchdog_s": 1020,
+ "worktree": "<site-root>/worktrees/all8-rerun-20261207",
+ "worktree_head": "b5c24768abec192d45da6302544593adfd7031ba"
+}

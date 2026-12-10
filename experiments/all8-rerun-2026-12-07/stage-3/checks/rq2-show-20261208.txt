@@ -1,0 +1,27 @@
+unit     req/prod    helpers/rnd   round ends               | BH RD        BH PC        whole | M3 RD        M3 PC        whole | end
+add-31   2/2         1:2,2:2       1:206,2:412              | 489          668          yes   | 509          621          yes   | child_retry:proved_under_certified_h
+         sources BH RD [prefix:child-retry] PC [stamp]  M3 RD [stamp(on_determined)] PC [stamp(on_determined)]  M3 helpers imported 4 dispatch 501 limit 1274
+xori-31  2/2         1:2,2:2       1:235,2:459              | 539          —            no    | 564          1261         yes   | child_retry:proved_under_certified_h
+         sources BH RD [prefix:child-retry] PC [-]  M3 RD [stamp(on_determined)] PC [stamp(on_determined)]  M3 helpers imported 4 dispatch 551 limit 1224
+sw-31    1/1         1:1           1:252                    | 68.6         —            no    | 68.6         —            no    | stock_fork:root
+         sources BH RD [prefix:p0] PC [-]  M3 RD [prefix_p0] PC [-]  M3 helpers imported 1 dispatch 569 limit 1206
+bge-31   4/4         1:2,2:1,3:2,4:2 1:240,2:439,3:655,4:1077 | —            —            no    | —            —            no    | cap_reached
+         sources BH RD [-] PC [-]  M3 RD [-] PC [-]  M3 helpers imported 7 dispatch 1276 limit 500
+jalr-31  4/4         1:1,2:2,3:1,4:2 1:239,2:496,3:717,4:1058 | —            308          no    | —            308          no    | cap_reached
+         sources BH RD [-] PC [prefix:retry]  M3 RD [-] PC [prefix_retry]  M3 helpers imported 6 dispatch 1190 limit 585
+add-32   2/2         1:2,2:2       1:255,2:477              | 556          820          yes   | 577          817          yes   | child_retry:proved_under_certified_h
+         sources BH RD [prefix:child-retry] PC [stamp]  M3 RD [stamp(on_determined)] PC [stamp(on_determined)]  M3 helpers imported 4 dispatch 569 limit 1207
+xori-32  2/2         1:2,2:2       1:277,2:518              | 597          858          yes   | 618          840          yes   | child_retry:proved_under_certified_h
+         sources BH RD [prefix:child-retry] PC [stamp]  M3 RD [stamp(on_determined)] PC [stamp(on_determined)]  M3 helpers imported 4 dispatch 610 limit 1166
+sw-32    3/3         1:2,2:2,3:2   1:202,2:405,3:671        | 68.8         777          yes   | 68.8         852          yes   | batch3_retry:proved_under_certified_h
+         sources BH RD [prefix:p0] PC [prefix:ag3-retry]  M3 RD [prefix_p0] PC [stamp(on_determined)]  M3 helpers imported 6 dispatch 833 limit 943
+bge-32   1/1         1:1           1:344                    | n/a (no BH final launched) n/a (no BH final launched) no    | —            —            no    | stock_fork:root
+         sources BH RD [-] PC [-]  M3 RD [-] PC [-]  M3 helpers imported 1 dispatch 542 limit 1234
+jalr-32  4/4         1:2,2:2,3:2,4:2 1:209,2:419,3:652,4:1247 | —            279          no    | —            154          no    | cap_reached
+         sources BH RD [-] PC [prefix:retry]  M3 RD [-] PC [learner]  M3 helpers imported 8 dispatch 1548 limit 228
+bge-33   4/3         1:2,2:2,3:2,4:0 1:183,2:385,3:665,4:1045 | —            —            no    | —            —            no    | cap_reached
+         sources BH RD [-] PC [-]  M3 RD [-] PC [-]  M3 helpers imported 6 dispatch 1102 limit 674
+bge-34   1/1         1:1           1:367                    | n/a (no BH final launched) n/a (no BH final launched) no    | —            —            no    | stock_fork:root
+         sources BH RD [-] PC [-]  M3 RD [-] PC [-]  M3 helpers imported 1 dispatch 469 limit 1306
+bge-35   3/3         1:2,2:2,3:2   1:233,2:463,3:739        | 821          821          yes   | 885          885          yes   | batch3_retry:proved_under_certified_h
+         sources BH RD [prefix:ag3-retry] PC [prefix:ag3-retry]  M3 RD [stamp(on_determined)] PC [stamp(on_determined)]  M3 helpers imported 6 dispatch 876 limit 900
