@@ -22,7 +22,26 @@ Jasper sessions project-wide through the shared gate.
 | `stage-5` | BGE replay: which helpers the successful BGE draw needs, and whether they close the failed draws | Jasper only: own helpers, own helpers plus the helpers found necessary, leave-one-out on the successful draw | BGE units of stage 3 (31–35) and stage 1 (22–24) | no |
 
 Each stage's `PROTOCOL.md` gives the question, the design, the validity rules, the credit rule, and the expectation
-and registered readings written before the first timed run, with every later deviation and addendum dated.
+and registered readings written before the first timed run, with every later deviation and addendum dated. The
+question numbers in the stage table are those of the study's stages; the paper numbers its questions differently.
+
+## Which folder holds which part of the paper
+
+The numbers the paper reports are collected in [`report/paper-data/`](../../report/paper-data/README.md), one table
+per part of the paper, each value with the path of its record file. The records behind them:
+
+| Part of the paper | Runs | Folder | Table in `report/paper-data/` |
+|---|---|---|---|
+| Main comparison: B0, BC, M1 | draws 41, 42, 43 (registered repeat 53 for BC ADD, XORI, SRAI, JALR) | `stage-4/` | `main-comparison.md` |
+| Main comparison: BH, M2, M3; RQ3 (combining contracts and helpers) | draws 22, 23, 24 | `stage-1/` | `main-comparison.md`, `m3-contract-session.md`, `helper-fates.md` |
+| RQ4 (the two cuts) | Cut 2: one draw per cell, December 2; Cut 1: the stage-4 draws | `../boundary-rfram-2026-12-01/stage-x/`, `stage-4/` | `rq4-two-cuts.md` |
+| RQ5 (more helper rounds) | BH and M3 with at most four rounds: draws 31, 32 (ADD, XORI, SW, JALR, BGE) and 33, 34, 35 (BGE) | `stage-3/` | `rq5-helper-rounds.md` |
+| RQ5 (replay without the model) | 22 of the 29 replay runs | `stage-5/`, `server-runs/` | `rq5-replay.md` |
+| RQ6 (sharing helpers across instructions) | BH-S and BH-S+ with the pool closed at second 600, on draws 22, 23, 24 | `stage-2/`, `server-runs/` | `rq6-sharing.md`, `rq6-pool-helpers-and-cti.md` |
+
+Not reported in the paper, kept here unchanged: BH draws 25–27 (and SLT 28) of stage 1 and everything stage 2 built
+on them; the stage-2 pools and sessions closed at second 450; the seven stage-5 runs named `-align`; draw 21 (void).
+`report/paper-data/README.md` lists these with their tables.
 
 ## Layout
 

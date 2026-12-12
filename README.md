@@ -27,9 +27,9 @@ Benchmark: the SERV RISC-V core with the riscv-formal checks for writeback data 
 - Up to four helper rounds instead of two: of 13 runs one gains a property (BGE) and none loses one; a run that uses the extra rounds starts its final proof later.
 - BGE needs two specific helpers. A replay without the LLM shows that they are necessary, that the two alone suffice, and that adding them to each of the seven failed BGE runs proves RD and PC in 37–105 s.
 - A deeper cut (`rf_ram_if`) needs a much harder contract and does not pay: learned from scratch it is not complete inside the budget; with the complete contract given, BC and M1 still prove fewer properties than at the main cut.
-- Helpers are facts about the design. Shared across the nine instructions at second 600 (BH-S), BH proves 48 of 54 over the three draws against 43 alone, with 38 % less total time and no further LLM call; with learning continued under the shared pool (BH-S+), 52 of 54.
+- Helpers are facts about the design. Shared across the nine instructions at second 600 (BH-S), BH proves 48 of 54 over the three draws against 43 alone, with no further LLM call; with learning continued under the shared pool (BH-S+), 52 of 54.
 
-[Report](report/all8-rerun-2026-12-07/REPORT.md) · [Every stored value with its record](report/all8-rerun-2026-12-07/raw/RAW-DATA.md) · [Tables](report/all8-rerun-2026-12-07/tables/)
+[Data reported in the paper](report/paper-data/README.md) · [Report of the study](report/all8-rerun-2026-12-07/REPORT.md) · [Every stored value with its record](report/all8-rerun-2026-12-07/raw/RAW-DATA.md) · [All tables](report/all8-rerun-2026-12-07/tables/)
 
 An earlier series of the same study is reported in [report/REPORT.md](report/REPORT.md) ([short version with figures](report/REPORT-SHORT.md), [summary](docs/results.md)). In that series four steps of the global helper loop ran with two engine jobs; the report above repeats every affected method with eight in every step. The method descriptions and figures of the earlier report apply unchanged.
 
@@ -37,6 +37,7 @@ An earlier series of the same study is reported in [report/REPORT.md](report/REP
 
 | Document | Purpose |
 |---|---|
+| [Data reported in the paper](report/paper-data/README.md) | The SERV numbers the paper reports, one table per part of the paper, each value with the path of its record file |
 | [Report of the rerun](report/all8-rerun-2026-12-07/REPORT.md) | Current numbers: main table, helper rounds, the BGE replay, helper sharing; generated tables and every stored value with its record |
 | [Earlier report](report/REPORT.md) | Methods, benchmark, four research questions, discussion and limitations (earlier series) |
 | [Experiments](experiments/README.md) | How each method and experiment is run, stage index, pinned commits, collected results |
@@ -55,7 +56,7 @@ src/civ/        the framework: runner, contract and helper loops, cut constructi
 tests/          offline unit tests
 examples/, benchmarks/, support/, prompts/   toy designs, SERV case manifests, Tcl support, prompt resource
 experiments/    drivers, dispatchers, readers and collected results of the reported experiments
-report/         the report, its short version and figures
+report/         the data reported in the paper (paper-data/), the report of the study with its tables, the earlier report
 docs/           design and operating documentation
 ```
 
