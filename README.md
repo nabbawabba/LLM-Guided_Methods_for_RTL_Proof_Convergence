@@ -13,7 +13,7 @@ We study whether interface contracts and CTI-guided helper invariants, both prop
 
 Decomposition follows an existing RTL instance boundary. The provider proves an interface guarantee C; the retained design may then assume C while proving its target. Every generated fact passes a witness-blocking check and an independent validity proof before it is used.
 
-## Results
+## Results on SERV
 
 Benchmark: the SERV RISC-V core with the riscv-formal checks for writeback data (RD) and next program counter (PC) of nine instructions, 18 properties in total. Each instruction has 1,800 s including all learning, eight engine jobs in every Jasper call, three draws per method. The main cut frees the outputs of the register file memory (`rf_ram`).
 
@@ -33,6 +33,23 @@ Benchmark: the SERV RISC-V core with the riscv-formal checks for writeback data 
 
 An earlier series of the same study is reported in [report/REPORT.md](report/REPORT.md) ([short version with figures](report/REPORT-SHORT.md), [summary](docs/results.md)). In that series four steps of the global helper loop ran with two engine jobs; the report above repeats every affected method with eight in every step. The method descriptions and figures of the earlier report apply unchanged.
 
+## Small benchmarks
+
+Six small multi-module designs under [`benchmarks/small/`](benchmarks/small/README.md), each needing a cross-module helper (the target alone is not inductive). `credit_fifo`, `sync_fifo`, `rr_arbiter` and `ibex_prefetch` (from lowRISC Ibex) are easy for Jasper and serve as controls; `credit_fifo_order` and `sync_fifo_data` need helpers about memory contents and are the hard cases. They are used for two questions: how the BH flow does with different models, and how the proposed helpers should be proved.
+
+- Models: the same prompt, schema and validation for Claude Opus 5.5 (Claude CLI) and for Kimi K2.5 and DeepSeek V4.1 Flash (OpenRouter backend, `src/civ/openrouter_provider.py`); three draws per case, 60 s per phase, 120 s for the final proof, eight engine jobs.
+- Helper modes (`src/civ/helper_flow.py`): each helper proved alone (the default), earlier helpers assumed, or the helpers of a round proved jointly. The last two are replays of the stored Opus answers without a model call.
+
+| Run | Hard cases proved (of 15) | Control (of 3) |
+|---|---|---|
+| Opus 5.5 | 4 | 3 |
+| Kimi K2.5 | 0 | 3 |
+| DeepSeek V4.1 Flash | 0 | 3 |
+| Opus, earlier helpers assumed (replay) | 4 (3 + 1 diverged) | – |
+| Opus, joint proof (replay) | 10 | – |
+
+[Benchmarks and checks](benchmarks/small/README.md) · [Commands, run times and expected results](REPRODUCE.md) · [BH on the small cases](benchmarks/small/flows/README.md) · [Stored results](benchmarks/small/results/)
+
 ## Read the project
 
 | Document | Purpose |
@@ -45,6 +62,8 @@ An earlier series of the same study is reported in [report/REPORT.md](report/REP
 | [Usage](docs/usage.md) | Clean-checkout quick start, server setup, entry points and request/resume operation |
 | [Proof contracts](docs/proof-contracts.md) | Evidence, initialization, replay, transfer, bridge and dependency rules |
 | [Generation](docs/generation.md) | Prompt composition, candidate schemas, model/session binding and established lessons |
+| [Small benchmarks](benchmarks/small/README.md) | The six small designs, what was checked on them, the rules that keep hints out of the prompts |
+| [Reproducing the small-benchmark experiments](REPRODUCE.md) | Setup, commands, run times, cost and expected results of the model comparison and the helper modes |
 | [Benchmarks](docs/benchmarks.md) | Toy roles, SERV structure, retained semantics and the cut boundaries |
 | [Experiment policy](docs/experiments.md) | Resource policy, cost accounting and fair comparison requirements |
 | [Roadmap](docs/roadmap.md) | Component status |
@@ -55,6 +74,7 @@ An earlier series of the same study is reported in [report/REPORT.md](report/REP
 src/civ/        the framework: runner, contract and helper loops, cut construction, model client
 tests/          offline unit tests
 examples/, benchmarks/, support/, prompts/   toy designs, SERV case manifests, Tcl support, prompt resource
+benchmarks/small/   six small multi-module designs with their flows, calibration, cut experiments and results
 experiments/    drivers, dispatchers, readers and collected results of the reported experiments
 report/         the data reported in the paper (paper-data/), the report of the study with its tables, the earlier report
 docs/           design and operating documentation
