@@ -13,6 +13,7 @@ Pointer syntax (relative to the file named in the row):
   *.json        /a/b/0           JSON pointer (RFC 6901; ~1 = '/', ~0 = '~'); a segment [k=v] selects the single
                                  list element whose field k equals v
   *.jsonl       line:N/a/b       the N-th line (1-based) of the file, then a JSON pointer into it
+  *.jsonl       lines:all        every non-empty line of the file, each parsed as JSON, as a list
   *.out         /a/b             the JSON object that starts at the first '{' of the file
   *.txt         unit:NAME#K      the K-th whitespace-separated token (1-based) of the line whose first token is NAME
 """
@@ -87,6 +88,8 @@ def read_field(root, rel, pointer):
     obj = _load(path)
     where = "%s %s" % (rel, pointer)
     if rel.endswith(".jsonl"):
+        if pointer == "lines:all":
+            return [json.loads(line) for line in obj if line.strip()]
         head, _, rest = pointer.partition("/")
         if not head.startswith("line:"):
             raise VerifyError("%s: jsonl pointer must start with line:N" % where)
@@ -283,6 +286,11 @@ def compute(formula, vals):
         if any(isinstance(v, dict) and v.get("label") == "abstract_cex_unresolved" for v in vals):
             return "not complete (false cex)"
         raise VerifyError("cex_incomplete: no operand carries abstract_cex_unresolved")
+    if name == "count_contract_rounds":  # vals[0] = every event of a guard.jsonl
+        if not isinstance(vals[0], list):
+            raise VerifyError("count_contract_rounds: operand is not a list of events")
+        return str(len([e for e in vals[0] if isinstance(e, dict) and e.get("event") == "turn_start"
+                        and e.get("kind") == "contract"]))
     if name == "len":
         return str(len(vals[0]))
     if name == "count_eq":

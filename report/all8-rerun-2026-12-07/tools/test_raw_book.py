@@ -217,6 +217,39 @@ class TestReaderAndRoundTrip(unittest.TestCase):
         ln, e = rb.Book(self.tmp.name).guard_complete(p)
         self.assertEqual(e["seq"], 3)
 
+    def _guard_rounds(self, ev):
+        p = os.path.join(self.tmp.name, "rounds.jsonl")
+        with open(p, "w") as f:
+            f.write("\n".join(json.dumps(e) for e in ev) + "\n\n")
+        return p
+
+    def test_contract_rounds(self):
+        ev = [{"event": "step_start", "seq": 1}, {"event": "step_end", "seq": 1, "monotonic": 50.0, "t0": 0.0},
+              {"event": "turn_start", "kind": "contract"}, {"event": "turn_end", "kind": "contract"},
+              {"event": "step_start", "seq": 2}, {"event": "step_end", "seq": 2, "monotonic": 90.0, "t0": 0.0},
+              {"event": "turn_start", "kind": "contract"}, {"event": "step_start", "seq": 3},
+              {"event": "step_end", "seq": 3, "monotonic": 140.4, "t0": 0.0}, {"event": "turn_start", "kind": "helper"}]
+        p = self._guard_rounds(ev)
+        self.assertEqual(len(rv.read_field(self.tmp.name, "rounds.jsonl", "lines:all")), len(ev))
+        self.assertEqual(rv.compute("count_contract_rounds", [rv.read_field(self.tmp.name, "rounds.jsonl",
+                                                                            "lines:all")]), "2")
+        self.assertEqual(rv.compute("count_contract_rounds", [[]]), "0")
+        with self.assertRaises(rv.VerifyError):
+            rv.compute("count_contract_rounds", [{"event": "turn_start"}])
+        b = rb.Book(self.tmp.name)
+        self.assertEqual(b.contract_rounds("B", "c", "add", 1, "x", p), "2")
+        row = b.rows[-1]
+        self.assertEqual((row["field"], row["formula"], row["file"]), ("lines:all", "count_contract_rounds",
+                                                                         "rounds.jsonl"))
+        rv._cache.clear()
+        self.assertEqual(rv.verify_rows([row], self.tmp.name), (1, []))
+        rv._cache.clear()
+        self.assertEqual(len(rv.verify_rows([dict(row, value="3")], self.tmp.name)[1]), 1)
+        # a contract turn_start that does not follow a step_end: the two counts differ, the builder refuses
+        p = self._guard_rounds(ev + [{"event": "step_start", "seq": 4}, {"event": "turn_start", "kind": "contract"}])
+        with self.assertRaises(rb.BookError):
+            rb.Book(self.tmp.name).contract_rounds("B", "c", "add", 1, "x", p)
+
     def test_csv_round_trip_of_writer(self):
         rows = [{k: "x" for k in rb.CSV_FIELDS}]
         rows[0]["value"] = "1,258"

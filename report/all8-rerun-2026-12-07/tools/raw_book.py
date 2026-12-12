@@ -56,7 +56,8 @@ S5_ORDER = (["B-35-all"] + ["B-35-wo%d" % k for k in range(1, 7)] + ["C-35-nec"]
             + ["A-%d-own" % u for u in (31, 32, 33, 34)] + ["D-%d-own" % u for u in (22, 23, 24)]
             + ["A-%d-align" % u for u in (31, 32, 33, 34)] + ["D-%d-align" % u for u in (22, 23, 24)]
             + ["E-%d" % u for u in (31, 32, 33, 34, 22, 23, 24)])
-PC_SIGNAL = "wrapper.uut.cpu.gen_debug.debug.pc"
+SET_CELL = {"add": "rx-bc-add-rcasf-n10-1", "bge": "rx-bc-bge-rcasf-n10-1"}  # runs that learned the Cut 2 sets
+PC_SIGNAL ="wrapper.uut.cpu.gen_debug.debug.pc"
 CTI_A = [22, 23, 24, 31, 32, 33, 34, 35]
 CSV_FIELDS = ["table", "column", "instruction", "quantity", "draw_shown", "draw_id", "value", "status", "source",
               "file", "field", "operands", "formula", "not_local", "note"]
@@ -501,6 +502,28 @@ class Book:
         return self.add(table, col, ins, "contract complete at", j, draw_id, v, "contract not complete", fresh_path,
                         P("credit", "rd"), "cex_incomplete", [(fresh_path, P("credit", "pc"))])
 
+    def contract_rounds(self, table, col, ins, j, draw_id, guard_path):
+        """Contract rounds = guard lines with event turn_start and kind contract. Refuses if this differs from the
+        number of step_end events followed (before the next step_start) by a contract turn_start, the count used by
+        paper_tables.py for rq4-cut.md."""
+        ev = self.J(guard_path)
+        n = sum(1 for _, e in ev if e.get("event") == "turn_start" and e.get("kind") == "contract")
+        steps = 0
+        for idx, (_, e) in enumerate(ev):
+            if e.get("event") != "step_end":
+                continue
+            for _, e2 in ev[idx + 1:]:
+                if e2.get("event") == "turn_start":
+                    steps += e2.get("kind") == "contract"
+                    break
+                if e2.get("event") == "step_start":
+                    break
+        if steps != n:
+            raise BookError("%s: %d contract turn_start lines but %d steps followed by a contract round"
+                            % (guard_path, n, steps))
+        return self.add(table, col, ins, "contract rounds", j, draw_id, str(n), "contract rounds taken", guard_path,
+                        "lines:all", "count_contract_rounds", note="lines with event turn_start and kind contract")
+
     def x_ids(self, ins, kind):
         scratch = None if ins not in SIX else "rx-%s-%s-rcasf-%d" % (kind, ins, 2 if ins == "add" else 1)
         given = "rx-%s-%s-rcasfs-%s-1" % (kind, ins, "add" if ins == "bge" else "bge")
@@ -523,23 +546,46 @@ class Book:
                 for cond, cid in zip(("scratch", "given"), self.x_ids(ins, kind)):
                     cname = "%s Cut 2 %s" % (col, "from scratch" if cond == "scratch" else "contract given")
                     if cid is None:
-                        for q in ("rd", "pc", "contract", "final"):
+                        for q in ("rd", "pc", "contract", "rounds", "final"):
                             B[(col, cond, ins, q)] = "n.r."
                         continue
                     fpath = os.path.join(sx, "cells", cid, "fresh.json")
                     fr = self.J(fpath)
                     if fr.get("outcome") != "completed" or fr["final"].get("label") != "final_completed":
                         raise BookError("%s: not a completed cell" % fpath)
+                    if cond == "given":
+                        want = SET_CELL["add" if ins == "bge" else "bge"]
+                        srcs = set((c.get("origin"), c.get("seed_source_cell"))
+                                   for c in fr["final"]["report"]["mapping"]["contracts"])
+                        if srcs != {("seed", want)}:
+                            raise BookError("%s: given contracts come from %s, expected %s" % (fpath, srcs, want))
                     for p in PROPS:
                         v = self._credit(fr["credit"][p])
                         B[(col, cond, ins, p)] = self.add("B", cname, ins, p.upper(), 1, cid, v, time_status(v),
                                                           fpath, P("credit", p), "credit")
                     B[(col, cond, ins, "contract")] = self.contract_value(
                         "B", cname, ins, 1, cid, fpath, os.path.join(sx, "runs", cid, "guard.jsonl"))
+                    B[(col, cond, ins, "rounds")] = (self.contract_rounds(
+                        "B", cname, ins, 1, cid, os.path.join(sx, "runs", cid, "guard.jsonl")) if cond == "scratch"
+                        else "")
                     f = fr["final"]
                     fv = whole(f["dispatch_offset"]) if f.get("launched") is True else "none (%s)" % f.get("reason")
                     B[(col, cond, ins, "final")] = self.add("B", cname, ins, "final proof starts", 1, cid, fv,
                                                             "final dispatch", fpath, P("final"), "final_start")
+        learn = []
+        for ins in ("add", "bge"):
+            cid = SET_CELL[ins]
+            fpath = os.path.join(sx, "cells", cid, "fresh.json")
+            gpath = os.path.join(sx, "runs", cid, "guard.jsonl")
+            fr = self.J(fpath)
+            if fr.get("outcome") != "completed":
+                raise BookError("%s: not a completed cell" % fpath)
+            if any(fr["credit"][p].get("label") == "abstract_cex_unresolved" for p in PROPS):
+                raise BookError("%s: a property ends with a false counterexample" % fpath)
+            col = "Cut 2 contract learning run"
+            r = self.contract_rounds("B", col, ins, 1, cid, gpath)
+            t = self.contract_value("B", col, ins, 1, cid, fpath, gpath)
+            learn.append((cid, ins, r, t))
         self.B = B
         L = ["## Table B. The two cuts", "",
              "Cut 1 (`rf_ram`): the RD / PC values are Table A's BC and M1 columns (draws 41 / 42 / 43, ‡ = "
@@ -552,7 +598,7 @@ class Book:
              "|---|---|---|---|---|---|---|---|"]
         for ins in INS:
             for q, label in (("rd", "RD"), ("pc", "PC"), ("contract", "Contract complete at (s)"),
-                             ("final", "Final proof starts (s)")):
+                             ("rounds", "Contract rounds"), ("final", "Final proof starts (s)")):
                 cells = []
                 for col in ("BC", "M1"):
                     if q == "contract":
@@ -566,8 +612,15 @@ class Book:
                 L.append("| %s | %s | %s |" % (ins.upper() if q == "rd" else "", label, " | ".join(cells)))
         L += ["", "Cut 2 cells: from scratch `rx-<bc|m1r>-<case>-rcasf-1` (ADD: `rcasf-2`; `rcasf-1` of ADD ended in an "
               "infrastructure failure of its final and is not used); contract given `rx-<bc|m1r>-<case>-rcasfs-bge-1` "
-              "(BGE: `rcasfs-add-1`).", "",
-              "### How to read a value from the records (Table B)", "",
+              "(BGE: `rcasfs-add-1`). Contract rounds are shown for the from-scratch cells only.", "",
+              "Runs that learned the contract sets given at Cut 2 (separate runs, BC only, at most ten contract rounds, "
+              "3,600 s clock): the BGE set comes from `%s` and is given to every `rcasfs-bge-1` cell; the ADD set comes "
+              "from `%s` and is given to the two `rcasfs-add-1` cells (BGE). Each given cell names the run in "
+              "`X/cells/<cell>/fresh.json`, field `/final/report/mapping/contracts/<k>/seed_source_cell` (the same "
+              "run for every given contract of the cell)." % (SET_CELL["bge"], SET_CELL["add"]), "",
+              "| Cell | Case | Contract rounds | Contract complete at (s) |", "|---|---|---|---|"]
+        L += ["| `%s` | %s | %s | %s |" % (cid, ins.upper(), r, t) for cid, ins, r, t in learn]
+        L += ["", "### How to read a value from the records (Table B)", "",
               "`X` = `boundary-rfram-2026-12-01/stage-x` (read-only), `N` = `all8-rerun-2026-12-07`.", "",
               "- **Cut 2 RD / PC**: `X/cells/<cell>/fresh.json`, field `/credit/<rd|pc>`: `credited` true -> "
               "`offset_seconds` (whole seconds, half up); `label` = `abstract_cex_unresolved` -> `false cex`; else "
@@ -582,7 +635,15 @@ class Book:
               "ends with `label` `abstract_cex_unresolved` in fresh.json `/credit/<rd|pc>`, the contract is not "
               "complete (shown `not complete (false cex)`), whatever the guard file says. For \"contract given\" the "
               "step contains the re-proof of the given laws; the time to learn the set in a separate run is not "
-              "included."]
+              "included (it is shown in the table of the runs that learned the sets).",
+              "- **Contract rounds** (Cut 2 from scratch and the runs that learned the sets): `X/runs/<cell>/"
+              "guard.jsonl`, all lines (index field `lines:all`): the number of lines whose `event` is `turn_start` "
+              "and whose `kind` is `contract`. The builder checks that this equals the number of `step_end` events "
+              "followed, before the next `step_start`, by a contract `turn_start`.",
+              "- **Runs that learned the sets**: `X/cells/<cell>/fresh.json` and `X/runs/<cell>/guard.jsonl` of "
+              "`%s` and `%s`; the run is used only if `/outcome` is `completed` and no property ends with `label` "
+              "`abstract_cex_unresolved`. Contract complete at: the rule above, on the run's own clock."
+              % (SET_CELL["add"], SET_CELL["bge"])]
         self.md.append("\n".join(L))
 
     # ============================================================ Table C
@@ -1246,6 +1307,10 @@ def crosscheck(book, tables_dir, compared=None):
                     if not new.startswith("not complete") or not m or m.group(1) != fin:
                         diffs.append("rq4-cut.md %s %s %s contract: table %s, records %s (final starts %s)" % (
                             col, cond, cur.upper(), old, new, fin))
+                    m = re.search(r"\((\d+) rounds", old)
+                    if cond == "scratch" and (not m or m.group(1) != book.B[(col, cond, cur, "rounds")]):
+                        diffs.append("rq4-cut.md %s %s %s contract rounds: table %s, records %s" % (
+                            col, cond, cur.upper(), old, book.B[(col, cond, cur, "rounds")]))
                 elif old != new:
                     diffs.append("rq4-cut.md %s %s %s contract: table %s, records %s" % (col, cond, cur.upper(), old,
                                                                                          new))
