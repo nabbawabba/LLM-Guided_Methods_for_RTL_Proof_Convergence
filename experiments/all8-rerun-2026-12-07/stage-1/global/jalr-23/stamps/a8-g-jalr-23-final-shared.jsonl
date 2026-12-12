@@ -1,8 +1,0 @@
-{"argv": ["run", "--ws", "<site-root>", "--case", "jalr", "--server-cell", "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-23/a8-g-jalr-23", "--driving", "pc", "--branch", "shared", "--expect", "h_decode_matches_rvfi_insn", "--expect", "h_jalr_insn_regs_stable", "--remaining", "1515.631", "--reserve", "25.0"], "cell": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-23/a8-g-jalr-23", "event": "wrapper_start", "final_dir": "final-shared", "note": "Stage L determination stamps; elapsed = seen - wrapper_start", "t": 1796722594.4751313}
-{"event": "run_dir", "run_dir": "<site-root>/artifacts/runs/20261208T093636Z-serv_hierarchy-serv_insn_jalr-global_fresh_final-972d4715aeac", "run_id": "20261208T093636Z-serv_hierarchy-serv_insn_jalr-global_fresh_final-972d4715aeac", "t": 1796722596.4229639}
-{"event": "log", "line": "INFO (IPF036): Starting proof on task: \"<embedded>\", 2 properties to prove with 0 already proven/unreachable", "t": 1796722598.934692}
-{"event": "log", "line": "INFO (IPF057): 2.0.Hp: The property \"testbench.checker_inst.o_pc_wdata_match\" was proven in 49.63 s.", "t": 1796722648.5757208}
-{"event": "log", "line": "INFO (IPF190): Proof stagnation was detected.", "t": 1796723146.0246863}
-{"event": "log", "line": "INFO (IPF144): 2: Initiating shutdown of proof [1489.07 s]", "t": 1796724088.3265069}
-{"event": "log", "line": "INFO (IPF059): 2: Completed proof on task: \"<embedded>\"", "t": 1796724088.8306477}
-{"event": "wrapper_end", "t": 1796724093.8437598}

@@ -1,8 +1,0 @@
-{"argv": ["run", "--ws", "<site-root>", "--case", "sw", "--server-cell", "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/sw-31/a8q-g-sw-31", "--driving", "pc", "--branch", "bh", "--expect", "h_rvfi_valid_cnt_wrapped", "--remaining", "1235.363", "--reserve", "25.0"], "cell": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/sw-31/a8q-g-sw-31", "event": "wrapper_start", "final_dir": "final-bh", "note": "Stage L determination stamps; elapsed = seen - wrapper_start", "t": 1796732151.5914109}
-{"event": "run_dir", "run_dir": "<site-root>/artifacts/runs/20261208T121552Z-serv_hierarchy-serv_insn_sw-global_fresh_final-693d0c46edd3", "run_id": "20261208T121552Z-serv_hierarchy-serv_insn_sw-global_fresh_final-693d0c46edd3", "t": 1796732153.5114036}
-{"event": "log", "line": "INFO (IPF036): Starting proof on task: \"<embedded>\", 2 properties to prove with 0 already proven/unreachable", "t": 1796732155.0189586}
-{"event": "log", "line": "INFO (IPF057): 2.0.N: The property \"testbench.checker_inst.o_rd_wdata_match\" was proven in 10.94 s.", "t": 1796732189.1367006}
-{"event": "log", "line": "INFO (IPF190): Proof stagnation was detected.", "t": 1796732596.3038158}
-{"event": "log", "line": "INFO (IPF144): 2: Initiating shutdown of proof [1209.02 s]", "t": 1796733364.4525554}
-{"event": "log", "line": "INFO (IPF059): 2: Completed proof on task: \"<embedded>\"", "t": 1796733365.4586632}
-{"event": "wrapper_end", "t": 1796733370.4701233}

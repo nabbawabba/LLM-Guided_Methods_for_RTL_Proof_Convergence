@@ -39,7 +39,7 @@ per part of the paper, each value with the path of its record file. The records 
 | RQ5 (replay without the model) | 22 of the 29 replay runs | `stage-5/`, `server-runs/` | `rq5-replay.md` |
 | RQ6 (sharing helpers across instructions) | BH-S and BH-S+ with the pool closed at second 600, on draws 22, 23, 24 | `stage-2/`, `server-runs/` | `rq6-sharing.md`, `rq6-pool-helpers-and-cti.md` |
 
-Not reported in the paper, kept here unchanged: BH draws 25–27 (and SLT 28) of stage 1 and everything stage 2 built
+Not reported in the paper; their records that the data index reads are kept here unchanged: BH draws 25–27 (and SLT 28) of stage 1 and everything stage 2 built
 on them; the stage-2 pools and sessions closed at second 450; the seven stage-5 runs named `-align`; draw 21 (void).
 `report/paper-data/README.md` lists these with their tables.
 
@@ -65,16 +65,25 @@ else in a record is changed. Host names are recorded as `eda-N.EECS.Berkeley.EDU
 
 ## Records
 
-The record files that the report's tables are generated from are stored next to the tools, at the paths they were
-written to: the global cells of stage 1 and stage 3 (`stage-N/tools-global/…/roots/<unit>/client/cells/…`: the cell
-record, every request shown to the model and its response, and the output of each helper proof call), the M3 cells
-(`stage-1/m2c/`, `stage-1/con/`), the BC and M1 cells and the B0 runs of stage 4 (`stage-4/cells/`,
-`stage-4/b0-1800-d4x/`, `stage-4/checks/`), the pools and sessions of stage 2 (`stage-2/pools/`, `stage-2/bhs/`,
-`stage-2/p2/`, `stage-2/checks/`), the replay runs of stage 5 (`stage-5/runs/`, `stage-5/checks/`), the
-determination stamps of the final proofs (`stage-N/global/<unit>/stamps/`) and the manifest and event log of the
-model-checker runs they refer to (`server-runs/`). `report/all8-rerun-2026-12-07/raw/raw-index.csv` names the file
-and field of every value shown in the report's tables, and `report/all8-rerun-2026-12-07/tools/raw_verify.py`
-re-reads them.
+The tree holds the record files that the reported values are read from, next to the tools, at the paths they were
+written to: the cell records of the global cells of stage 1 and stage 3
+(`stage-N/tools-global/…/roots/<unit>/client/cells/…`, with the output of the helper proof calls and the model
+responses that a reported value is read from), the M3 cells (`stage-1/m2c/`, `stage-1/con/`), the BC and M1 cells and
+the B0 runs of stage 4 (`stage-4/cells/`, `stage-4/b0-1800-d4x/`, `stage-4/checks/`), the pools and sessions of
+stage 2 (`stage-2/pools/`, `stage-2/bhs/`, `stage-2/p2/`, `stage-2/checks/`), the replay runs of stage 5
+(`stage-5/runs/`, `stage-5/checks/`), the determination stamps of the final proofs
+(`stage-N/global/<unit>/stamps/`) and the manifest and event log of the model-checker runs they refer to
+(`server-runs/`). `report/all8-rerun-2026-12-07/raw/raw-index.csv` names the file and field of every value shown in
+the report's tables, `report/all8-rerun-2026-12-07/tools/raw_verify.py` re-reads them, and
+`report/all8-rerun-2026-12-07/tools/raw_book.py` rebuilds the index from these files.
+
+The files of a run folder that the index and its generator do not read are not in the tree: most requests shown to
+the model and their responses, the per-step command, status and result files of the drivers, audits, telemetry and
+per-cell reader reports. The complete run folders are in this repository's history at commit `5f66e0e`. Three
+things need that complete tree: rebuilding the report's tables and `REPORT.md` with
+`report/all8-rerun-2026-12-07/tools/make_tables.py`, which reads the whole run folders and refuses to run without
+them; and the stage unit tests and the stage-3 rehearsal, which read stored records that are not all in the
+tree.
 
 ## How the tools find the older stages
 
@@ -100,5 +109,5 @@ check that the returned `flow.json` and `job.json` declare 8 and stop a cell at 
 width. Commit ids named in the drivers (for example b5c2476 for the global cells, 1b2a138 for the M3 contract
 learner, 3bccd14 for BC and M1, 55e06332 for B0) are the commits the runs used. The stages have no-model modes
 (rehearsal on stored responses, plan checks, dry runs), used before the timed runs. The unit tests and the stage-3
-rehearsal read stored records of this study and of earlier stages (Stage AE, AI, AW, O, P, U); those records are
-included at their original paths below `experiments/`.
+rehearsal read stored records of this study and of earlier stages (Stage AE, AI, AW, O, P, U); the complete set of
+those records is in the tree of commit `5f66e0e`, at their original paths below `experiments/`.

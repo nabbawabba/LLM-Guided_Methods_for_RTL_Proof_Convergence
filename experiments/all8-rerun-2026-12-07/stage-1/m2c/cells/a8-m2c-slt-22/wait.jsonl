@@ -1,7 +1,0 @@
-{"bh_host": "eda-3", "case_clock": null, "event": "claimed", "poll_host": "eda-3", "utc": "2026-12-08T09:15:54Z", "waiter": "v2"}
-{"case_clock": 69.07096195220947, "event": "global_t0", "t0_utc": "2026-12-08T09:15:54Z", "utc": "2026-12-08T09:17:03Z"}
-{"case_clock": 251.4637999534607, "event": "C_seen", "learner_clock": {"launcher_end_offset": 201.36273737438023, "learning_end_epoch": 1796721574.062568, "learning_end_utc": "2026-12-08T09:19:34.062568+00:00", "learning_seconds": 214.1010150425136, "ok": true, "t0_epoch": 1796721359.9615529, "t0_utc": "2026-12-08T09:15:59.961552Z"}, "utc": "2026-12-08T09:20:05Z"}
-{"F_file": 382.6036169528961, "case_clock": 384.3061349391937, "event": "F_file", "final_dir": "final-shared", "final_host": "eda-1", "final_host_visible": true, "final_host_visible_after": 0.008481025695800781, "lateness": 0.9430191516876221, "mtime_epoch": [1796721736.600617, 1796721736.603617], "poll_host": "eda-3", "utc": "2026-12-08T09:22:18Z"}
-{"case_clock": 384.30813789367676, "event": "F_seen", "final_dir": "final-shared", "n_certificates": 2, "utc": "2026-12-08T09:22:18Z"}
-{"case_clock": 385.7728519439697, "dispatch": 385.7726819515228, "event": "dispatch", "limit": 1390, "offset": 384.7740578651428, "utc": "2026-12-08T09:22:19Z"}
-{"case_clock": 399.6862599849701, "event": "final_end", "label": "final_completed", "utc": "2026-12-08T09:22:33Z"}

@@ -1,7 +1,0 @@
-{"argv": ["final", "--ws", "<site-root>", "--case", "bge", "--server-cell", "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-32/a8q-g-bge-32", "--driving", "pc", "--branch", "m2", "--expect", "h_decode_matches_rvfi_insn", "--run", "root", "--candidate", "h_pc_shift_consistent", "--remaining", "1345.943", "--reserve", "25.0"], "cell": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-32/a8q-g-bge-32", "event": "wrapper_start", "final_dir": "cfinal-m2", "note": "Stage L determination stamps; elapsed = seen - wrapper_start", "t": 1796735746.0754962}
-{"event": "run_dir", "run_dir": "<site-root>/artifacts/runs/20261208T131551Z-serv_hierarchy-serv_insn_bge-global_fresh_final-a57ea7f7b89d", "run_id": "20261208T131551Z-serv_hierarchy-serv_insn_bge-global_fresh_final-a57ea7f7b89d", "t": 1796735751.9620607}
-{"event": "log", "line": "INFO (IPF036): Starting proof on task: \"<embedded>\", 2 properties to prove with 0 already proven/unreachable", "t": 1796735753.9714935}
-{"event": "log", "line": "INFO (IPF190): Proof stagnation was detected.", "t": 1796736235.4299371}
-{"event": "log", "line": "INFO (IPF144): 2: Initiating shutdown of proof [1315.01 s]", "t": 1796737069.7527814}
-{"event": "log", "line": "INFO (IPF059): 2: Completed proof on task: \"<embedded>\"", "t": 1796737071.2608235}
-{"event": "wrapper_end", "t": 1796737075.2704992}

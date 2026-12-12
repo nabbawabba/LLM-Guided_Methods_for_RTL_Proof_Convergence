@@ -88,7 +88,7 @@ Use the shared runner for every Jasper invocation. It enforces a global maximum 
 
 The features added for the reported experiments (the `rf_ram` and `rf_ram_if` boundaries, the helper round cap, the divergence report and seed contracts of the contract loop, the wider engine grant) are opt-in flags that are off by default.
 
-Raw Jasper runs, logs, traces and the research notes are kept in the project archive outside Git. The records that the rerun's tables are generated from (cell records, model requests and responses, determination stamps) are stored under `experiments/all8-rerun-2026-12-07/` with site paths replaced by placeholders. On the EDA hosts the experiments use one project root, the site root (set by `CIV_SITE_ROOT` or `~/.civ_site_root`; see [experiments](experiments/README.md#site-settings)):
+Raw Jasper runs, logs, traces and the research notes are kept in the project archive outside Git. The record files that the reported values are read from (cell records, check records, determination stamps, outputs of proof calls) are stored under `experiments/` with site paths replaced by placeholders. The tree holds only the record files that the data index `report/all8-rerun-2026-12-07/raw/raw-index.csv` and its generator read; the complete run folders (every request shown to the model and its response, the drivers' per-step command and status files, audits) are in this repository's history at commit `5f66e0e`. On the EDA hosts the experiments use one project root, the site root (set by `CIV_SITE_ROOT` or `~/.civ_site_root`; see [experiments](experiments/README.md#site-settings)):
 
 ```text
 <site-root>/

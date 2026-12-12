@@ -14,7 +14,7 @@ Cut 1 frees the outputs of `rf_ram`; Cut 2 frees the outputs of `rf_ram_if`.
 
 ```text
 experiments/
-├── all8-rerun-2026-12-07/stage-*/       the rerun: protocols, tools and the records its tables are generated from
+├── all8-rerun-2026-12-07/stage-*/       the rerun: protocols, tools and the records its reported values are read from
 ├── boundary-rfram-2026-12-01/stage-*/   one folder per experiment stage behind the earlier report
 │   ├── tools/, tools-global/            drivers, server-side tools, readers, pins, unit tests
 │   ├── dispatch*.py                     launch orchestration for a whole stage
@@ -39,6 +39,11 @@ research notes kept in the project archive, not in this repository.
 
 Not in the repository: raw Jasper runs, logs and traces, model transcripts, per-cell working records and the
 research notes. They are kept in the project archive outside Git.
+
+Of the stored records, the tree holds the files that the data index
+(`report/all8-rerun-2026-12-07/raw/raw-index.csv`) and its generator read. The other files of the run folders are
+in this repository's history at commit `5f66e0e`; see
+[all8-rerun-2026-12-07/README.md](all8-rerun-2026-12-07/README.md#records).
 
 ## Site settings
 

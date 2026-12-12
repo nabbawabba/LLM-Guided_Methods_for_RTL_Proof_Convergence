@@ -1,4 +1,0 @@
-{"budget_seconds": 1300.0, "deadline": null, "event": "installed", "monotonic": 10593774.4479305, "t0": null, "unattended": "<workspace>/all8-rerun-2026-12-07/stage-1/client/src/civ/unattended.py"}
-{"budget_seconds": 1300.0, "deadline": 10595076.614342624, "definition": "monotonic entry of the first controller step (first native solve)", "event": "t0", "monotonic": 10593776.614371125, "t0": 10593776.614342624}
-{"deadline": 10595076.614342624, "event": "step_start", "monotonic": 10593776.614862084, "remaining": 1299.9994943737984, "seq": 1, "t0": 10593776.614342624, "with_response": false}
-{"consumers": ["<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-sb-23/job/phases/consumer-6a8f89354bc3"], "crossed_deadline": false, "deadline": 10595076.614342624, "event": "step_end", "monotonic": 10593846.527230917, "outcome": "unresolved_no_usable_cex", "seq": 1, "start": 10593776.614854123, "status": "finished", "t0": 10593776.614342624}
