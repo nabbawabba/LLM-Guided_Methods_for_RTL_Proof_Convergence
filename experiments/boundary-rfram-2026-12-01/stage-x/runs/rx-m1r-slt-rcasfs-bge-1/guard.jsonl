@@ -1,0 +1,4 @@
+{"budget_seconds": 1300.0, "deadline": null, "event": "installed", "monotonic": 10230558.094945958, "t0": null, "unattended": "<workspace>/boundary-rfram-2026-12-01/stage-x/client-xg/src/civ/unattended.py"}
+{"budget_seconds": 1300.0, "deadline": 10231860.434354458, "definition": "monotonic entry of the first controller step (first native solve)", "event": "t0", "monotonic": 10230560.434366416, "t0": 10230560.434354458}
+{"deadline": 10231860.434354458, "event": "step_start", "monotonic": 10230560.434672957, "remaining": 1299.999688917771, "seq": 1, "t0": 10230560.434354458, "with_response": false}
+{"consumers": ["<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-m1r-slt-rcasfs-bge-1/job/phases/consumer-ffc8dca01bb0"], "crossed_deadline": false, "deadline": 10231860.434354458, "event": "step_end", "monotonic": 10230695.272661293, "outcome": "unresolved_no_usable_cex", "seq": 1, "start": 10230560.434668666, "status": "finished", "t0": 10230560.434354458}

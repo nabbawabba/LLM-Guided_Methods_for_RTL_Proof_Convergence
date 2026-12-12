@@ -1,0 +1,140 @@
+{
+  "case_id": "serv_insn_srai",
+  "case_wall_seconds": 1494.709554165136,
+  "classification": {
+    "case_label": "proven",
+    "case_seconds_from_anchor": 1489.867,
+    "censored_at_seconds": null,
+    "engine_jobs": 8,
+    "evidence_usable": true,
+    "fairness": {
+      "console_setting": "1s * 10 ^ scan",
+      "native_time_limit_matches": true,
+      "per_property_stop_possible": false,
+      "readback_factor": "10",
+      "readback_limit": "1s",
+      "requested_limit_consistent": true,
+      "single_prove_of_both_targets": true,
+      "width_readback_matches": true
+    },
+    "problems": [],
+    "prove_result": "proven",
+    "proven_within_deadline": [
+      "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+      "<embedded>::testbench.checker_inst.o_rd_wdata_match"
+    ],
+    "run_clean": true,
+    "run_outcome": "completed",
+    "targets": {
+      "<embedded>::testbench.checker_inst.o_pc_wdata_match": {
+        "determined_epoch_ms": 1796739840216,
+        "determined_seconds_from_anchor": 1489.867,
+        "determined_time_source": "on_determined",
+        "jasper_final": {
+          "engine": "Ncustom3",
+          "event": "property",
+          "helper": "0",
+          "max_length": "infinite",
+          "min_length": "infinite",
+          "num_traces": "0",
+          "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+          "query_kind": "initialized",
+          "raw_reason": "proven",
+          "sst": "0",
+          "status": "proven",
+          "target_bound": "0",
+          "time": "252.99258708953857",
+          "trace_id": "",
+          "trace_length": "0",
+          "validity_status": "proven"
+        },
+        "jasper_time_seconds": 252.99258708953857,
+        "label": "proven",
+        "on_determined": {
+          "arguments": "determined <embedded>::testbench.checker_inst.o_pc_wdata_match 2",
+          "engine": "Ncustom3",
+          "epoch_ms": "1796739840216",
+          "event": "b0_determined",
+          "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+          "status": "proven",
+          "time": "252.99258708953857",
+          "trace_length": "0",
+          "validity_status": "proven"
+        }
+      },
+      "<embedded>::testbench.checker_inst.o_rd_wdata_match": {
+        "determined_epoch_ms": 1796738526618,
+        "determined_seconds_from_anchor": 176.269,
+        "determined_time_source": "on_determined",
+        "jasper_final": {
+          "engine": "Hp",
+          "event": "property",
+          "helper": "0",
+          "max_length": "infinite",
+          "min_length": "infinite",
+          "num_traces": "0",
+          "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+          "query_kind": "initialized",
+          "raw_reason": "proven",
+          "sst": "0",
+          "status": "proven",
+          "target_bound": "0",
+          "time": "173.35463404655457",
+          "trace_id": "",
+          "trace_length": "0",
+          "validity_status": "proven"
+        },
+        "jasper_time_seconds": 173.35463404655457,
+        "label": "proven",
+        "on_determined": {
+          "arguments": "determined <embedded>::testbench.checker_inst.o_rd_wdata_match 2",
+          "engine": "Hp",
+          "epoch_ms": "1796738526618",
+          "event": "b0_determined",
+          "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+          "status": "proven",
+          "time": "173.35463404655457",
+          "trace_length": "0",
+          "validity_status": "proven"
+        }
+      }
+    },
+    "timing": {
+      "anchor_kind": "run_start_before_prepare",
+      "anchor_to_script_start_seconds": 1.881,
+      "case_seconds": 1800.0,
+      "drain_seconds": 2.7620000764727592e-05,
+      "load_seconds": 0.665,
+      "prove_wall_seconds": 1490.11,
+      "queue_seconds": 0.011649591149762273,
+      "record_and_report_seconds": 0.028,
+      "requested_prove_limit_seconds": 1797.0,
+      "runner_elapsed_seconds": 1494.3551713370252,
+      "script_end_after_deadline_seconds": 0.0,
+      "tail_reserve_seconds": 0.0
+    }
+  },
+  "deadline_overrun_seconds": 0.0,
+  "kind": "serv_b0",
+  "launch_sha256": "023418e3b19c520a1e7d80b7f5dd3ef9ab6e9989ef91387b7f3f157210c28cb8",
+  "launch_time_integrity_errors": [],
+  "load_average_after": [
+    12.26,
+    14.66,
+    15.91
+  ],
+  "run": {
+    "artifact_sha256": {
+      "b0-report.json": "913b0b71474296dd4f7e3723a93a942d111ecbaaa15b755d9cd335d8a251ac11",
+      "console.log": "1a26e0c837443afd032963e7e96720d896ac587fb9cc77245fafe32aa04fb121",
+      "events.jsonl": "da1a028997e450645fda14e7cbd986ca542f40a43e02738ff501be6153a6b6b6",
+      "manifest.json": "1e088b6949f4b056698469d3d3078c03a96a0b8ec5a412fc14f58943be220cb4",
+      "result.json": "590f39e6a825f53725df600b9ba710b1885eab97d12098f021371c1af94bda1d",
+      "width-readback.txt": "a4c947b6609edb74b292a8c59ca0cd7667bcdf6abde8034a520de2b52215789f"
+    },
+    "run_dir": "<site-root>/artifacts/runs/20261208T135910Z-serv-b0-serv_insn_srai-ca2da2d8572b",
+    "run_id": "20261208T135910Z-serv-b0-serv_insn_srai-ca2da2d8572b"
+  },
+  "schema_version": 1,
+  "status": "admissible"
+}

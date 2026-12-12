@@ -1,0 +1,13 @@
+{
+ "cells": {
+  "slt-92": {
+   "case": "slt",
+   "cell": "a8-g-slt-92",
+   "config": "roots/slt-92/config.json",
+   "outputs": "roots/slt-92/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/rehearsal-cells/slt-92"
+  }
+ },
+ "label": "a8_gs no-model rehearsal (a8_gsr.py)",
+ "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md"
+}

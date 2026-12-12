@@ -1,0 +1,3168 @@
+{
+ "C": {
+  "b_all_proves_both": true,
+  "helpers": [
+   "h_decode_and_pc_tracking",
+   "h_pc_word_aligned"
+  ],
+  "ready": true,
+  "skip": false
+ },
+ "audits": {
+  "A-31-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:42:52Z",
+    "gate_start": "0",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "22.55 17.04 11.14",
+    "load_start": "5.78 6.21 6.36",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:10Z",
+    "tag": "s5-A-31-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 36.83,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rcnt_tracks_bit_counter",
+     "index": 2,
+     "s": 4.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_fetch_while_counting",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rvfi_valid_core_idle",
+     "index": 5,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_imm_bit1",
+     "index": 6,
+     "s": 7.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_jump",
+     "index": 7,
+     "s": 5.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 8,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump",
+    "h_pc_word_aligned"
+   ],
+   "id": "A-31-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "294.8479449748993",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "final_s": 22.19,
+     "jasper_s": "21.79795479774475",
+     "proved": true,
+     "session_s": 59.02,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223710Z-stage5-s5-A-31-align-870cecdfbc11",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (7) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "0",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "5.78",
+    "pid": "3409346",
+    "utc": "2026-12-09T22:37:10Z"
+   },
+   "tag": "s5-A-31-align",
+   "unit": "bge-31",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-31-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:42:49Z",
+    "gate_start": "1",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "24.07 17.25 11.17",
+    "load_start": "5.89 6.22 6.36",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:17Z",
+    "tag": "s5-A-31-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 25.79,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rcnt_tracks_bit_counter",
+     "index": 2,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_fetch_while_counting",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rvfi_valid_core_idle",
+     "index": 5,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_imm_bit1",
+     "index": 6,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_jump",
+     "index": 7,
+     "s": 4.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump"
+   ],
+   "id": "A-31-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "289.88976287841797",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "98.33240914344788",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223717Z-stage5-s5-A-31-own-50861e1f6baa",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (7)",
+   "started": {
+    "gate": "1",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "5.89",
+    "pid": "3410471",
+    "utc": "2026-12-09T22:37:17Z"
+   },
+   "tag": "s5-A-31-own",
+   "unit": "bge-31",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-32-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:42:44Z",
+    "gate_start": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "18.28 14.51 9.78",
+    "load_start": "5.75 5.82 5.94",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:24Z",
+    "tag": "s5-A-32-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 12.71,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 2,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "id": "A-32-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.03,
+   "result": {
+    "PC": {
+     "jasper_s": "293.5334208011627",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "294.8904550075531",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223724Z-stage5-s5-A-32-align-1d09880946b7",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "5.75",
+    "pid": "1185236",
+    "utc": "2026-12-09T22:37:24Z"
+   },
+   "tag": "s5-A-32-align",
+   "unit": "bge-32",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-32-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:42:40Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "19.52 14.69 9.81",
+    "load_start": "5.61 5.79 5.93",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:31Z",
+    "tag": "s5-A-32-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 2.69,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "id": "A-32-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "291.0096080303192",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "295.82472705841064",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223732Z-stage5-s5-A-32-own-53561ec1186a",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1)",
+   "started": {
+    "gate": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "5.61",
+    "pid": "1186337",
+    "utc": "2026-12-09T22:37:31Z"
+   },
+   "tag": "s5-A-32-own",
+   "unit": "bge-32",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-33-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:38:33Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "19.76 17.13 14.77",
+    "load_start": "14.95 15.98 14.28",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:39Z",
+    "tag": "s5-A-33-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 31.8,
+   "helpers": [
+    {
+     "id": "h_rvfi_valid_cnt_wrapped",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_cnt_lsb_onehot0",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_idle",
+     "index": 4,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 5,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_debug_pc_tracks_ibus_adr",
+     "index": 6,
+     "s": 10.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 7,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr",
+    "h_pc_word_aligned"
+   ],
+   "id": "A-33-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 16.56,
+     "jasper_s": "16.204450845718384",
+     "proved": true,
+     "session_s": 48.36,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 16.56,
+     "jasper_s": "16.204126834869385",
+     "proved": true,
+     "session_s": 48.36,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223739Z-stage5-s5-A-33-align-3127e3bd685b",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (6) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "14.95",
+    "pid": "1069868",
+    "utc": "2026-12-09T22:37:39Z"
+   },
+   "tag": "s5-A-33-align",
+   "unit": "bge-33",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-33-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:14Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "22.92 20.70 16.93",
+    "load_start": "15.84 16.13 14.35",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:46Z",
+    "tag": "s5-A-33-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 20.78,
+   "helpers": [
+    {
+     "id": "h_rvfi_valid_cnt_wrapped",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_cnt_lsb_onehot0",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_idle",
+     "index": 4,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 5,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_debug_pc_tracks_ibus_adr",
+     "index": 6,
+     "s": 9.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr"
+   ],
+   "id": "A-33-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "299.4506678581238",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "296.07708406448364",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223746Z-stage5-s5-A-33-own-c006a50ba7a2",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (6)",
+   "started": {
+    "gate": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "15.84",
+    "pid": "1071313",
+    "utc": "2026-12-09T22:37:46Z"
+   },
+   "tag": "s5-A-33-own",
+   "unit": "bge-33",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-34-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:12Z",
+    "gate_start": "6",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "30.63 22.57 16.51",
+    "load_start": "19.69 13.97 12.47",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:37:53Z",
+    "tag": "s5-A-34-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 12.73,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 2,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "id": "A-34-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "jasper_s": "289.5902669429779",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "final_s": 97.3,
+     "jasper_s": "96.95473098754883",
+     "proved": true,
+     "session_s": 110.02,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223753Z-stage5-s5-A-34-align-a545968f9a95",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "6",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load": "19.69",
+    "pid": "3321493",
+    "utc": "2026-12-09T22:37:53Z"
+   },
+   "tag": "s5-A-34-align",
+   "unit": "bge-34",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "A-34-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:10Z",
+    "gate_start": "7",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "30.63 22.57 16.51",
+    "load_start": "18.84 13.89 12.45",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:38:01Z",
+    "tag": "s5-A-34-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 2.71,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "id": "A-34-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "294.7617678642273",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "297.03309202194214",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223801Z-stage5-s5-A-34-own-bfc3976f1a98",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1)",
+   "started": {
+    "gate": "7",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load": "18.84",
+    "pid": "3323368",
+    "utc": "2026-12-09T22:38:01Z"
+   },
+   "tag": "s5-A-34-own",
+   "unit": "bge-34",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-all": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:39:58Z",
+    "gate_start": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "23.10 18.76 15.55",
+    "load_start": "19.64 17.28 14.87",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:38:51Z",
+    "tag": "s5-B-35-all",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 28.8,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 9.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 5,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 6,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-all",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "final_s": 32.13,
+     "jasper_s": "31.768112182617188",
+     "proved": true,
+     "session_s": 60.93,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 32.12,
+     "jasper_s": "31.7677800655365",
+     "proved": true,
+     "session_s": 60.93,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T223851Z-stage5-s5-B-35-all-1cd22d9ad565",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all six",
+   "started": {
+    "gate": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "19.64",
+    "pid": "1084293",
+    "utc": "2026-12-09T22:38:51Z"
+   },
+   "tag": "s5-B-35-all",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo1": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:41:07Z",
+    "gate_start": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "22.86 19.58 16.07",
+    "load_start": "22.85 18.78 15.58",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:40:03Z",
+    "tag": "s5-B-35-wo1",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 26.76,
+   "helpers": [
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 1,
+     "s": 9.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 2,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-wo1",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "final_s": 30.8,
+     "jasper_s": "30.43870186805725",
+     "proved": true,
+     "session_s": 57.56,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 30.79,
+     "jasper_s": "30.438463926315308",
+     "proved": true,
+     "session_s": 57.56,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224003Z-stage5-s5-B-35-wo1-4a28d42abf9e",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_decode_matches_rvfi_insn",
+   "started": {
+    "gate": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "22.85",
+    "pid": "1097380",
+    "utc": "2026-12-09T22:40:03Z"
+   },
+   "tag": "s5-B-35-wo1",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo2": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:46:42Z",
+    "gate_start": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "23.36 21.71 18.07",
+    "load_start": "22.63 19.59 16.09",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:41:15Z",
+    "tag": "s5-B-35-wo2",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 19.77,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 2,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-wo2",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "jasper_s": "295.53310894966125",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "final_s": 14.89,
+     "jasper_s": "14.533086061477661",
+     "proved": true,
+     "session_s": 34.66,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224115Z-stage5-s5-B-35-wo2-25f152b98c2b",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_decode_and_pc_tracking",
+   "started": {
+    "gate": "7",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "22.63",
+    "pid": "1107059",
+    "utc": "2026-12-09T22:41:15Z"
+   },
+   "tag": "s5-B-35-wo2",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo3": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:51Z",
+    "gate_start": "6",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "16.50 14.75 10.18",
+    "load_start": "18.28 14.51 9.78",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:42:49Z",
+    "tag": "s5-B-35-wo3",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 24.78,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-wo3",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 30.91,
+     "jasper_s": "30.51533079147339",
+     "proved": true,
+     "session_s": 55.69,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 30.9,
+     "jasper_s": "30.515031814575195",
+     "proved": true,
+     "session_s": 55.69,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224249Z-stage5-s5-B-35-wo3-31d73c318b6c",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_ibus_cyc_implies_idle",
+   "started": {
+    "gate": "6",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "18.28",
+    "pid": "1219807",
+    "utc": "2026-12-09T22:42:49Z"
+   },
+   "tag": "s5-B-35-wo3",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo4": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:47Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "17.59 14.93 10.21",
+    "load_start": "16.80 14.31 9.76",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:42:56Z",
+    "tag": "s5-B-35-wo4",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 24.77,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-wo4",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_no_timer_irq",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 20.29,
+     "jasper_s": "19.929394960403442",
+     "proved": true,
+     "session_s": 45.05,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 20.28,
+     "jasper_s": "19.929122924804688",
+     "proved": true,
+     "session_s": 45.05,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224256Z-stage5-s5-B-35-wo4-a78ea93993a2",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_fetch_retire_protocol",
+   "started": {
+    "gate": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "16.80",
+    "pid": "1220818",
+    "utc": "2026-12-09T22:42:56Z"
+   },
+   "tag": "s5-B-35-wo4",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo5": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:43:54Z",
+    "gate_start": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "18.25 16.68 11.38",
+    "load_start": "19.92 16.66 11.08",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:43:04Z",
+    "tag": "s5-B-35-wo5",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 26.79,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 11.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_pc_word_aligned"
+   ],
+   "id": "B-35-wo5",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 18.48,
+     "jasper_s": "18.11385202407837",
+     "proved": true,
+     "session_s": 45.26,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 18.47,
+     "jasper_s": "18.113574028015137",
+     "proved": true,
+     "session_s": 45.26,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224304Z-stage5-s5-B-35-wo5-472f34075c74",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_no_timer_irq",
+   "started": {
+    "gate": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "19.92",
+    "pid": "3450589",
+    "utc": "2026-12-09T22:43:04Z"
+   },
+   "tag": "s5-B-35-wo5",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "B-35-wo6": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:48:35Z",
+    "gate_start": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "21.62 19.39 13.87",
+    "load_start": "19.28 16.58 11.08",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:43:11Z",
+    "tag": "s5-B-35-wo6",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 17.77,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_ibus_cyc_implies_idle",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_retire_protocol",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_timer_irq",
+     "index": 5,
+     "s": 2.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq"
+   ],
+   "id": "B-35-wo6",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_ibus_cyc_implies_idle",
+    "h_fetch_retire_protocol",
+    "h_no_timer_irq"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "298.5245130062103",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "296.5600140094757",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224311Z-stage5-s5-B-35-wo6-c33c5c27a3a0",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "all but h_pc_word_aligned",
+   "started": {
+    "gate": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "19.28",
+    "pid": "3451878",
+    "utc": "2026-12-09T22:43:11Z"
+   },
+   "tag": "s5-B-35-wo6",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "C-35-nec": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:51:50Z",
+    "gate_start": "0",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "9.92 11.60 10.66",
+    "load_start": "8.13 11.89 10.66",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:50:34Z",
+    "tag": "s5-C-35-nec",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 18.73,
+   "helpers": [
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 1,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 2,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "C-35-nec",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "final_s": 51.67,
+     "jasper_s": "51.31656098365784",
+     "proved": true,
+     "session_s": 70.39,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 51.66,
+     "jasper_s": "51.316264152526855",
+     "proved": true,
+     "session_s": 70.38,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T225034Z-stage5-s5-C-35-nec-2765c4e89282",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "necessary alone: h_decode_and_pc_tracking, h_pc_word_aligned",
+   "started": {
+    "gate": "0",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "8.13",
+    "pid": "1270283",
+    "utc": "2026-12-09T22:50:34Z"
+   },
+   "tag": "s5-C-35-nec",
+   "unit": "bge-35",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-22-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:48:38Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "15.51 19.22 17.57",
+    "load_start": "22.37 20.63 16.92",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:43:18Z",
+    "tag": "s5-D-22-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 12.72,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 2,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "id": "D-22-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "jasper_s": "289.4431710243225",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "final_s": 76.62,
+     "jasper_s": "76.27057480812073",
+     "proved": true,
+     "session_s": 89.33,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224318Z-stage5-s5-D-22-align-51544cfa26ad",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "22.37",
+    "pid": "1124921",
+    "utc": "2026-12-09T22:43:18Z"
+   },
+   "tag": "s5-D-22-align",
+   "unit": "bge-22",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-22-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:48:57Z",
+    "gate_start": "5",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "26.78 24.71 19.18",
+    "load_start": "21.58 21.31 16.34",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:43:48Z",
+    "tag": "s5-D-22-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 2.72,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "id": "D-22-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "jasper_s": "296.60159707069397",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "298.1010730266571",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224348Z-stage5-s5-D-22-own-e4752c886bef",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1)",
+   "started": {
+    "gate": "5",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load": "21.58",
+    "pid": "3391333",
+    "utc": "2026-12-09T22:43:48Z"
+   },
+   "tag": "s5-D-22-own",
+   "unit": "bge-22",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-23-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:44:50Z",
+    "gate_start": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "16.06 14.84 10.49",
+    "load_start": "15.50 14.57 10.15",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:43:55Z",
+    "tag": "s5-D-23-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 25.76,
+   "helpers": [
+    {
+     "id": "h_fetch_decode_consistent",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_decode_pc_consistent",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_irq_trap_source_consistent",
+     "index": 4,
+     "s": 10.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 9.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent",
+    "h_pc_word_aligned"
+   ],
+   "id": "D-23-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 21.25,
+     "jasper_s": "20.873451948165894",
+     "proved": true,
+     "session_s": 47.01,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 21.24,
+     "jasper_s": "20.87317395210266",
+     "proved": true,
+     "session_s": 47.0,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224355Z-stage5-s5-D-23-align-fb9c44456ca8",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (4) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "4",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "15.50",
+    "pid": "1228996",
+    "utc": "2026-12-09T22:43:55Z"
+   },
+   "tag": "s5-D-23-align",
+   "unit": "bge-23",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-23-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:49:26Z",
+    "gate_start": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "12.53 13.46 11.04",
+    "load_start": "14.66 14.41 10.12",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:44:02Z",
+    "tag": "s5-D-23-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 15.77,
+   "helpers": [
+    {
+     "id": "h_fetch_decode_consistent",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_decode_pc_consistent",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_irq_trap_source_consistent",
+     "index": 4,
+     "s": 9.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent"
+   ],
+   "id": "D-23-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "297.5202920436859",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "296.50438690185547",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224402Z-stage5-s5-D-23-own-20415dda70c8",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (4)",
+   "started": {
+    "gate": "5",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "14.66",
+    "pid": "1230178",
+    "utc": "2026-12-09T22:44:02Z"
+   },
+   "tag": "s5-D-23-own",
+   "unit": "bge-23",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-24-align": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:49:33Z",
+    "gate_start": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "16.22 18.30 13.85",
+    "load_start": "16.94 16.46 11.39",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:44:10Z",
+    "tag": "s5-D-24-align",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 17.74,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_timer_irq",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_quiescent",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 4,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent",
+    "h_pc_word_aligned"
+   ],
+   "id": "D-24-align",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "298.421648979187",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "final_s": 15.33,
+     "jasper_s": "14.941479921340942",
+     "proved": true,
+     "session_s": 33.06,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224410Z-stage5-s5-D-24-align-549884536e46",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (3) + h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "6",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "16.94",
+    "pid": "3459711",
+    "utc": "2026-12-09T22:44:10Z"
+   },
+   "tag": "s5-D-24-align",
+   "unit": "bge-24",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "D-24-own": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T22:49:32Z",
+    "gate_start": "7",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "22.43 23.89 19.11",
+    "load_start": "22.93 21.53 16.54",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T22:44:17Z",
+    "tag": "s5-D-24-own",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 8.73,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_timer_irq",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_quiescent",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent"
+   ],
+   "id": "D-24-own",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "jasper_s": "297.89693093299866",
+     "proved": false,
+     "status": "undetermined"
+    },
+    "RD": {
+     "jasper_s": "99.53579688072205",
+     "proved": false,
+     "status": "undetermined"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T224417Z-stage5-s5-D-24-own-147ffa258c9b",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (3)",
+   "started": {
+    "gate": "7",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load": "22.93",
+    "pid": "3398306",
+    "utc": "2026-12-09T22:44:17Z"
+   },
+   "tag": "s5-D-24-own",
+   "unit": "bge-24",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-22": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:03:45Z",
+    "gate_start": "0",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "14.02 9.16 9.81",
+    "load_start": "5.13 6.44 9.14",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:01:54Z",
+    "tag": "s5-E-22",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 20.75,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 3,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-22",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 83.85,
+     "jasper_s": "83.4562931060791",
+     "proved": true,
+     "session_s": 104.6,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 83.84,
+     "jasper_s": "83.45602202415466",
+     "proved": true,
+     "session_s": 104.6,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230154Z-stage5-s5-E-22-f4a657ba51eb",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "0",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "5.13",
+    "pid": "3584890",
+    "utc": "2026-12-09T23:01:54Z"
+   },
+   "tag": "s5-E-22",
+   "unit": "bge-22",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-23": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:03:00Z",
+    "gate_start": "1",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load_end": "12.33 8.15 9.54",
+    "load_start": "5.67 6.51 9.13",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:01Z",
+    "tag": "s5-E-23",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 33.8,
+   "helpers": [
+    {
+     "id": "h_fetch_decode_consistent",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_decode_pc_consistent",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_irq_trap_source_consistent",
+     "index": 4,
+     "s": 9.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 5,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 6,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-23",
+   "notes": [],
+   "planned_helpers": [
+    "h_fetch_decode_consistent",
+    "h_fetch_decode_pc_consistent",
+    "h_no_spurious_irq",
+    "h_no_irq_trap_source_consistent",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 18.82,
+     "jasper_s": "18.421850204467773",
+     "proved": true,
+     "session_s": 52.62,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 18.81,
+     "jasper_s": "18.421545028686523",
+     "proved": true,
+     "session_s": 52.61,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230201Z-stage5-s5-E-23-7e3afccab192",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (4) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "1",
+    "host": "eda-4.EECS.Berkeley.EDU",
+    "load": "5.67",
+    "pid": "3586223",
+    "utc": "2026-12-09T23:02:01Z"
+   },
+   "tag": "s5-E-23",
+   "unit": "bge-23",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-24": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:02:54Z",
+    "gate_start": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "9.85 8.36 9.04",
+    "load_start": "5.82 7.56 8.83",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:09Z",
+    "tag": "s5-E-24",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 25.77,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_timer_irq",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_quiescent",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 4,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 5,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-24",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_no_spurious_timer_irq",
+    "h_fetch_wait_quiescent",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 11.69,
+     "jasper_s": "11.320498943328857",
+     "proved": true,
+     "session_s": 37.46,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 11.67,
+     "jasper_s": "11.320232152938843",
+     "proved": true,
+     "session_s": 37.44,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230209Z-stage5-s5-E-24-c6c1ecb75e26",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (3) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "2",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "5.82",
+    "pid": "1352158",
+    "utc": "2026-12-09T23:02:09Z"
+   },
+   "tag": "s5-E-24",
+   "unit": "bge-24",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-31": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:03:51Z",
+    "gate_start": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load_end": "11.35 9.12 9.26",
+    "load_start": "6.33 7.61 8.83",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:16Z",
+    "tag": "s5-E-31",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 45.87,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rcnt_tracks_bit_counter",
+     "index": 2,
+     "s": 4.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_fetch_while_counting",
+     "index": 3,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 4,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_rvfi_valid_core_idle",
+     "index": 5,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_imm_bit1",
+     "index": 6,
+     "s": 7.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_branch_misalign_trap_implies_jump",
+     "index": 7,
+     "s": 5.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 8,
+     "s": 8.04,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 9,
+     "s": 11.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-31",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_rcnt_tracks_bit_counter",
+    "h_no_fetch_while_counting",
+    "h_no_spurious_irq",
+    "h_rvfi_valid_core_idle",
+    "h_branch_misalign_trap_implies_imm_bit1",
+    "h_branch_misalign_trap_implies_jump",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 42.74,
+     "jasper_s": "42.34833812713623",
+     "proved": true,
+     "session_s": 88.61,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 42.74,
+     "jasper_s": "42.348057985305786",
+     "proved": true,
+     "session_s": 88.61,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230216Z-stage5-s5-E-31-42be1e8d80d2",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (7) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "3",
+    "host": "eda-2.EECS.Berkeley.EDU",
+    "load": "6.33",
+    "pid": "1353418",
+    "utc": "2026-12-09T23:02:16Z"
+   },
+   "tag": "s5-E-31",
+   "unit": "bge-31",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-32": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:04:04Z",
+    "gate_start": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "14.53 10.63 12.13",
+    "load_start": "7.54 8.36 11.65",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:24Z",
+    "tag": "s5-E-32",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 20.74,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 3,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-32",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 73.51,
+     "jasper_s": "73.15579390525818",
+     "proved": true,
+     "session_s": 94.24,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 73.5,
+     "jasper_s": "73.15550494194031",
+     "proved": true,
+     "session_s": 94.24,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230224Z-stage5-s5-E-32-da64f9136ded",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "4",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "7.54",
+    "pid": "1226594",
+    "utc": "2026-12-09T23:02:24Z"
+   },
+   "tag": "s5-E-32",
+   "unit": "bge-32",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-33": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:03:48Z",
+    "gate_start": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load_end": "15.69 10.63 12.15",
+    "load_start": "7.58 8.35 11.63",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:31Z",
+    "tag": "s5-E-33",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 40.84,
+   "helpers": [
+    {
+     "id": "h_rvfi_valid_cnt_wrapped",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_cnt_lsb_onehot0",
+     "index": 2,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_no_spurious_irq",
+     "index": 3,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_fetch_wait_idle",
+     "index": 4,
+     "s": 3.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 5,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_debug_pc_tracks_ibus_adr",
+     "index": 6,
+     "s": 9.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 7,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 8,
+     "s": 11.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-33",
+   "notes": [],
+   "planned_helpers": [
+    "h_rvfi_valid_cnt_wrapped",
+    "h_cnt_lsb_onehot0",
+    "h_no_spurious_irq",
+    "h_fetch_wait_idle",
+    "h_decode_matches_rvfi_insn",
+    "h_debug_pc_tracks_ibus_adr",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.01,
+   "result": {
+    "PC": {
+     "final_s": 29.88,
+     "jasper_s": "29.517929077148438",
+     "proved": true,
+     "session_s": 70.71,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 29.87,
+     "jasper_s": "29.517635107040405",
+     "proved": true,
+     "session_s": 70.71,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230231Z-stage5-s5-E-33-91a6992fd73d",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (6) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "5",
+    "host": "eda-3.EECS.Berkeley.EDU",
+    "load": "7.58",
+    "pid": "1227566",
+    "utc": "2026-12-09T23:02:31Z"
+   },
+   "tag": "s5-E-33",
+   "unit": "bge-33",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  },
+  "E-34": {
+   "attempt": 1,
+   "call": {
+    "end_utc": "2026-12-09T23:04:06Z",
+    "gate_start": "6",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load_end": "10.88 11.60 14.33",
+    "load_start": "8.02 11.44 14.55",
+    "runner_rc": 0,
+    "start_utc": "2026-12-09T23:02:38Z",
+    "tag": "s5-E-34",
+    "worktree_clean_end": "yes",
+    "worktree_head_end": "b5c24768abec192d45da6302544593adfd7031ba"
+   },
+   "final_limit_s": 300,
+   "helper_phase_s": 20.74,
+   "helpers": [
+    {
+     "id": "h_decode_matches_rvfi_insn",
+     "index": 1,
+     "s": 2.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_decode_and_pc_tracking",
+     "index": 2,
+     "s": 8.01,
+     "status": "proven"
+    },
+    {
+     "id": "h_pc_word_aligned",
+     "index": 3,
+     "s": 10.01,
+     "status": "proven"
+    }
+   ],
+   "helpers_not": [],
+   "helpers_proved": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "id": "E-34",
+   "notes": [],
+   "planned_helpers": [
+    "h_decode_matches_rvfi_insn",
+    "h_decode_and_pc_tracking",
+    "h_pc_word_aligned"
+   ],
+   "queue_s": 0.02,
+   "result": {
+    "PC": {
+     "final_s": 61.3,
+     "jasper_s": "60.90829515457153",
+     "proved": true,
+     "session_s": 82.04,
+     "status": "proven"
+    },
+    "RD": {
+     "final_s": 61.3,
+     "jasper_s": "60.9079852104187",
+     "proved": true,
+     "session_s": 82.04,
+     "status": "proven"
+    }
+   },
+   "run_dir": "<site-root>/artifacts/runs/20261209T230238Z-stage5-s5-E-34-9fa21fbe6901",
+   "runner_outcome": "completed",
+   "runner_rc": 0,
+   "set": "own (1) + h_decode_and_pc_tracking, h_pc_word_aligned of bge-35",
+   "started": {
+    "gate": "6",
+    "host": "eda-1.EECS.Berkeley.EDU",
+    "load": "8.02",
+    "pid": "3606930",
+    "utc": "2026-12-09T23:02:38Z"
+   },
+   "tag": "s5-E-34",
+   "unit": "bge-34",
+   "valid": true,
+   "width": {
+    "console_proofgrid_max_jobs": [
+     "8"
+    ],
+    "readback": {
+     "at=end": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     },
+     "at=start": {
+      "max_jobs": "8",
+      "max_local_jobs": "8",
+      "requested": "8"
+     }
+    },
+    "script": true
+   }
+  }
+ },
+ "base": "<site-root>/artifacts/all8-rerun-20261207/stage-5",
+ "utc": "2026-12-09T23:04:13Z"
+}

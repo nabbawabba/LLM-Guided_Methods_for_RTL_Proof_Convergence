@@ -1,5 +1,8 @@
 # LLM-learned interface contracts and CTI-guided helpers for modular formal verification
 
+> Note: the numbers below come from runs in which four steps of the global helper loop (`p0`, `sst`, `gate`, `retry`) used 2 engine jobs, while helper proofs and finals used 8.
+> The rerun with 8 engine jobs in every step is in [all8-rerun-2026-12-07/REPORT.md](all8-rerun-2026-12-07/REPORT.md).
+
 Full version. Last updated December 3, 2026, 11:17 PST. No result is pending; the experiments were closed at 09:53 PST.
 Each research question states what is compared and why, then gives one table shaped like the main table (rows =
 instruction × property, columns = the conditions compared); supporting experiments follow it.

@@ -1,0 +1,79 @@
+--- <workspace>/boundary-rfram-2026-12-01/stage-ag/tools/ag_g.py	2026-12-03 00:22:14
++++ <workspace>/all8-rerun-2026-12-07/stage-3/m/boundary-rfram-2026-12-01/stage-ag/tools/ag_g.py	2026-12-07 22:39:20
+@@ -73,6 +73,8 @@
+ AG_LABEL = re.compile(r"ag([2-6])-(.+)")
+ H_LABEL = re.compile(r"h([2-6])")
+ MAIN_TAIL = '\nif __name__ == "__main__":\n'
++A8_JOBS = 8                                                         # all-8 (stage-3): every Jasper call at 8
++A8_NATIVE_STEPS = ("sst", "gate", "retry")                          # a later batch's consumer steps (h-proof below)
+ sys.dont_write_bytecode = True
+ 
+ 
+@@ -151,15 +153,28 @@
+         m = AG_LABEL.fullmatch(label)
+         if m and m.group(2) == "init":
+             args = [str(a) for a in args]
+-            if "--h-proof-jobs" in args or "--sst-depth" in args or self.jobs != 8:
++            if "--h-proof-jobs" in args or "--sst-depth" in args or "--consumer-jobs" in args or self.jobs != A8_JOBS:
+                 raise lc.CellStop("width_binding", label=label, args=args)
+-            args = args + ["--sst-depth", str(self.AG["mg"].CHILD_DEPTH), "--h-proof-jobs", str(self.jobs)]
++            # all-8 (stage-3): the later batch states the consumer width of its parent chain (8), as the core requires
++            args = args + ["--sst-depth", str(self.AG["mg"].CHILD_DEPTH), "--h-proof-jobs", str(self.jobs),
++                           "--consumer-jobs", str(A8_JOBS)]
+             out = super().stage(label, module, args, timeout, stage_dir)
+             flow = out if isinstance(out, dict) else {}
+-            self.record["portable"]["init"][label] = {"out": flow.get("out"), "h_proof_jobs": flow.get("h_proof_jobs")}
+-            if "out" not in flow or flow.get("h_proof_jobs") != self.jobs:
+-                raise lc.CellStop("width_binding", label=label, flow_width=flow.get("h_proof_jobs"), expected=self.jobs)
++            self.record["portable"]["init"][label] = {"out": flow.get("out"), "h_proof_jobs": flow.get("h_proof_jobs"),
++                                                      "consumer_jobs": flow.get("consumer_jobs")}
++            if "out" not in flow or flow.get("h_proof_jobs") != self.jobs or flow.get("consumer_jobs") != A8_JOBS:
++                raise lc.CellStop("width_binding", label=label, flow_width=flow.get("h_proof_jobs"),
++                                  consumer_width=flow.get("consumer_jobs"), expected=A8_JOBS)
+             return out
++        if m and m.group(2) in A8_NATIVE_STEPS:                     # all-8: a later batch's SST / gate / retry at 8
++            out = super().stage(label, module, args, timeout, stage_dir)
++            call = (self.record["stages"].get(label) or {}).get("call") or {}
++            self.record["ag"].setdefault("widths", {})[label] = call.get("engine_jobs")
++            if call.get("engine_jobs") != A8_JOBS:
++                raise lc.CellStop("width_binding", label=label, call=call, expected=A8_JOBS)
++            if m.group(2) == "sst":
++                self.ag_note_sst(label, out)
++            return out
+         if m and m.group(2).startswith("h-proof-"):
+             out = super().stage(label, module, args, timeout, stage_dir)
+             call = (self.record["stages"].get(label) or {}).get("call") or {}
+@@ -171,16 +186,25 @@
+                 raise lc.CellStop("width_binding", label=label, call=call, expected=self.h_jobs)
+             return out
+         out = super().stage(label, module, args, timeout, stage_dir)
+-        if label in ("sst", "child-sst") or (m and m.group(2) == "sst"):
+-            ident = cti_identity(out)
+-            self.ag_cti[label] = ident
+-            self.record["ag"]["sst"][label] = {"verdict": (out or {}).get("verdict"), "target": (out or {}).get("target"),
+-                                               "run_id": (out or {}).get("run_id"), "cti_sha256": cti_digest(ident),
+-                                               "t": self.now()}
+-            if m and (out or {}).get("target") != self.target:
+-                raise lc.CellStop("witness_target_mismatch", target=self.target, sst_target=(out or {}).get("target"))
++        if label == "child-retry":                                  # all-8: the stage-3 child retry at 8
++            call = (self.record["stages"].get(label) or {}).get("call") or {}
++            self.record["ag"].setdefault("widths", {})[label] = call.get("engine_jobs")
++            if call.get("engine_jobs") != A8_JOBS:
++                raise lc.CellStop("width_binding", label=label, call=call, expected=A8_JOBS)
++        if label in ("sst", "child-sst"):
++            self.ag_note_sst(label, out)
+         return out
+ 
++    def ag_note_sst(self, label, out):
++        lc = self.AG["lc"]
++        ident = cti_identity(out)
++        self.ag_cti[label] = ident
++        self.record["ag"]["sst"][label] = {"verdict": (out or {}).get("verdict"), "target": (out or {}).get("target"),
++                                           "run_id": (out or {}).get("run_id"), "cti_sha256": cti_digest(ident),
++                                           "t": self.now()}
++        if AG_LABEL.fullmatch(label) and (out or {}).get("target") != self.target:
++            raise lc.CellStop("witness_target_mismatch", target=self.target, sst_target=(out or {}).get("target"))
++
+     def model_turn(self, label, request_local, purpose, targets, iteration, new_session):
+         if not (self.ag_in_batch and H_LABEL.fullmatch(label)):
+             return super().model_turn(label, request_local, purpose, targets, iteration, new_session)

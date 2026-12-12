@@ -1,0 +1,32 @@
+{
+ "d23-T600": {
+  "dropped": [],
+  "pool": [
+   "add/h_decode_matches_rvfi_insn@207.2",
+   "add/h_immdec_addr_matches_rvfi_insn@214.7",
+   "add/h_fetch_wait_is_idle@419.7",
+   "add/h_no_irq_and_cnt_consistent@428.3",
+   "xori/h_decode_matches_rvfi_insn@192.0",
+   "xori/h_decode_opcode_funct3_match@199.5",
+   "xori/h_fetch_idle_counter_onehot@404.6",
+   "xori/h_fetch_only_when_idle@414.0",
+   "srai/h_retire_cycle_ctrl@206.0",
+   "srai/h_fetch_wait_idle@214.5",
+   "srai/h_decode_matches_rvfi_insn@401.0",
+   "srai/h_no_spurious_trap@409.5",
+   "jalr/h_decode_matches_rvfi_insn@205.4",
+   "jalr/h_jalr_insn_regs_stable@212.9",
+   "sw/h_rvfi_valid_cnt_pcr@417.7",
+   "sw/h_pc_shift_track@434.2",
+   "bge/h_fetch_decode_consistent@329.7",
+   "bge/h_fetch_decode_pc_consistent@337.1",
+   "bge/h_no_spurious_irq@525.2",
+   "bge/h_no_irq_trap_source_consistent@540.7",
+   "andi/h_decode_matches_rvfi_insn@217.2",
+   "andi/h_decode_rd_ctrl_consistent@225.8",
+   "sb/h_valid_cnt_wrapped@192.0",
+   "sb/h_valid_idle_pc_sync@225.6",
+   "slt/h_decode_matches_rvfi_insn@371.1"
+  ]
+ }
+}

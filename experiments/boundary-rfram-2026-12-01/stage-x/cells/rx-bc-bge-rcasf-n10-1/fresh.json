@@ -1,0 +1,1092 @@
+{
+  "arm": "BC",
+  "case": "serv_insn_bge",
+  "cell": "rx-bc-bge-rcasf-n10-1",
+  "created_utc": "2026-12-02T22:18:52.908304+00:00",
+  "credit": {
+    "full_case_credited": false,
+    "pc": {
+      "credited": false,
+      "label": "pending",
+      "stage": "final"
+    },
+    "rd": {
+      "credited": false,
+      "label": "pending",
+      "stage": "final"
+    }
+  },
+  "events": [
+    {
+      "event": "learning_start",
+      "monotonic": 10210922.124186084,
+      "utc": "2026-12-02T22:18:55.708062+00:00"
+    },
+    {
+      "event": "learning_end",
+      "monotonic": 10212501.337531665,
+      "outcome": "finished",
+      "utc": "2026-12-02T22:45:14.866071+00:00"
+    },
+    {
+      "event": "final_dispatch",
+      "final": "cut",
+      "final_engine_jobs": 8,
+      "monotonic": 10212501.33899554,
+      "offset": 1573.9763277489692,
+      "seconds": 2001,
+      "utc": "2026-12-02T22:45:14.867529+00:00"
+    }
+  ],
+  "final": {
+    "dispatch_offset": 1573.9763277489692,
+    "elapsed_before_final": 1573.975998789072,
+    "end_offset": 3589.929914580658,
+    "final": "cut",
+    "final_engine_jobs": 8,
+    "label": "final_completed",
+    "launched": true,
+    "out_dir": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-bge-rcasf-n10-1-cut-2001s",
+    "prove_limit_seconds": 2001,
+    "report": {
+      "_dispatch_offset": 1573.9763277489692,
+      "adapter": "stage-i local final",
+      "cell": "rx-bc-bge-rcasf-n10-1",
+      "cut_share": null,
+      "final": "cut",
+      "immutability": {
+        "after": {
+          "files": 271,
+          "sha256": "534614434ea7260511ec9babf0d2732b43e4dcf4494a30f65dbebeb53e55a5c0"
+        },
+        "before": {
+          "files": 271,
+          "sha256": "534614434ea7260511ec9babf0d2732b43e4dcf4494a30f65dbebeb53e55a5c0"
+        },
+        "unchanged": true
+      },
+      "jobs": 8,
+      "launched": true,
+      "mapping": {
+        "basis": {
+          "contracts": "frozen load_certified (gate-bound provider re-derivation) + transfer_check over the last consumer's connected module/parameter/clock readbacks",
+          "local_helpers": "frozen load_local re-derivation (proved_local in a valid-cut consumer) with every contract it used included here; connected traces are consumer traces"
+        },
+        "boundary": "rf_ram_if",
+        "case_id": "serv_insn_bge",
+        "contracts": [
+          {
+            "assume": "civ_hc_c1_aca03d3a9ea3",
+            "consumer_expression": "(wrapper.uut.rf_ram_if.i_rst == 1'b1) |=> (wrapper.uut.rf_ram_if.o_ready == wrapper.uut.rf_ram_if.i_wreq)",
+            "expression": "(i_rst == 1'b1) |=> (o_ready == i_wreq)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-4448c6a30341",
+            "gate_run_id": "20261202T222100Z-serv_hierarchy-serv_insn_bge-blocking-ab1c84bebdd9",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_aca03d3a9ea3",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-a599e8a835f5",
+            "provider_run_id": "20261202T222109Z-serv_hierarchy-serv_insn_bge-provider-4d00b62ec6a0",
+            "round": 1,
+            "shape": "prev_v1"
+          },
+          {
+            "assume": "civ_hc_c1_9e2c394fb6a4",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || (wrapper.uut.rf_ram_if.o_ready == (wrapper.uut.rf_ram_if.i_wreq | ($past(wrapper.uut.rf_ram_if.i_rreq, 2) & ~$past(wrapper.uut.rf_ram_if.i_rst, 2))))",
+            "expression": "i_rst || $past(i_rst, 1) || (o_ready == (i_wreq | ($past(i_rreq, 2) & ~$past(i_rst, 2))))",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-5d78b3673c7a",
+            "gate_run_id": "20261202T222325Z-serv_hierarchy-serv_insn_bge-blocking-2901c3510858",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_9e2c394fb6a4",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-30210da41998",
+            "provider_run_id": "20261202T222338Z-serv_hierarchy-serv_insn_bge-provider-8fc3b931587e",
+            "round": 2,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c2_a185660a316c",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || ($past(wrapper.uut.rf_ram_if.i_rst, 2) == 1'b0) || (wrapper.uut.rf_ram_if.o_ready == wrapper.uut.rf_ram_if.i_wreq)",
+            "expression": "i_rst || ($past(i_rst, 2) == 1'b0) || (o_ready == i_wreq)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-5d78b3673c7a",
+            "gate_run_id": "20261202T222325Z-serv_hierarchy-serv_insn_bge-blocking-2901c3510858",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c2_a185660a316c",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-30210da41998",
+            "provider_run_id": "20261202T222338Z-serv_hierarchy-serv_insn_bge-provider-8fc3b931587e",
+            "round": 2,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c1_bc70886f308c",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2)) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst | i_rreq | i_wreq, 3) && $past(i_rst | i_rreq | i_wreq, 2)) || (o_rdata0 == 1'b0)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-37e26e386030",
+            "gate_run_id": "20261202T222640Z-serv_hierarchy-serv_insn_bge-blocking-bec50d1e1ea4",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_bc70886f308c",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-192d2a5f281a",
+            "provider_run_id": "20261202T222651Z-serv_hierarchy-serv_insn_bge-provider-521e486ab425",
+            "round": 3,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c1_3ebfbcb56bed",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2)) || (wrapper.uut.rf_ram_if.o_rdata1 == (wrapper.uut.rf_ram_if.i_rdata & 2'b01))",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst | i_rreq | i_wreq, 3) && !$past(i_rst | i_rreq | i_wreq, 2)) || (o_rdata1 == (i_rdata & 2'b01))",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-bb8d774e6285",
+            "gate_run_id": "20261202T222942Z-serv_hierarchy-serv_insn_bge-blocking-683057146a2d",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_3ebfbcb56bed",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-9d5d5db2fba8",
+            "provider_run_id": "20261202T222953Z-serv_hierarchy-serv_insn_bge-provider-fd68c29432e6",
+            "round": 4,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c1_0d00e9a73f03",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) && $past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 2)) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst | i_rreq | i_wreq, 3) && !$past(i_rst | i_rreq | i_wreq, 2) && $past(i_rreg0 == 6'h0, 2)) || (o_rdata0 == 1'b0)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-dd606a815b41",
+            "gate_run_id": "20261202T223252Z-serv_hierarchy-serv_insn_bge-blocking-8f0ed92facb9",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_0d00e9a73f03",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-ede069e7f212",
+            "provider_run_id": "20261202T223303Z-serv_hierarchy-serv_insn_bge-provider-b970a6ff8896",
+            "round": 5,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c1_a64975be9c5a",
+            "consumer_expression": "(wrapper.uut.rf_ram_if.i_wreq == 1'b0) || (wrapper.uut.rf_ram_if.o_ready == 1'b1)",
+            "expression": "(i_wreq == 1'b0) || (o_ready == 1'b1)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-2542c721e257",
+            "gate_run_id": "20261202T223545Z-serv_hierarchy-serv_insn_bge-blocking-659f5239f76a",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_a64975be9c5a",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-7fac0581973d",
+            "provider_run_id": "20261202T223555Z-serv_hierarchy-serv_insn_bge-provider-8ec29eb337fd",
+            "round": 6,
+            "shape": null
+          },
+          {
+            "assume": "civ_hc_c1_90810d986bf2",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg0 == 6'h0, 3) || (wrapper.uut.rf_ram_if.o_rdata0 == 1'b0)",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || $past(i_rst | i_rreq | i_wreq, 2) || !$past(i_rreg0 == 6'h0, 2) || !$past(i_rreg0 == 6'h0, 3) || (o_rdata0 == 1'b0)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-9586f4c7452f",
+            "gate_run_id": "20261202T223928Z-serv_hierarchy-serv_insn_bge-blocking-78891d8950d0",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_90810d986bf2",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-3d1e41832064",
+            "provider_run_id": "20261202T223939Z-serv_hierarchy-serv_insn_bge-provider-f8420cecd23b",
+            "round": 7,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c1_5fad2da6c332",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) || !$past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 1) || !$past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 2) || (wrapper.uut.rf_ram_if.o_rdata1 == 1'b0)",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst | i_rreq | i_wreq, 2) || !$past(i_rreg1 == 6'h0, 1) || !$past(i_rreg1 == 6'h0, 2) || (o_rdata1 == 1'b0)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-8f1e90891b89",
+            "gate_run_id": "20261202T224257Z-serv_hierarchy-serv_insn_bge-blocking-5eb59e5e6ea3",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c1_5fad2da6c332",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-fa6af8bdf4d6",
+            "provider_run_id": "20261202T224313Z-serv_hierarchy-serv_insn_bge-provider-ba71c99e3a6e",
+            "round": 8,
+            "shape": "hist_v1"
+          },
+          {
+            "assume": "civ_hc_c2_326f455791a9",
+            "consumer_expression": "wrapper.uut.rf_ram_if.i_rst || $past(wrapper.uut.rf_ram_if.i_rst, 1) || $past(wrapper.uut.rf_ram_if.i_rst, 2) || !($past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 3) && !$past(wrapper.uut.rf_ram_if.i_rst | wrapper.uut.rf_ram_if.i_rreq | wrapper.uut.rf_ram_if.i_wreq, 2) && $past(wrapper.uut.rf_ram_if.i_rreg1 == 6'h0, 1)) || (wrapper.uut.rf_ram_if.o_rdata1 == 1'b0)",
+            "expression": "i_rst || $past(i_rst, 1) || $past(i_rst, 2) || !($past(i_rst | i_rreq | i_wreq, 3) && !$past(i_rst | i_rreq | i_wreq, 2) && $past(i_rreg1 == 6'h0, 1)) || (o_rdata1 == 1'b0)",
+            "gate_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/blocking-8f1e90891b89",
+            "gate_run_id": "20261202T224257Z-serv_hierarchy-serv_insn_bge-blocking-5eb59e5e6ea3",
+            "local_parameters": {
+              "B": "0",
+              "W": "1",
+              "aw": "10",
+              "csr_regs": "4",
+              "l2w": "1",
+              "raw": "6",
+              "reset_strategy": "\"MINI\"",
+              "width": "2"
+            },
+            "name": "c2_326f455791a9",
+            "provider_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-fa6af8bdf4d6",
+            "provider_run_id": "20261202T224313Z-serv_hierarchy-serv_insn_bge-provider-ba71c99e3a6e",
+            "round": 8,
+            "shape": "hist_v1"
+          }
+        ],
+        "excluded": [],
+        "guard": {
+          "allowed": {
+            "rvfi_macros.vh": [
+              "`define RISCV_FORMAL_VALIDADDR(addr) 1"
+            ]
+          },
+          "definitions": {
+            "rvfi_macros.vh": [
+              "`define RISCV_FORMAL_VALIDADDR(addr) 1"
+            ]
+          },
+          "effective_guard": "`rvformal_addr_valid(a)` reduces to 1",
+          "file": "rvfi_macros.vh",
+          "scanned_sources": [
+            "defines.sv",
+            "design.sv",
+            "insn_bge.v",
+            "rvfi_insn_check.sv",
+            "rvfi_macros.vh",
+            "serv_alu.v",
+            "serv_bufreg.v",
+            "serv_bufreg2.v",
+            "serv_csr.v",
+            "serv_ctrl.v",
+            "serv_debug.v",
+            "serv_decode.v",
+            "serv_immdec.v",
+            "serv_mem_if.v",
+            "serv_rf_if.v",
+            "serv_rf_ram.v",
+            "serv_rf_ram_if.v",
+            "serv_rf_top.v",
+            "serv_state.v",
+            "serv_top.v",
+            "tb.sv",
+            "wrapper.sv"
+          ],
+          "sha256": "e8c3933048eb64a0beef15f7541a451ae6b0ea9e51daf0ef7f7f2e81eca46d68"
+        },
+        "instance": "wrapper.uut.rf_ram_if",
+        "jasper_version": "2024.12p002 64 bits",
+        "job": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job",
+        "last_consumer": {
+          "imports": [
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-a599e8a835f5",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-30210da41998",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-30210da41998",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-192d2a5f281a",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-9d5d5db2fba8",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-ede069e7f212",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-7fac0581973d",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-3d1e41832064",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-fa6af8bdf4d6",
+            "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/provider-fa6af8bdf4d6"
+          ],
+          "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1/job/phases/consumer-d4f6d923baed",
+          "run_id": "20261202T224331Z-serv_hierarchy-serv_insn_bge-consumer-6bd614f2261c",
+          "targets": {
+            "pc": "pending",
+            "rd": "pending"
+          }
+        },
+        "local_helpers": [],
+        "port_map": {
+          "i_clk": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_clk",
+              "wrapper.uut.clk",
+              "wrapper.clock",
+              "clock"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_clk",
+            "width": 1
+          },
+          "i_rdata": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_rdata",
+              "wrapper.uut.rdata",
+              "wrapper.uut.rf_ram.o_rdata"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_rdata",
+            "width": 2
+          },
+          "i_rreg0": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_rreg0",
+              "wrapper.uut.rreg0",
+              "wrapper.uut.cpu.o_rreg0",
+              "wrapper.uut.cpu.rf_if.o_rreg0"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_rreg0",
+            "width": 6
+          },
+          "i_rreg1": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_rreg1",
+              "wrapper.uut.rreg1",
+              "wrapper.uut.cpu.o_rreg1",
+              "wrapper.uut.cpu.rf_if.o_rreg1"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_rreg1",
+            "width": 6
+          },
+          "i_rreq": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_rreq",
+              "wrapper.uut.rf_rreq",
+              "wrapper.uut.cpu.o_rf_rreq",
+              "wrapper.uut.cpu.state.o_rf_rreq"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_rreq",
+            "width": 1
+          },
+          "i_rst": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_rst",
+              "wrapper.uut.i_rst",
+              "wrapper.reset",
+              "reset"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_rst",
+            "width": 1
+          },
+          "i_wdata0": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wdata0",
+              "wrapper.uut.wdata0",
+              "wrapper.uut.cpu.o_wdata0",
+              "wrapper.uut.cpu.rf_if.o_wdata0"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wdata0",
+            "width": 1
+          },
+          "i_wdata1": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wdata1",
+              "wrapper.uut.wdata1",
+              "wrapper.uut.cpu.o_wdata1",
+              "wrapper.uut.cpu.rf_if.o_wdata1"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wdata1",
+            "width": 1
+          },
+          "i_wen0": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wen0",
+              "wrapper.uut.wen0",
+              "wrapper.uut.cpu.o_wen0",
+              "wrapper.uut.cpu.rf_if.o_wen0"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wen0",
+            "width": 1
+          },
+          "i_wen1": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wen1",
+              "wrapper.uut.wen1",
+              "wrapper.uut.cpu.o_wen1",
+              "wrapper.uut.cpu.rf_if.o_wen1"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wen1",
+            "width": 1
+          },
+          "i_wreg0": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wreg0",
+              "wrapper.uut.wreg0",
+              "wrapper.uut.cpu.o_wreg0",
+              "wrapper.uut.cpu.rf_if.o_wreg0"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wreg0",
+            "width": 6
+          },
+          "i_wreg1": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wreg1",
+              "wrapper.uut.wreg1",
+              "wrapper.uut.cpu.o_wreg1",
+              "wrapper.uut.cpu.rf_if.o_wreg1"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wreg1",
+            "width": 6
+          },
+          "i_wreq": {
+            "direction": "input",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.i_wreq",
+              "wrapper.uut.rf_wreq",
+              "wrapper.uut.cpu.o_rf_wreq",
+              "wrapper.uut.cpu.state.o_rf_wreq"
+            ],
+            "path": "wrapper.uut.rf_ram_if.i_wreq",
+            "width": 1
+          },
+          "o_raddr": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_raddr"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_raddr",
+            "width": 10
+          },
+          "o_rdata0": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_rdata0",
+              "{wrapper.uut.rf_ram_if.rdata0[0]}"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_rdata0",
+            "width": 1
+          },
+          "o_rdata1": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_rdata1"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_rdata1",
+            "width": 1
+          },
+          "o_ready": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_ready"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_ready",
+            "width": 1
+          },
+          "o_ren": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_ren",
+              "wrapper.uut.rf_ram_if.rgate"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_ren",
+            "width": 1
+          },
+          "o_waddr": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_waddr"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_waddr",
+            "width": 10
+          },
+          "o_wdata": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_wdata"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_wdata",
+            "width": 2
+          },
+          "o_wen": {
+            "direction": "output",
+            "equiv": [
+              "wrapper.uut.rf_ram_if.o_wen"
+            ],
+            "path": "wrapper.uut.rf_ram_if.o_wen",
+            "width": 1
+          }
+        },
+        "transfer": {
+          "closed": true,
+          "missing": [],
+          "support": "provider run re-verified (behind the cut): the consumer's own testbench, serv.init and original assumptions, every output of wrapper.uut.cpu stopped and nothing assumed about them, every state bit behind the cut X; a C proved there holds on every connected cycle, since the connected cpu's outputs are one of the behaviours the stopats allow; a hist_v1 C relates the instance's own port values at cycles t-3..t under the same clock and is placed from cycle 0 with the tool's own (free) pre-cycle-0 history in provider and consumer alike, so it too holds at every connected cycle"
+        }
+      },
+      "mode": "run",
+      "original_cell": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/cells/rx-bc-bge-rcasf-n10-1",
+      "out": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/finals/rx-bc-bge-rcasf-n10-1-cut-2001s",
+      "parts": {
+        "cut": {
+          "assumed": {
+            "contracts": [
+              "civ_hc_c1_aca03d3a9ea3",
+              "civ_hc_c1_9e2c394fb6a4",
+              "civ_hc_c2_a185660a316c",
+              "civ_hc_c1_bc70886f308c",
+              "civ_hc_c1_3ebfbcb56bed",
+              "civ_hc_c1_0d00e9a73f03",
+              "civ_hc_c1_a64975be9c5a",
+              "civ_hc_c1_90810d986bf2",
+              "civ_hc_c1_5fad2da6c332",
+              "civ_hc_c2_326f455791a9"
+            ],
+            "local_helpers": []
+          },
+          "call": {
+            "clean": true,
+            "elapsed_seconds_including_queue": 2008.5680455139372,
+            "engine_jobs": 8,
+            "label": "serv_hierarchy-serv_insn_bge-cut_final",
+            "outcome": "completed",
+            "prove_limits_seconds": {
+              "consumer": 2001
+            },
+            "purpose": "cut_final_original_targets",
+            "queue_seconds": 0.017308202804997563,
+            "returncode": 0,
+            "run_dir": "<site-root>/artifacts/runs/20261202T224521Z-serv_hierarchy-serv_insn_bge-cut_final-c98575592870",
+            "run_id": "20261202T224521Z-serv_hierarchy-serv_insn_bge-cut_final-c98575592870",
+            "script_sha256": "9f444e3664334379af3f4a230e007cbd66382a415f6e7f6782b79d30424a4842",
+            "watchdog_seconds": 2121
+          },
+          "evidence": {
+            "budget": {
+              "engine_jobs": 8,
+              "limits": {
+                "consumer": 2001
+              },
+              "watchdog_seconds": 2121
+            },
+            "cut_valid": true,
+            "problems": [],
+            "run_clean": true,
+            "stamps": {
+              "prove_end_epoch_ms": 1796253528429,
+              "prove_start_epoch_ms": 1796251524267,
+              "targets": {
+                "pc": {
+                  "determined_epoch_ms": null,
+                  "determined_seconds_from_prove_start": null,
+                  "determined_time_source": null,
+                  "engine": "Ht",
+                  "engine_local_seconds": "2000.0228888988495",
+                  "on_determined": null,
+                  "verdict": "pending"
+                },
+                "rd": {
+                  "determined_epoch_ms": null,
+                  "determined_seconds_from_prove_start": null,
+                  "determined_time_source": null,
+                  "engine": "Ht",
+                  "engine_local_seconds": "2000.5738670825958",
+                  "on_determined": null,
+                  "verdict": "pending"
+                }
+              }
+            },
+            "transfer": {
+              "closed": true,
+              "missing": [],
+              "support": "provider run re-verified (behind the cut): the consumer's own testbench, serv.init and original assumptions, every output of wrapper.uut.cpu stopped and nothing assumed about them, every state bit behind the cut X; a C proved there holds on every connected cycle, since the connected cpu's outputs are one of the behaviours the stopats allow; a hist_v1 C relates the instance's own port values at cycles t-3..t under the same clock and is placed from cycle 0 with the tool's own (free) pre-cycle-0 history in provider and consumer alike, so it too holds at every connected cycle"
+            },
+            "usable": true
+          },
+          "seconds": 2001,
+          "targets": {
+            "pc": {
+              "credited_kind": null,
+              "determined_seconds_from_prove_start": null,
+              "determined_time_source": null,
+              "engine": "Ht",
+              "engine_local_seconds": "2000.0228888988495",
+              "seconds_from_tool_start": null,
+              "session_brackets": [],
+              "verdict": "pending"
+            },
+            "rd": {
+              "credited_kind": null,
+              "determined_seconds_from_prove_start": null,
+              "determined_time_source": null,
+              "engine": "Ht",
+              "engine_local_seconds": "2000.5738670825958",
+              "seconds_from_tool_start": null,
+              "session_brackets": [],
+              "verdict": "pending"
+            }
+          },
+          "width": {
+            "jg_log_max": [
+              "auto"
+            ],
+            "jobs": 8,
+            "launch_jobs": [
+              "8"
+            ],
+            "manifest_jobs": 8,
+            "problems": [],
+            "readback": {
+              "end": [
+                {
+                  "max_jobs": "8",
+                  "max_local_jobs": "8",
+                  "requested": "8"
+                }
+              ],
+              "start": [
+                {
+                  "max_jobs": "8",
+                  "max_local_jobs": "8",
+                  "requested": "8"
+                }
+              ]
+            },
+            "use": {
+              "engine_jobs_started": [
+                "12"
+              ],
+              "engines_started": [
+                "12"
+              ]
+            }
+          }
+        }
+      },
+      "problems": [],
+      "seconds": 2001,
+      "source": {
+        "clean": true,
+        "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa"
+      },
+      "source_after": {
+        "clean": true,
+        "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa"
+      },
+      "status": "completed",
+      "targets": {
+        "pc": {
+          "first": null,
+          "parts": [
+            {
+              "part": "cut",
+              "proved": false,
+              "seconds_from_tool_start": null,
+              "time_source": null,
+              "verdict": "pending"
+            }
+          ],
+          "proved": false
+        },
+        "rd": {
+          "first": null,
+          "parts": [
+            {
+              "part": "cut",
+              "proved": false,
+              "seconds_from_tool_start": null,
+              "time_source": null,
+              "verdict": "pending"
+            }
+          ],
+          "proved": false
+        }
+      },
+      "tool_start_epoch_ms": 1796251515229,
+      "tool_wall_seconds": 2015.5138119850308
+    },
+    "ssh": {
+      "op": "final",
+      "returncode": 0,
+      "seconds": 2015.9515293743461,
+      "started_utc": "2026-12-02T22:45:14.867549+00:00",
+      "timed_out": false
+    },
+    "stderr_tail": ""
+  },
+  "final_drain": {
+    "drained": true,
+    "inflight_marker_retained": false,
+    "live_processes": [],
+    "local_child_exited": true,
+    "native_runs": 1,
+    "note": "drained = the local coordinator exited, no server process names this cell or one of its unfinished native runs, and every native run of this cell has a result. A retained inflight marker additionally needs the parent's `civ.unattended reconcile`.",
+    "phases_without_record": [],
+    "retained_slots": [],
+    "unfinished_runs": [],
+    "utc": "2026-12-02T23:18:59.419088+00:00"
+  },
+  "finished_utc": "2026-12-02T23:18:59.419961+00:00",
+  "fresh_width_local": {
+    "arm": "BC",
+    "case": "bge",
+    "consumer_limits": "stock 60/60",
+    "controller_sha256": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "driving_property": "pc",
+    "final_engine_jobs": 8,
+    "final_tool": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/tools/lfs_i.py",
+    "final_tool_sha256": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "learn_seconds": 650.0,
+    "learning_engine_jobs": 8,
+    "max_turns": 2,
+    "pin": {
+      "area": "artifacts/boundary-rfram-20261201/stage-x",
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "branch": "feat/rfram-if-divergence-20261202",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "protocol": "report-evaluation-2026-11-30/fresh-width-local/PROTOCOL.md",
+    "residual_depth": null,
+    "source_end": {
+      "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "host": "eda-4",
+      "porcelain_lines": 0,
+      "returncode": 0,
+      "utc": "2026-12-02T23:18:51.239843+00:00"
+    },
+    "source_start": {
+      "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "host": "eda-4",
+      "porcelain_lines": 0,
+      "returncode": 0,
+      "utc": "2026-12-02T22:18:53.187035+00:00"
+    }
+  },
+  "host": "eda-4",
+  "kind": "fresh_local_cell",
+  "lane_released": true,
+  "learning": {
+    "cutoff": null,
+    "drain": {
+      "drained": true,
+      "inflight_marker_retained": false,
+      "live_processes": [],
+      "local_child_exited": true,
+      "native_runs": 51,
+      "note": "drained = the local coordinator exited, no server process names this cell or one of its unfinished native runs, and every native run of this cell has a result. A retained inflight marker additionally needs the parent's `civ.unattended reconcile`.",
+      "phases_without_record": [],
+      "retained_slots": [],
+      "unfinished_runs": [],
+      "utc": "2026-12-02T22:45:14.861592+00:00"
+    },
+    "end_offset": 1539.0541607495397,
+    "launcher_cell": "<workspace>/boundary-rfram-2026-12-01/stage-x/runs/rx-bc-bge-rcasf-n10-1",
+    "loop_outcome": "unresolved_no_usable_cex",
+    "outcome": "finished",
+    "returned_offset": 1573.975963914767,
+    "route_complete": true,
+    "route_note": null,
+    "targets": {
+      "pc": {
+        "consumer_phase": null,
+        "credited": false,
+        "launcher_status": "censored_unsolved",
+        "offset_seconds": null,
+        "proved": false
+      },
+      "rd": {
+        "consumer_phase": null,
+        "credited": false,
+        "launcher_status": "censored_unsolved",
+        "offset_seconds": null,
+        "proved": false
+      }
+    },
+    "unattended_outcome": "finished:unresolved_no_usable_cex"
+  },
+  "outcome": "completed",
+  "policy": {
+    "clock": "local time.monotonic, t0 = guard first step",
+    "engine_jobs_per_call": 8,
+    "final_max_seconds": 3600,
+    "final_min_seconds": 30,
+    "learning_seconds": 3100.0,
+    "note": "stage-i: every learning call and the final at 8 (start --engine-jobs 8)",
+    "reserve_seconds": 25.0,
+    "total_seconds": 3600.0
+  },
+  "preflight": {
+    "launcher": {
+      "cadencerc": true,
+      "cell_exists": false,
+      "cill_exp": true,
+      "cpus": 96,
+      "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "hostname": "eda-4.EECS.Berkeley.EDU",
+      "live_jasper_processes": 0,
+      "loadavg": [
+        "11.98",
+        "12.88",
+        "15.09"
+      ],
+      "porcelain": "",
+      "python": "3.9.25",
+      "sources": {
+        "src/civ/__init__.py": "58c8df08b6fae8bc2a146f4d54f3306dfb7be8385e96f406d91d9dd73d9af30a",
+        "src/civ/accounting.py": "f16d5ace3489cda799bb8d41b2d6105491a19a0b93003457cde71c26b6663223",
+        "src/civ/accounting_summary.py": "710cec34ffed3cf60c8692f4628df1538c00a4c05ab1c485a0b1757274c6aace",
+        "src/civ/bh_accounting.py": "7d889827cbc1078b915f86955a66168b7da5231c511b6ae1eef833545aaa26d9",
+        "src/civ/blocking.py": "77f2cc0a0dcd50523c35bf4fa2a21dc0dbf5de656dd8698d0c25daf50b8fa44b",
+        "src/civ/claude_provider.py": "937553af4daa78951e038c7b15ea529f5ad8868084198d448be80203b888d75f",
+        "src/civ/codex_provider.py": "f28acfcade8383f4af8c532355a1d87b7df54d121161bfeca40f772417692764",
+        "src/civ/contract_candidates.py": "0460afc1be77ffb908aae83f19282a4dc30d96bd2d459bc747b75b3ee1e50cde",
+        "src/civ/contract_flow.py": "86bf5153a18312dfd3c480de6f662af052b8f21f8f3ab7fa92d6f0fa878b0254",
+        "src/civ/contracts.py": "a6425bc09d02b51012ef7b16dbb19ee7ed766aa681e54755a3e1d64813094a08",
+        "src/civ/cti.py": "1f62be3f8b0d9592d4340440bacd94772b5c0914b4d8c06efc5426270098a7fd",
+        "src/civ/exchange.py": "518b0d500062481075378794b76439adf5546a0d4683599837d1b6f788dc5471",
+        "src/civ/exchange_costs.py": "515ddc3cf7786a1580a52d3ee0eb5343864789e51d07bec4d0e322ea35b755b9",
+        "src/civ/experiments.py": "5a026a4739de9a8a335d02eaa8d233c1221f7b6a6bbaa95dbdc2a5b68414a7d1",
+        "src/civ/facts.py": "0b20045ec587da968a62b73a49672e86358ec78eb9b461d76fce305ca5e6e859",
+        "src/civ/gate.py": "54b7ce81656eb8b931a74257806ab23e00bd0740106c00eca3cdb4720f55d1a3",
+        "src/civ/generation.py": "8f7be8ea906e16a24b84af8430a92c3d3256f4988480944c95913ee5885bef34",
+        "src/civ/gray_contract_accounting.py": "e7d7b2dea1eb2466c0d3df64e5fa6de155e91ddd4b0f4c605d2b206bc29620b8",
+        "src/civ/helper_feedback.py": "52b34cd8492654756b6ee025029b136476444badfe4335605e2d3c82cbdb565a",
+        "src/civ/helper_flow.py": "1eef5d10a9463c48793559a4396b1f2714ce58786949e73211998b0a1a8341f8",
+        "src/civ/hierarchy_pilot.py": "e1426b1a54c7f675fb8a2f4fc4c84ad9d753f68414bf8b0e055eacf99031a76e",
+        "src/civ/m2_accounting.py": "e6ee7682fcabef7ef67e15dd7ddc22ee557e04f971d77eb123f1b51b38fedabd",
+        "src/civ/m2_counter.py": "2c0c40b37ccae87c1b32699df21be1b1a9c90f83981f2046611d4c8bd3ab83f9",
+        "src/civ/m2_driver.py": "b831800df9b9660f4bcfc7cd0d147032d36cd350dfb349665b9bde18a9f6f2ce",
+        "src/civ/measured_claude_provider.py": "fac0117894ac598e6aad84e860439ab49808e6e8c416b423896c30ec34a8d0b8",
+        "src/civ/model_costs.py": "c158a405bdb0d40acad8de21d5f77c63e16c1c56886b2112260c080a074839d3",
+        "src/civ/model_evidence.py": "c8658b4535df3f6c56c404d6b2a261576f8cafda9056c508646f7992cbff1303",
+        "src/civ/modular_helpers.py": "944c152dd68ea3547525bcc3a1336ff2f960669238a3cc93517280fddee040a8",
+        "src/civ/native_cut.py": "0a989eb5050d8369aa0b9a60a254fca5dbae5a214f7adc889354d6f118e597e8",
+        "src/civ/remote.py": "3c5b9f19bb34337b2c737a8e3f8b5745cfba0372a16013df169ad9fbdde4dc9c",
+        "src/civ/runner.py": "e2a7b3705f1db46d8b0bf2be657e6351d0c63e7e510deb25737df9912916563a",
+        "src/civ/serv_b0.py": "587befaa9762c63aea827ed1dd4cf43792c7dadcc2cc3eafaf2238fde05adacc",
+        "src/civ/serv_bc_loop.py": "8ba082b7d260b45f5ae9ec78d61e7614c38afd2fd5e382c01798945fe384b372",
+        "src/civ/serv_cti.py": "e9509fec0eb5d8aab7eab0d669f47d3817e6c28f26f625923d55fa11d4529841",
+        "src/civ/serv_decode_contract.py": "5b8c6e981f448eb43386315cb11ac0990ef7415a01693c12bd03d327997be826",
+        "src/civ/serv_decode_cti.py": "611d9e1a59b841e5b7405a646cb5005db4a8ce345b68be7acd48c5e33d2b8eec",
+        "src/civ/serv_decode_cut.py": "1a21ba77e0b0cbf5f4265aab290f9ed572e48bddb2171517ca38c6f5f087f1e4",
+        "src/civ/serv_decode_helper.py": "0d7bdc4d02fd0cc4c136967f27a9402771ddbb9737389c6871b5f5381d46f5ea",
+        "src/civ/serv_decode_pc.py": "06755cb6ac949956277132f9b2e26fe4d5a063bd45856c36fea60998e63be61f",
+        "src/civ/serv_decode_rounds.py": "ae0aa08c30a7fa7b16dad7bb0a6635c7ac732cb630dd98f140c693728d98425a",
+        "src/civ/serv_global.py": "fb0c5cd4914f588f389b357e2019993aa59acdbbb323e9e067cd28331b4e6b9e",
+        "src/civ/serv_helper.py": "7b5322cb498362423b37dfeeb525cf4732cbc8271a048eced020610b732ac6a7",
+        "src/civ/serv_helper_replay.py": "d656d62d330918945d4fbf5cfce90f673351350d813d8fae1e024f1afc1e3a58",
+        "src/civ/serv_helper_request.py": "73eda59d5bc018d5d2dc9c10434dca19646a2da256aaa6b0532d486e83a0cb51",
+        "src/civ/serv_hierarchy.py": "4e174dded278b265d42d39341559c29d74c614c1de10f6cab51ff848553ddb88",
+        "src/civ/serv_hierarchy_native.py": "fef56a37328cb07cfdc109adeb05bccebe7d179482ed5821c1300a1221f535b3",
+        "src/civ/serv_hierarchy_request.py": "4ac6497d01cf68896ebb2bcafe3ad4f93b77cc24261a389b7c464f00e2bfa8ba",
+        "src/civ/serv_inventory.py": "cf0e2243f4b34ec24fb24ccb2723c868d231bed455f4883be75ad57fd9680b66",
+        "src/civ/shared_gray_contract_flow.py": "6ec092c57ebedbc8a07818fecc95441a39cc4b2ad9f5856d1b5842f26280ac11",
+        "src/civ/shared_gray_cut.py": "67a8a3d0b38ea67d15e96d64e7b7a1f13ddc9e87efa53e9e6f214c6d1fd330dd",
+        "src/civ/shared_gray_global.py": "8c4138768f14bb99462e6fa6785284a9f8d07193e24b17836b3b3504b0ab96f0",
+        "src/civ/shared_gray_m1_flow.py": "99db20a4f266c49b023d46bc0196e6414a37983bac3f5f78ad827f6638af2c66",
+        "src/civ/shared_gray_m2.py": "d4d2d469b469187c2b9c4cb4b1611affe2c75033754a2435c84c58c0ac66bb12",
+        "src/civ/structural_transfer.py": "e998411f4d5268333a1c0887ca87a3696f63ed5747e7482a5424143a73553497",
+        "src/civ/unattended.py": "220f32677e6a59f5e991fe5bd2e4caac6e310a186dbcea29f60211a2481e0df7",
+        "support/civ.tcl": "8773f23a1f72cdcd57c36f0273b7a58ba02edd155f6add4b8d781092f13ae59d"
+      }
+    },
+    "problems": []
+  },
+  "source": {
+    "commit": "aab12d1",
+    "driver_sha256": "ba53449d44bd54648c1957e8d375f8e4085620315ddad7bcc788dcda8f505b55",
+    "final_tool": "<site-root>/artifacts/boundary-rfram-20261201/stage-x/tools/lfs_i.py",
+    "final_tool_sha256": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+    "peer": "<workspace>/boundary-rfram-2026-12-01/stage-x/client-xf",
+    "repository": "<site-root>/worktrees/rfram-stagex-aab12d1"
+  },
+  "stage_i": {
+    "boundary": "rf_ram_if",
+    "clock": {
+      "final_cap": 3600,
+      "learn": 3100.0,
+      "reserve": 25.0,
+      "total": 3600.0
+    },
+    "cut_share": null,
+    "final": "cut",
+    "fwl_local_sha256": "ced0afb5ee40a00a76c5d65471ff8d12474e705f63c369b6920339877c60d2a2",
+    "pin": {
+      "area": "artifacts/boundary-rfram-20261201/stage-x",
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "branch": "feat/rfram-if-divergence-20261202",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "predispatch": {
+      "cell_exists": false,
+      "cpus": 96,
+      "head": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "live_jasper_processes": 0,
+      "loadavg": [
+        "11.98",
+        "12.88",
+        "15.09"
+      ]
+    },
+    "protocol": "boundary-rfram-2026-12-01/stage-i/PROTOCOL.md",
+    "server_area": "artifacts/boundary-rfram-20261201/stage-x",
+    "tools": {
+      "fw_attrib.py": "0fdf2a9b660d9557a6880259a73739f3e3c355f7906f3374a986964a5f3bc53f",
+      "fwwidth.py": "67ee17bc8b6bec2b3c4033ade0ca224d3f296af1ffaadcaf15e09e700c8087d0",
+      "lfi_attrib.py": "098044464487192d3e0d669741b0af39f7f172e92c6f2c4ab94d819ae3c0f73f",
+      "lfs_i.py": "752460b140d5edf0efe391402ed8b872afccee71cc12a6b6fc432edd737ab0f8",
+      "lfs_w8.py": "7c66b39457b7cd4a857584faaec62844fa709020518a00bc3f19e2d9cd50e228",
+      "sessiontime.py": "44175753a82f670c9ce765abef5cda9f03aa1dd783110dc3b0d69d29f0357cb7"
+    },
+    "wrapper_sha256": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91"
+  },
+  "stage_x": {
+    "boundary": "rf_ram_if",
+    "divergence_flags": "--divergence-report --divergence-relevance --relevance-admission --scope-sources --divergence-feedback-inputs",
+    "draw": 1,
+    "local_stage": "<workspace>/boundary-rfram-2026-12-01/stage-x",
+    "max_c_rounds": 10,
+    "pin": {
+      "area": "artifacts/boundary-rfram-20261201/stage-x",
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "branch": "feat/rfram-if-divergence-20261202",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "pin_tree": "92e0806a3198a7b5821145463031144e0fc91305",
+    "protocol": "boundary-rfram-2026-12-01/stage-x/PROTOCOL.md",
+    "ri_local_sha256": "eac5f665177005f443b63885c1887b85dc2de2cbea2e208fb77cf9a331d4ba91",
+    "server_area": "artifacts/boundary-rfram-20261201/stage-x",
+    "settings": "Stage I (ri_local) unchanged except pin, client, boundary, shape flag, round limit, divergence flags, ids and areas; scope sources + feedback inputs: pin aab12d1, init + --scope-sources --divergence-feedback-inputs; X2: pin, round ceiling 10, clock 3600 / 3100 / 3600 / 25, BC only",
+    "shape_flag": "--enable-hist",
+    "turn_cap": 10,
+    "variant": "rcasf",
+    "wrapper_sha256": "f6b9003ec7710811a0426b5b49ddb16399c73aebd3b15a85266fb24c3d5aa542"
+  },
+  "stage_x2": {
+    "clock": {
+      "final_cap": 3600,
+      "learn": 3100.0,
+      "reserve": 25.0,
+      "total": 3600.0
+    },
+    "kind": "long_convergence_diagnostic",
+    "max_c_rounds": 10,
+    "note": "diagnostic: times are not comparable with any 1,800 s cell and give no arm credit",
+    "pin": {
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "tree": "92e0806a3198a7b5821145463031144e0fc91305",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "protocol": "boundary-rfram-2026-12-01/stage-x/PROTOCOL.md (Amendment: long run with feedback inputs)",
+    "rx_local_sha256": "f6b9003ec7710811a0426b5b49ddb16399c73aebd3b15a85266fb24c3d5aa542",
+    "variant": "rcasf",
+    "wrapper_sha256": "12593cc89575d693ef8722fefeb24d63192df288a3ebdcb5c5e4a29d249d6d3a"
+  },
+  "stage_x2f": {
+    "clock": {
+      "final_cap": 3600,
+      "learn": 3100.0,
+      "reserve": 25.0,
+      "total": 3600.0
+    },
+    "feedback": true,
+    "max_c_rounds": 10,
+    "pin": {
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "tree": "92e0806a3198a7b5821145463031144e0fc91305",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "protocol": "boundary-rfram-2026-12-01/stage-x/PROTOCOL.md (Amendment: long run with feedback inputs)",
+    "rx_long_sha256": "12593cc89575d693ef8722fefeb24d63192df288a3ebdcb5c5e4a29d249d6d3a",
+    "rx_scope_f_sha256": "3c2db0b352b6b7291448d304dd396281e9c414af1046f87e4951973abef62fc0",
+    "variant": "rcasf",
+    "wrapper_sha256": "4b685f6064e5942f538d4e7eeefe3dfd3438d60a5c1c0945584d16cf1834b905"
+  },
+  "stage_xf": {
+    "base_variant": "rcas",
+    "feedback": true,
+    "init_flags": "--scope-sources --divergence-feedback-inputs",
+    "pin": {
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "tree": "92e0806a3198a7b5821145463031144e0fc91305",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "protocol": "boundary-rfram-2026-12-01/stage-x/PROTOCOL.md (Amendment: feedback inputs)",
+    "rx_scope_sha256": "40b813eec07115a3b960da531712e0db30b0ea8d077d0029b6b5f6edd4c78821",
+    "variant": "rcasf",
+    "wrapper_sha256": "3c2db0b352b6b7291448d304dd396281e9c414af1046f87e4951973abef62fc0"
+  },
+  "stage_xs": {
+    "base_variant": "rca",
+    "init_flag": "--scope-sources --divergence-feedback-inputs",
+    "max_c_rounds": 10,
+    "pin": {
+      "base": "bd4bd942b1fd8ae52a4e78871f21c8967f10cb0b",
+      "commit": "aab12d1162db8b6dc2f5cf0b805c8d7e1f595caa",
+      "tree": "92e0806a3198a7b5821145463031144e0fc91305",
+      "worktree": "worktrees/rfram-stagex-aab12d1"
+    },
+    "protocol": "boundary-rfram-2026-12-01/stage-x/PROTOCOL.md (Amendment: feedback inputs)",
+    "rx_local_sha256": "f6b9003ec7710811a0426b5b49ddb16399c73aebd3b15a85266fb24c3d5aa542",
+    "variant": "rcasf",
+    "wrapper_sha256": "40b813eec07115a3b960da531712e0db30b0ea8d077d0029b6b5f6edd4c78821"
+  }
+}

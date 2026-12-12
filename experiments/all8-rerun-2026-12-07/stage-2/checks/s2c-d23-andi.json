@@ -1,0 +1,26 @@
+{
+ "cell": "s2c-d23-andi",
+ "checked_utc": "2026-12-08T11:57:45Z",
+ "local_only": false,
+ "notes": [],
+ "peak_jasper_sessions": 1,
+ "problems": [],
+ "server_checked": false,
+ "valid": true,
+ "width_audit": {
+  "a8_audit": {
+   "bad": null,
+   "n_runs": 2,
+   "ok": true,
+   "ran": true,
+   "rc": 0,
+   "stderr_tail": ""
+  },
+  "bad": [],
+  "flows": 0,
+  "jobs": 1,
+  "notes": [],
+  "ok": true,
+  "runs": 2
+ }
+}

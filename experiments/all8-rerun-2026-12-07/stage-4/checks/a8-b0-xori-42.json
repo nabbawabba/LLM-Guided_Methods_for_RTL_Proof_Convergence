@@ -1,0 +1,61 @@
+{
+ "cell": "a8-b0-xori-42",
+ "kind": "b0",
+ "case": "xori",
+ "draw": 42,
+ "problems": [],
+ "settings": {
+  "reference": "<site-root>/artifacts/boundary-rfram-20261201/stage-ai/b0-1800-r3-calls/xori/call.json",
+  "compared": {
+   "kind": {
+    "new": "b",
+    "ref": "b",
+    "same": true
+   },
+   "nominal_seconds": {
+    "new": 1800,
+    "ref": 1800,
+    "same": true
+   },
+   "engine_jobs": {
+    "new": 8,
+    "ref": 8,
+    "same": true
+   },
+   "worktree": {
+    "new": "<site-root>/worktrees/boundary-rfram-20261201",
+    "ref": "<site-root>/worktrees/boundary-rfram-20261201",
+    "same": true
+   },
+   "worktree_head": {
+    "new": "55e063328659f0febdbf3eacd6c760fe1282d6b5",
+    "ref": "55e063328659f0febdbf3eacd6c760fe1282d6b5",
+    "same": true
+   },
+   "worktree_clean": {
+    "new": "yes",
+    "ref": "yes",
+    "same": true
+   },
+   "command": {
+    "new": "PYTHONPATH=<site-root>/worktrees/boundary-rfram-20261201/src python3 -B -m civ.serv_b0 run --case serv_insn_xori --workspace <site-root> --cill-exp <site-root>/references/cill-exp --out <OUT> --seconds 1800 --jobs 8",
+    "ref": "PYTHONPATH=<site-root>/worktrees/boundary-rfram-20261201/src python3 -B -m civ.serv_b0 run --case serv_insn_xori --workspace <site-root> --cill-exp <site-root>/references/cill-exp --out <OUT> --seconds 1800 --jobs 8",
+    "same": true
+   }
+  },
+  "differing": []
+ },
+ "width_server": {
+  "ok": true,
+  "runs": 1,
+  "manifest_widths": {
+   "8": 1
+  },
+  "problems": []
+ },
+ "credit_seconds": {
+  "pc": null,
+  "rd": null
+ },
+ "valid": true
+}

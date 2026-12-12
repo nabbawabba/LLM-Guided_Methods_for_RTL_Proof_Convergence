@@ -1,0 +1,134 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T121556Z-serv_hierarchy-serv_insn_sw-cut_final-f6aae246b338": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "10"
+     ],
+     "engines_started": [
+      "10"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8q-c-sw-31-cut-1206s/cut",
+    "label": "serv_hierarchy-serv_insn_sw-cut_final",
+    "run_id": "20261208T121556Z-serv_hierarchy-serv_insn_sw-cut_final-f6aae246b338"
+   }
+  ],
+  "learning_calls": 6,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_12960b3abf17"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-3/con/finals-m2c/a8q-c-sw-31-cut-1206s",
+   "imported": [
+    "civ_ih_1"
+   ],
+   "problems": [],
+   "run_id": "20261208T121556Z-serv_hierarchy-serv_insn_sw-cut_final-f6aae246b338",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8q-m2c-sw-31",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 172.40967893600464,
+  "F_record": 564.6409712936729,
+  "F_seen": 568.1110110282898,
+  "credit": {
+   "full_case_credited": false,
+   "pc": {
+    "credited": false,
+    "label": "not_proved",
+    "sources": {
+     "final": null,
+     "learner": null,
+     "prefix": null
+    }
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 68.56714570894837,
+    "sources": {
+     "final": 583.8262219982147,
+     "learner": 158.93053589761257,
+     "prefix": 68.56714570894837
+    },
+    "stage": "prefix_p0",
+    "t": 68.56714570894837
+   }
+  },
+  "d_seconds": 8.569766521453857,
+  "final_record": {
+   "branch": "bh",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_rvfi_valid_cnt_wrapped",
+     "certificate_sha256": "c19df05b4b0e3213b031a7426121c6091d4483c3a45f964873fae84c90ee5bb4",
+     "direct_run_id": "20261208T120923Z-serv_hierarchy-serv_insn_sw-global_h_proof_H1-c7dee16943a5",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0)",
+     "helper_key": "504c925d18b2bed20db596c8f2f0640fc07e758dd8298ddb34cce6fbca2d658e",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 564.6409712936729,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T121552Z-serv_hierarchy-serv_insn_sw-global_fresh_final-693d0c46edd3"
+  },
+  "notes": [
+   "credit rd prefix: recorded None, final record 68.56714570894837"
+  ]
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "77789c011ed0a79bc3a4add23f1c7e2795fec9f94dac377a99d556b74229cb70",
+  "before": "77789c011ed0a79bc3a4add23f1c7e2795fec9f94dac377a99d556b74229cb70"
+ },
+ "utc": "2026-12-08T13:02:36Z"
+}

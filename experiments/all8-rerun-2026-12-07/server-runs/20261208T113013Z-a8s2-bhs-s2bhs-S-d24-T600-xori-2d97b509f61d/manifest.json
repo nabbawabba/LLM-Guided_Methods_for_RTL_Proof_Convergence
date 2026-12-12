@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "run_id": "20261208T113013Z-a8s2-bhs-s2bhs-S-d24-T600-xori-2d97b509f61d",
+  "label": "a8s2-bhs-s2bhs-S-d24-T600-xori",
+  "hostname": "eda-3.EECS.Berkeley.EDU",
+  "script": "<site-root>/artifacts/all8-rerun-20261207/stage-2/bhs/runs/S-d24-T600-xori/script.tcl",
+  "script_sha256": "0fad797a27f2697ca3388f26f9153a9dc109b17fe83edaf547f8997c3d960d50",
+  "git": {
+    "commit": null,
+    "worktree_status": null
+  },
+  "engine_jobs": 8,
+  "global_run_cap": 10,
+  "watchdog_seconds": 1800.0,
+  "queue_timeout_seconds": 300,
+  "created_utc": "2026-12-08T11:30:13.899876+00:00",
+  "run_dir": "<site-root>/artifacts/runs/20261208T113013Z-a8s2-bhs-s2bhs-S-d24-T600-xori-2d97b509f61d",
+  "setup_script": "<site-root>/cadencerc",
+  "width_readback": "width-readback.txt",
+  "source_fingerprint": "b7518db6316c7759eb15730f2992b3116b7903661bcf6b147d67548cb4029103",
+  "queue_seconds": 0.020081117982044816
+}

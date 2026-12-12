@@ -1,0 +1,191 @@
+{
+ "audited": [
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23"
+ ],
+ "counts": {
+  "by_engine_jobs": {
+   "8": 7
+  },
+  "job_phase_runs": 0,
+  "records": 2,
+  "runs": 7,
+  "with_readback": 7
+ },
+ "dirs": {
+  "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23": {
+   "json_files": 33,
+   "runs": 7
+  }
+ },
+ "host": "eda-2",
+ "ok": true,
+ "problems": [],
+ "records": [
+  {
+   "engine_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/job/job.json"
+  },
+  {
+   "consumer_jobs": 8,
+   "file": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/flow.json",
+   "h_proof_jobs": 8
+  }
+ ],
+ "runs": [
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_p0",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100230Z-serv_hierarchy-serv_insn_andi-global_p0-eb0b98fc3e00",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/p0/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "4"
+    ],
+    "max_engine_jobs": [
+     "Hp"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_sst",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100338Z-serv_hierarchy-serv_insn_andi-global_sst-b3620bbbb992",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/sst/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_gate",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100527Z-serv_hierarchy-serv_insn_andi-global_gate-acc41d8f596d",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/gate/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_h_proof_H1",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100601Z-serv_hierarchy-serv_insn_andi-global_h_proof_H1-4d9c671f46ff",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/h-proof-h_decode_matches_rvfi_insn/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "7"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_h_proof_H2",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100608Z-serv_hierarchy-serv_insn_andi-global_h_proof_H2-daa628414d52",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/h-proof-h_decode_rd_ctrl_consistent/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "8"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_retry",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100618Z-serv_hierarchy-serv_insn_andi-global_retry-ccc844d06032",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/root/retry/script.tcl",
+   "width_readback": "width-readback.txt"
+  },
+  {
+   "dir": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23",
+   "engine_jobs": 8,
+   "jg_log": {
+    "engine_jobs_started": [
+     "9"
+    ],
+    "max_engine_jobs": [
+     "auto"
+    ]
+   },
+   "job_phase": false,
+   "label": "serv_hierarchy-serv_insn_andi-global_fresh_final",
+   "problems": [],
+   "readback": [
+    "at=start requested=8 max_jobs=8 max_local_jobs=8",
+    "at=end requested=8 max_jobs=8 max_local_jobs=8"
+   ],
+   "run_id": "20261208T100728Z-serv_hierarchy-serv_insn_andi-global_fresh_final-fe44938d2d88",
+   "script": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-23/a8-g-andi-23/final-shared/solve/script.tcl",
+   "width_readback": "width-readback.txt"
+  }
+ ],
+ "width": 8
+}

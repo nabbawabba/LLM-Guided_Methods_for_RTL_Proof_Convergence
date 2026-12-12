@@ -1,0 +1,21 @@
+{
+ "cells": {
+  "jalr-31": {
+   "case": "jalr",
+   "cell": "a8k-g-jalr-31",
+   "config": "roots/jalr-31/config.json",
+   "outputs": "roots/jalr-31/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/jalr-31"
+  },
+  "jalr-32": {
+   "case": "jalr",
+   "cell": "a8k-g-jalr-32",
+   "config": "roots/jalr-32/config.json",
+   "outputs": "roots/jalr-32/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-3/global/jalr-32"
+  }
+ },
+ "driver": "rd (Stage AK override; table default pc)",
+ "label": "stage-3 cap-4 global cells a8k-g-<case>-<d> (all-8)",
+ "protocol": "all8-rerun-2026-12-07/stage-3/PROTOCOL.md"
+}

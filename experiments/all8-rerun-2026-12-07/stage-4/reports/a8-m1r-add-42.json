@@ -1,0 +1,529 @@
+{
+ "cell": "a8-m1r-add-42",
+ "host": "eda-4",
+ "outcome": "completed",
+ "lane_released": true,
+ "learning": {
+  "outcome": "finished",
+  "unattended_outcome": "finished:unresolved_no_usable_cex",
+  "loop_outcome": "unresolved_no_usable_cex",
+  "route_complete": true,
+  "route_note": null,
+  "end_offset": 602.7121899165213,
+  "cutoff": null
+ },
+ "credit": {
+  "full_case_credited": true,
+  "pc": {
+   "credited": true,
+   "note": "dispatch offset + server-side seconds from the final tool's start (ssh start-up before the tool starts is not added: a lower bound by that latency)",
+   "offset_seconds": 1066.0122427909077,
+   "stage": "final_cut",
+   "time_source": "on_determined"
+  },
+  "rd": {
+   "credited": true,
+   "offset_seconds": 602.7121899165213,
+   "stage": "learning"
+  }
+ },
+ "credited_within_900": {
+  "rd": true,
+  "pc": false
+ },
+ "credited_within_1800": {
+  "rd": true,
+  "pc": true
+ },
+ "model_turns": [
+  {
+   "turn": "helper-2-ea25a57ca584b440",
+   "seconds": 43.73984229005873,
+   "returncode": 0
+  },
+  {
+   "turn": "helper-3-6717c2403823f627",
+   "seconds": 67.75448387488723,
+   "returncode": 0
+  },
+  {
+   "turn": "round-1-01600810be570be9",
+   "seconds": 13.765016168355942,
+   "returncode": 0
+  }
+ ],
+ "model_seconds_total": 125.2593423333019,
+ "native_calls_learning": [
+  {
+   "kind": "consumer",
+   "run_id": "20261208T155147Z-serv_hierarchy-serv_insn_add-consumer-f7132fafa68e",
+   "engine_jobs": 8,
+   "queue_seconds": 0.017495972802862525,
+   "elapsed_seconds": 69.07626825897023
+  },
+  {
+   "kind": "replay",
+   "run_id": "20261208T155257Z-serv_hierarchy-serv_insn_add-replay-1fa721380c40",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011528618866577744,
+   "elapsed_seconds": 7.304314017994329
+  },
+  {
+   "kind": "blocking",
+   "run_id": "20261208T155321Z-serv_hierarchy-serv_insn_add-blocking-2545c4f56c8e",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01902343495748937,
+   "elapsed_seconds": 11.274141842033714
+  },
+  {
+   "kind": "provider",
+   "run_id": "20261208T155333Z-serv_hierarchy-serv_insn_add-provider-1211be2f2ec3",
+   "engine_jobs": 8,
+   "queue_seconds": 0.08457173383794725,
+   "elapsed_seconds": 15.603169129928574
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261208T155349Z-serv_hierarchy-serv_insn_add-consumer-93a8cf7a47f2",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011295231059193611,
+   "elapsed_seconds": 69.1287419591099
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261208T155458Z-serv_hierarchy-serv_insn_add-sst-1fbac7955975",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01141820102930069,
+   "elapsed_seconds": 7.459230542881414
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261208T155557Z-serv_hierarchy-serv_insn_add-hgate-3eb690bb5b1a",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01134292408823967,
+   "elapsed_seconds": 35.313073048135266
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261208T155633Z-serv_hierarchy-serv_insn_add-hproof-c13dd442ce2d",
+   "engine_jobs": 8,
+   "queue_seconds": 0.018777739023789763,
+   "elapsed_seconds": 9.222184490878135
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261208T155644Z-serv_hierarchy-serv_insn_add-hproof-d8db3911eef0",
+   "engine_jobs": 8,
+   "queue_seconds": 0.010550651932135224,
+   "elapsed_seconds": 8.864314751932397
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261208T155655Z-serv_hierarchy-serv_insn_add-consumer-c27f941f48b4",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01149291405454278,
+   "elapsed_seconds": 68.93944918806665
+  },
+  {
+   "kind": "sst",
+   "run_id": "20261208T155806Z-serv_hierarchy-serv_insn_add-sst-e95a911e9078",
+   "engine_jobs": 8,
+   "queue_seconds": 0.018034815089777112,
+   "elapsed_seconds": 7.664769639959559
+  },
+  {
+   "kind": "hgate",
+   "run_id": "20261208T155937Z-serv_hierarchy-serv_insn_add-hgate-4d294cdc1f9b",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011002687038853765,
+   "elapsed_seconds": 35.458943309029564
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261208T160025Z-serv_hierarchy-serv_insn_add-hproof-ff8de4c844ee",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011262048967182636,
+   "elapsed_seconds": 8.911975356983021
+  },
+  {
+   "kind": "hproof",
+   "run_id": "20261208T160014Z-serv_hierarchy-serv_insn_add-hproof-2ec6f4d90441",
+   "engine_jobs": 8,
+   "queue_seconds": 0.018698917934671044,
+   "elapsed_seconds": 8.91844813292846
+  },
+  {
+   "kind": "consumer",
+   "run_id": "20261208T160038Z-serv_hierarchy-serv_insn_add-consumer-e4f56650cf6d",
+   "engine_jobs": 8,
+   "queue_seconds": 0.01755948504433036,
+   "elapsed_seconds": 69.03689759108238
+  }
+ ],
+ "final": {
+  "launched": true,
+  "label": "final_completed",
+  "reason": null,
+  "final": "cut",
+  "limit_seconds": 1146,
+  "dispatch_offset": 628.1522427909076,
+  "end_offset": 1070.4631929174066,
+  "status": "completed",
+  "refusal": null,
+  "problems": [],
+  "targets": {
+   "pc": {
+    "first": {
+     "part": "cut",
+     "proved": true,
+     "seconds_from_tool_start": 437.86,
+     "time_source": "on_determined",
+     "verdict": "proved"
+    },
+    "parts": [
+     {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 437.86,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     }
+    ],
+    "proved": true
+   },
+   "rd": {
+    "first": {
+     "part": "cut",
+     "proved": true,
+     "seconds_from_tool_start": 13.23,
+     "time_source": "on_determined",
+     "verdict": "proved"
+    },
+    "parts": [
+     {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 13.23,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     }
+    ],
+    "proved": true
+   }
+  },
+  "cut_targets": {
+   "pc": {
+    "credited_kind": "proved_on_cut_under_certified_assumptions",
+    "determined_seconds_from_prove_start": 426.404,
+    "determined_time_source": "on_determined",
+    "engine": "Hp",
+    "engine_local_seconds": "0.29026293754577637",
+    "seconds_from_tool_start": 437.86,
+    "session_brackets": [
+     {
+      "console_line": 13470,
+      "engine": "Hp",
+      "engine_local_seconds": 0.29,
+      "property": "testbench.checker_inst.o_pc_wdata_match",
+      "session_lower_s": 195.03,
+      "session_upper_s": 426.11
+     }
+    ],
+    "verdict": "proved"
+   },
+   "rd": {
+    "credited_kind": "proved_on_cut_under_certified_assumptions",
+    "determined_seconds_from_prove_start": 1.774,
+    "determined_time_source": "on_determined",
+    "engine": "Hp",
+    "engine_local_seconds": "1.465397834777832",
+    "seconds_from_tool_start": 13.23,
+    "session_brackets": [
+     {
+      "console_line": 12166,
+      "engine": "Hp",
+      "engine_local_seconds": 1.47,
+      "property": "testbench.checker_inst.o_rd_wdata_match",
+      "session_lower_s": 0.29,
+      "session_upper_s": 195.03
+     }
+    ],
+    "verdict": "proved"
+   }
+  },
+  "cut_call": {
+   "clean": true,
+   "elapsed_seconds_including_queue": 435.52323022391647,
+   "engine_jobs": 8,
+   "label": "serv_hierarchy-serv_insn_add-cut_final",
+   "outcome": "completed",
+   "prove_limits_seconds": {
+    "consumer": 1146
+   },
+   "purpose": "cut_final_original_targets",
+   "queue_seconds": 0.018767713103443384,
+   "returncode": 0,
+   "run_dir": "<site-root>/artifacts/runs/20261208T160221Z-serv_hierarchy-serv_insn_add-cut_final-b391cdfe9bc5",
+   "run_id": "20261208T160221Z-serv_hierarchy-serv_insn_add-cut_final-b391cdfe9bc5",
+   "script_sha256": "9ed46bb3784a14990e757323ad2a54adf8f8f9a39ef15c42ad6c90701b2a8a21",
+   "watchdog_seconds": 1266
+  },
+  "cut_evidence": {
+   "budget": {
+    "engine_jobs": 8,
+    "limits": {
+     "consumer": 1146
+    },
+    "watchdog_seconds": 1266
+   },
+   "cut_valid": true,
+   "problems": [],
+   "run_clean": true,
+   "stamps": {
+    "prove_end_epoch_ms": 1796746175395,
+    "prove_start_epoch_ms": 1796745747354,
+    "targets": {
+     "pc": {
+      "determined_epoch_ms": 1796746173758,
+      "determined_seconds_from_prove_start": 426.404,
+      "determined_time_source": "on_determined",
+      "engine": "Hp",
+      "engine_local_seconds": "0.29026293754577637",
+      "on_determined": {
+       "arguments": "determined <embedded>::testbench.checker_inst.o_pc_wdata_match 2",
+       "engine": "Hp",
+       "epoch_ms": "1796746173758",
+       "event": "cf_determined",
+       "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+       "status": "proven",
+       "time": "0.29026293754577637",
+       "trace_length": "0",
+       "validity_status": "proven"
+      },
+      "verdict": "proved"
+     },
+     "rd": {
+      "determined_epoch_ms": 1796745749128,
+      "determined_seconds_from_prove_start": 1.774,
+      "determined_time_source": "on_determined",
+      "engine": "Hp",
+      "engine_local_seconds": "1.465397834777832",
+      "on_determined": {
+       "arguments": "determined <embedded>::testbench.checker_inst.o_rd_wdata_match 2",
+       "engine": "Hp",
+       "epoch_ms": "1796745749128",
+       "event": "cf_determined",
+       "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+       "status": "proven",
+       "time": "1.465397834777832",
+       "trace_length": "0",
+       "validity_status": "proven"
+      },
+      "verdict": "proved"
+     }
+    }
+   },
+   "transfer": {
+    "closed": true,
+    "missing": [],
+    "support": "provider run re-verified: module as top, all state bits X, free inputs; a single-cycle C proved there holds on every connected cycle; a prev_v1 C relates the instance's own port values at cycle t to its port values at t+1 under the same clock, so it too holds at every connected cycle"
+   },
+   "usable": true
+  },
+  "assumed": {
+   "contracts": [
+    "civ_hc_c1_0e2f78c0c0e1"
+   ],
+   "local_helpers": [
+    "civ_lh_h_decode_matches_rvfi_insn",
+    "civ_lh_h_no_new_irq_after_reset",
+    "civ_lh2_h_no_fetch_while_counting",
+    "civ_lh2_h_init_done_implies_two_stage"
+   ]
+  },
+  "width_problems": []
+ },
+ "server": {
+  "cell": "a8-m1r-add-42",
+  "driving_property": "rd",
+  "policy": {
+   "max_c_rounds": 2,
+   "max_candidates": 3,
+   "shapes": [
+    "hold_v1",
+    "capture_v1",
+    "prev_v1"
+   ]
+  },
+  "m1": {
+   "h_after_c_rounds": 1,
+   "label": "development_pilot",
+   "max_h_batches": 1,
+   "max_helpers": 2,
+   "residual_depth": 3
+  },
+  "rounds": [
+   {
+    "round": 1,
+    "outcome": "certified",
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "abstract_cex_unresolved"
+    },
+    "replays": {
+     "rd": "spurious_for_this_projection"
+    },
+    "contract_response": {
+     "status": "contracts",
+     "origin": "claude-cli:claude-opus-5-5"
+    },
+    "contracts": [
+     {
+      "name": "c1_0e2f78c0c0e1",
+      "shape": "prev_v1",
+      "expression": "((i_raddr >> 4) == 10'h000) |=> (o_rdata == 2'b00)",
+      "gate": "blocked",
+      "provider": "proved"
+     }
+    ],
+    "not_admitted": [],
+    "gate_baseline": "covered",
+    "progress": {
+     "basis": "individually blocked in the revalidated gate, independently proved by a provider bound to that gate, and imported with a closed transfer",
+     "by": [
+      "c1_0e2f78c0c0e1"
+     ],
+     "dropped_prior_certified": [],
+     "gate_run_id": "20261208T155321Z-serv_hierarchy-serv_insn_add-blocking-2545c4f56c8e",
+     "old_witness_excluded": true,
+     "retry_run_id": "20261208T155349Z-serv_hierarchy-serv_insn_add-consumer-93a8cf7a47f2",
+     "retry_targets": {
+      "pc": "pending",
+      "rd": "pending"
+     },
+     "target": "rd",
+     "transfer_closed": true
+    }
+   },
+   {
+    "round": 2,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "pending"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": null,
+     "target": "rd",
+     "sst": "<site-root>/artifacts/all8-rerun-20261207/stage-4/cells/a8-m1r-add-42/job/phases/sst-8a577944cd93",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_decode_matches_rvfi_insn": {
+       "expression": "(wrapper.uut.cpu.rvfi_insn == 32'd0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.rvfi_insn[14:12]))",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      },
+      "h_no_new_irq_after_reset": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_decode_matches_rvfi_insn": {
+       "expression": "(wrapper.uut.cpu.rvfi_insn == 32'd0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.rvfi_insn[14:12]))",
+       "verdict": "proved_local",
+       "native_problem": null
+      },
+      "h_no_new_irq_after_reset": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 3,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "pending"
+    },
+    "replays": {},
+    "helper": {
+     "outcome": "local_helpers_proved",
+     "residual": {
+      "depth": 3
+     },
+     "target": "rd",
+     "sst": "<site-root>/artifacts/all8-rerun-20261207/stage-4/cells/a8-m1r-add-42/job/phases/sst-c291393b9ffe",
+     "gate_baseline": "covered",
+     "candidates": {
+      "h_init_done_implies_two_stage": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.state.init_done || wrapper.uut.cpu.two_stage_op",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      },
+      "h_no_fetch_while_counting": {
+       "expression": "wrapper.uut.i_rst || !(wrapper.uut.cpu.state.ibus_cyc && wrapper.uut.cpu.state.o_cnt_en)",
+       "gate": "blocked",
+       "eligible": true,
+       "feedback": null
+      }
+     },
+     "proofs": {
+      "h_init_done_implies_two_stage": {
+       "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.state.init_done || wrapper.uut.cpu.two_stage_op",
+       "verdict": "proved_local",
+       "native_problem": null
+      },
+      "h_no_fetch_while_counting": {
+       "expression": "wrapper.uut.i_rst || !(wrapper.uut.cpu.state.ibus_cyc && wrapper.uut.cpu.state.o_cnt_en)",
+       "verdict": "proved_local",
+       "native_problem": null
+      }
+     },
+     "admission": {}
+    }
+   },
+   {
+    "round": 4,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {}
+   }
+  ],
+  "phases": [
+   "blocking-53b5834a1f26",
+   "consumer-52e3c446570f",
+   "consumer-6a165e8e9a6f",
+   "consumer-85f16561d0eb",
+   "consumer-db65b0f70f32",
+   "hgate-03bf4d38fe0d",
+   "hgate-e96ca1022bdf",
+   "hproof-027161b9d286",
+   "hproof-446c2561e602",
+   "hproof-62f8a32a092d",
+   "hproof-aa0854921b1d",
+   "provider-956d7caf8fd1",
+   "replay-c71eb83adc0a",
+   "sst-8a577944cd93",
+   "sst-c291393b9ffe"
+  ]
+ },
+ "attribution": {
+  "exit": 0,
+  "attributed": true,
+  "problems": []
+ }
+}

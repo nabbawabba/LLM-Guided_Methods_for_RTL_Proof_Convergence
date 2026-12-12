@@ -1,0 +1,174 @@
+{
+ "attribution": {
+  "attributed": true,
+  "final_jobs": 8,
+  "final_width_evidence": {
+   "20261208T121355Z-serv_hierarchy-serv_insn_xori-cut_final-d2407dec3e14": {
+    "jg_log_max": [
+     "auto"
+    ],
+    "jobs": 8,
+    "launch_jobs": [
+     "8"
+    ],
+    "manifest_jobs": 8,
+    "problems": [],
+    "readback": {
+     "end": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ],
+     "start": [
+      {
+       "max_jobs": "8",
+       "max_local_jobs": "8",
+       "requested": "8"
+      }
+     ]
+    },
+    "use": {
+     "engine_jobs_started": [
+      "10"
+     ],
+     "engines_started": [
+      "10"
+     ]
+    }
+   }
+  },
+  "finals": [
+   {
+    "engine_jobs": 8,
+    "final_dir": "a8q-c-xori-31-cut-1224s/cut",
+    "label": "serv_hierarchy-serv_insn_xori-cut_final",
+    "run_id": "20261208T121355Z-serv_hierarchy-serv_insn_xori-cut_final-d2407dec3e14"
+   }
+  ],
+  "learning_calls": 5,
+  "learning_calls_after_first_final": [],
+  "learning_jobs": 8,
+  "m2_final": {
+   "contracts": [
+    "civ_hc_c1_2933d6a334e6"
+   ],
+   "final_dir": "<site-root>/artifacts/all8-rerun-20261207/stage-3/con/finals-m2c/a8q-c-xori-31-cut-1224s",
+   "imported": [
+    "civ_ih_1",
+    "civ_ih_2",
+    "civ_ih_3",
+    "civ_ih_4"
+   ],
+   "problems": [],
+   "run_id": "20261208T121355Z-serv_hierarchy-serv_insn_xori-cut_final-d2407dec3e14",
+   "stopats": [
+    "wrapper.uut.rf_ram.o_rdata"
+   ]
+  },
+  "problems": []
+ },
+ "cell": "a8q-m2c-xori-31",
+ "ok": true,
+ "problems": [],
+ "recomputed": {
+  "C": 210.79129099845886,
+  "F_record": 538.9627993740141,
+  "F_seen": 549.6687319278717,
+  "credit": {
+   "full_case_credited": true,
+   "pc": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 1260.6051202335357,
+    "seconds_from_tool_start": 709.754,
+    "sources": {
+     "final": 1260.6051202335357,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 1260.6051202335357,
+    "time_source": "on_determined"
+   },
+   "rd": {
+    "clock": "case clock (global t0)",
+    "credited": true,
+    "offset_seconds": 563.9721202335357,
+    "seconds_from_tool_start": 13.121,
+    "sources": {
+     "final": 563.9721202335357,
+     "learner": null,
+     "prefix": null
+    },
+    "stage": "final_cut",
+    "t": 563.9721202335357,
+    "time_source": "on_determined"
+   }
+  },
+  "d_seconds": 1.5672409534454346,
+  "final_record": {
+   "branch": "shared",
+   "certificates": [
+    {
+     "assume": "civ_gh_cert_1",
+     "candidate_id": "h_decode_matches_rvfi_insn",
+     "certificate_sha256": "4f6392e2d43b1a61f855fe8efb4c8e3132576b3bba8c224e70eb0714ac4e5daf",
+     "direct_run_id": "20261208T120825Z-serv_hierarchy-serv_insn_xori-global_h_proof_H1-be2d70b6944c",
+     "expression": "wrapper.uut.i_rst || !(wrapper.uut.cpu.cnt_en || !wrapper.uut.cpu.state.ibus_cyc) || ((wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 32'd31)) && (wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 32'd7)) && (wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 32'd1)) && (wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 32'd1)) && (wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 32'd1)) && (wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 32'd1)) && (wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 32'd1)) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 32'd1)))",
+     "helper_key": "3883a128336737d9c94645d00173be4e27060e3dff6749b338512d2711829ca6",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_2",
+     "candidate_id": "h_update_rd_counter_wrapped",
+     "certificate_sha256": "526e904d6f8571604bcdb65f2b38013014bb6e522b4242330fbb6d17f2b9d749",
+     "direct_run_id": "20261208T120832Z-serv_hierarchy-serv_insn_xori-global_h_proof_H2-0970c4611ff7",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.update_rd || (wrapper.uut.cpu.state.o_cnt == 3'd0)",
+     "helper_key": "d3a4e25dcbf7f6760c75f97957b8f30ab6df88750246e5647ec98674518e243a",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_3",
+     "batch": "child",
+     "candidate_id": "h_no_fetch_while_counting",
+     "certificate_sha256": "dcfb1e057e8c78d78336b762e0effc5051bf49fc66bf58bb0c628efb3ae1750c",
+     "direct_run_id": "20261208T121207Z-serv_hierarchy-serv_insn_xori-global_h_proof_H1-230c8cb958cf",
+     "expression": "wrapper.uut.i_rst || ((((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0)) && !(wrapper.uut.cpu.state.ibus_cyc && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'd0)))",
+     "helper_key": "ae10a692b780c7b69f597dd2a61555e40d1887ddfe794f7d196dbfb773821793",
+     "kind": "direct_global"
+    },
+    {
+     "assume": "civ_gh_cert_4",
+     "batch": "child",
+     "candidate_id": "h_retire_update_rd_matches_decode",
+     "certificate_sha256": "5b64162c39c311401ed131aa53612f4b5fc2aa7e079255cff8b3bf5b49130890",
+     "direct_run_id": "20261208T121215Z-serv_hierarchy-serv_insn_xori-global_h_proof_H2-6c2b5aafa949",
+     "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.gen_debug.debug.update_rd == (wrapper.uut.cpu.trap || (wrapper.uut.cpu.rd_op && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 != 5'd0))))",
+     "helper_key": "0872dadffd18fc317fd95b026607d32ec1f63dfcca1f04626103fe2a444b8063",
+     "kind": "direct_global"
+    }
+   ],
+   "dispatch_t": 538.9627993740141,
+   "key": "final",
+   "launched": true,
+   "run_id": "20261208T121352Z-serv_hierarchy-serv_insn_xori-global_fresh_final-f05d9fdf5aa0"
+  },
+  "notes": []
+ },
+ "stock_imports": {
+  "imported": [
+   "civ_ih_1",
+   "civ_ih_2",
+   "civ_ih_3",
+   "civ_ih_4"
+  ],
+  "refused": []
+ },
+ "tree_hash": {
+  "after": "9ee42cbba6e46b65c56fafb639a7cb3b6f60ab5d2d0f9ae49584464f5497e0c4",
+  "before": "9ee42cbba6e46b65c56fafb639a7cb3b6f60ab5d2d0f9ae49584464f5497e0c4"
+ },
+ "utc": "2026-12-08T12:36:12Z"
+}

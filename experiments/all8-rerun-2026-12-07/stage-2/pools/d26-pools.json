@@ -1,0 +1,40 @@
+{
+ "d26-T600": {
+  "dropped": [
+   {
+    "helper": "xori/h_no_timer_irq",
+    "same_as": "add/h_no_new_irq"
+   },
+   {
+    "helper": "bge/h_no_new_irq",
+    "same_as": "add/h_no_new_irq"
+   }
+  ],
+  "pool": [
+   "add/h_no_new_irq@256.1",
+   "add/h_cnt_ring_ctrl@263.6",
+   "xori/h_decode_matches_rvfi_insn@238.1",
+   "xori/h_update_rd_after_cnt_wrap@245.5",
+   "xori/h_ibus_idle_counter_onehot@458.1",
+   "srai/h_decode_matches_rvfi_insn@215.8",
+   "srai/h_opimm_regaddr_stable@223.7",
+   "srai/h_ibus_wait_core_idle@430.2",
+   "srai/h_ibus_wait_idle_and_cnt_onehot@438.7",
+   "jalr/h_rvfi_valid_post_done_ctrl@170.4",
+   "jalr/h_rvfi_valid_cnt_zero_noinit@177.5",
+   "bge/h_insn_pc_track@253.6",
+   "bge/h_rf_cnt_align@261.6",
+   "bge/h_fetch_idle_counter@456.1",
+   "andi/h_insn_latch_coherent_idle@211.7",
+   "andi/h_insn_latch_coherent_fetchwait@218.7",
+   "andi/h_fetch_counter_handshake@488.2",
+   "andi/h_irq_off_counter_onehot@496.7",
+   "sb/h_decode_matches_rvfi_insn@235.5",
+   "sb/h_rvfi_valid_pc_rdata_consistent@242.5",
+   "sb/h_fetch_excludes_count_strong@494.9",
+   "sb/h_fetch_excludes_count@503.0",
+   "slt/h_decode_matches_rvfi_insn@320.9",
+   "slt/h_serial_pc_tracks_debug_pc@338.9"
+  ]
+ }
+}

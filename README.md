@@ -15,26 +15,31 @@ Decomposition follows an existing RTL instance boundary. The provider proves an 
 
 ## Results
 
-Benchmark: the SERV RISC-V core with the riscv-formal checks for writeback data (RD) and next program counter (PC) of nine instructions, 18 properties in total. Each instruction has 1,800 s including all learning, eight engine jobs per Jasper call, three independent draws. The main cut frees the outputs of the register file memory (`rf_ram`).
+Benchmark: the SERV RISC-V core with the riscv-formal checks for writeback data (RD) and next program counter (PC) of nine instructions, 18 properties in total. Each instruction has 1,800 s including all learning, eight engine jobs in every Jasper call, three draws per method. The main cut frees the outputs of the register file memory (`rf_ram`).
 
 | Properties proved (of 18), draws 1 / 2 / 3 | B0 | BC | M1 | BH (= M2) | M3 |
 |---|---|---|---|---|---|
-| | 9 / 10 / 9 | 10 / 10 / 9 | 14 / 14 / 14 | 13 / 15 / 12 | 13 / 15 / 10 of 15 |
+| | 9 / 11 / 9 | 10 / 12 / 10 | 14 / 14 / 14 | 14 / 15 / 14 | 13 / 14 / 14 |
 
-- Contract plus helpers on the cut (M1) proves ADD and XORI, which the tool alone never proves, in all three draws.
-- The cut step of M2 triggered in 1 of 47 runs, so M2 equals BH on this benchmark.
-- With the same helpers, the final proof is faster on the cut model than on the full design (M3 against BH) and proves the same properties.
-- A further helper round can supply a missing fact, at the price of a later final proof.
-- A deeper cut (`rf_ram_if`) needs a much harder contract; it can be learned and reused but does not pay.
-- Helpers are facts about the design. Shared across the nine instructions inside the same budget, BH proves 16 of 18 in all three draws (a replay on stored runs).
+- Contract plus helpers on the cut (M1) proves ADD and XORI, RD and PC, in all three draws; without helpers they are proved in one draw each (ADD by B0, XORI by BC).
+- M2 took its cut step in 3 of 27 runs and proves the same properties as BH, so it shares BH's column.
+- Moving the final proof to the cut model (M3 against BH) changes proof times in both directions more than it changes what is proved.
+- Up to four helper rounds instead of two: of 13 runs one gains a property (BGE) and none loses one; a run that uses the extra rounds starts its final proof later.
+- BGE needs two specific helpers. A replay without the LLM shows that they are necessary, that the two alone suffice, and that adding them to each of the seven failed BGE runs proves RD and PC in 37–105 s.
+- A deeper cut (`rf_ram_if`) needs a much harder contract and does not pay: learned from scratch it is not complete inside the budget; with the complete contract given, BC and M1 still prove fewer properties than at the main cut.
+- Helpers are facts about the design. Shared across the nine instructions at second 600 (BH-S), BH proves 48 of 54 over the three draws against 43 alone, with no further LLM call; with learning continued under the shared pool (BH-S+), 52 of 54.
 
-[Full report](report/REPORT.md) · [Short version with figures](report/REPORT-SHORT.md) · [Result summary](docs/results.md)
+[Data reported in the paper](report/paper-data/README.md) · [Report of the study](report/all8-rerun-2026-12-07/REPORT.md) · [Every stored value with its record](report/all8-rerun-2026-12-07/raw/RAW-DATA.md) · [All tables](report/all8-rerun-2026-12-07/tables/)
+
+An earlier series of the same study is reported in [report/REPORT.md](report/REPORT.md) ([short version with figures](report/REPORT-SHORT.md), [summary](docs/results.md)). In that series four steps of the global helper loop ran with two engine jobs; the report above repeats every affected method with eight in every step. The method descriptions and figures of the earlier report apply unchanged.
 
 ## Read the project
 
 | Document | Purpose |
 |---|---|
-| [Report](report/REPORT.md) | Methods, benchmark, four research questions, discussion and limitations |
+| [Data reported in the paper](report/paper-data/README.md) | The SERV numbers the paper reports, one table per part of the paper, each value with the path of its record file |
+| [Report of the rerun](report/all8-rerun-2026-12-07/REPORT.md) | Current numbers: main table, helper rounds, the BGE replay, helper sharing; generated tables and every stored value with its record |
+| [Earlier report](report/REPORT.md) | Methods, benchmark, four research questions, discussion and limitations (earlier series) |
 | [Experiments](experiments/README.md) | How each method and experiment is run, stage index, pinned commits, collected results |
 | [Architecture](docs/architecture.md) | Method, control and data architecture, shared components and implementation boundaries |
 | [Usage](docs/usage.md) | Clean-checkout quick start, server setup, entry points and request/resume operation |
@@ -51,7 +56,7 @@ src/civ/        the framework: runner, contract and helper loops, cut constructi
 tests/          offline unit tests
 examples/, benchmarks/, support/, prompts/   toy designs, SERV case manifests, Tcl support, prompt resource
 experiments/    drivers, dispatchers, readers and collected results of the reported experiments
-report/         the report, its short version and figures
+report/         the data reported in the paper (paper-data/), the report of the study with its tables, the earlier report
 docs/           design and operating documentation
 ```
 
@@ -63,7 +68,7 @@ Use the shared runner for every Jasper invocation. It enforces a global maximum 
 
 The features added for the reported experiments (the `rf_ram` and `rf_ram_if` boundaries, the helper round cap, the divergence report and seed contracts of the contract loop, the wider engine grant) are opt-in flags that are off by default.
 
-Raw Jasper runs, logs, traces, model transcripts and the research notes are kept in the project archive outside Git. On the EDA hosts the experiments use one project root, the site root (set by `CIV_SITE_ROOT` or `~/.civ_site_root`; see [experiments](experiments/README.md#site-settings)):
+Raw Jasper runs, logs, traces and the research notes are kept in the project archive outside Git. The records that the rerun's tables are generated from (cell records, model requests and responses, determination stamps) are stored under `experiments/all8-rerun-2026-12-07/` with site paths replaced by placeholders. On the EDA hosts the experiments use one project root, the site root (set by `CIV_SITE_ROOT` or `~/.civ_site_root`; see [experiments](experiments/README.md#site-settings)):
 
 ```text
 <site-root>/

@@ -1,0 +1,33 @@
+{
+ "cell": "s2c-d22-jalr",
+ "checked_utc": "2026-12-08T11:08:40Z",
+ "local_only": false,
+ "notes": [
+  "stage-1 a8_audit flags only stopped F/F2 runs whose readback is the start line at 8 and no end line (stopped by design; our audit checked outcome interrupted): ['20261208T100135Z-a8s2-s2c-d22-jalr-F-e228b9067493']"
+ ],
+ "peak_jasper_sessions": 1,
+ "problems": [],
+ "server_checked": false,
+ "valid": true,
+ "width_audit": {
+  "a8_audit": {
+   "accepted_stopped_tracks": [
+    "20261208T100135Z-a8s2-s2c-d22-jalr-F-e228b9067493"
+   ],
+   "bad": [
+    "20261208T100135Z-a8s2-s2c-d22-jalr-F-e228b9067493 (a8s2-s2c-d22-jalr-F): native readback ['at=start requested=8 max_jobs=8 max_local_jobs=8'] != ['at=start requested=8 max_jobs=8 max_local_jobs=8', 'at=end requested=8 max_jobs=8 max_local_jobs=8']"
+   ],
+   "n_runs": 2,
+   "ok": false,
+   "ran": true,
+   "rc": 2,
+   "stderr_tail": ""
+  },
+  "bad": [],
+  "flows": 0,
+  "jobs": 1,
+  "notes": [],
+  "ok": true,
+  "runs": 2
+ }
+}

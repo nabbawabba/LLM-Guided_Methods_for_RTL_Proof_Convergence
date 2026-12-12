@@ -1,0 +1,237 @@
+{
+  "accounting_dir": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/accounting",
+  "cell": "rai-bc-sb-3",
+  "child_pid": 95149,
+  "child_returncode": 0,
+  "cutoff": null,
+  "drain": {
+    "drained": true,
+    "inflight_marker_retained": false,
+    "live_processes": [],
+    "local_child_exited": true,
+    "native_runs": 1,
+    "note": "drained = the local coordinator exited, no server process names this cell or one of its unfinished native runs, and every native run of this cell has a result. A retained inflight marker additionally needs the parent's `civ.unattended reconcile`.",
+    "phases_without_record": [],
+    "retained_slots": [],
+    "unfinished_runs": [],
+    "utc": "2026-12-03T13:09:34.417603+00:00"
+  },
+  "finished_utc": "2026-12-03T13:09:34.417704+00:00",
+  "guard_events": 4,
+  "lane_released": true,
+  "launcher_ssh_calls": [
+    {
+      "op": "mkdir",
+      "returncode": 0,
+      "seconds": 0.4144690837711096,
+      "started_utc": "2026-12-03T13:08:10.583373+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "start",
+      "returncode": 0,
+      "seconds": 0.7976167500019073,
+      "started_utc": "2026-12-03T13:08:10.999157+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "init",
+      "returncode": 0,
+      "seconds": 0.5171553734689951,
+      "started_utc": "2026-12-03T13:08:11.798420+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "audit",
+      "returncode": 0,
+      "seconds": 0.5771491266787052,
+      "started_utc": "2026-12-03T13:09:25.384802+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "drain",
+      "returncode": 0,
+      "seconds": 8.451296918094158,
+      "started_utc": "2026-12-03T13:09:25.964662+00:00",
+      "timed_out": false
+    }
+  ],
+  "loop_m1": null,
+  "loop_outcome": "unresolved_no_usable_cex",
+  "loop_policy": {
+    "max_c_rounds": 2,
+    "max_candidates": 3,
+    "shapes": [
+      "hold_v1",
+      "capture_v1",
+      "prev_v1"
+    ]
+  },
+  "model_pause_seconds": [],
+  "native_calls": {
+    "all_engine_jobs_2": true,
+    "calls": [
+      {
+        "created_utc": "2026-12-03T13:08:15.163594+00:00",
+        "drain_seconds": 3.554997965693474e-05,
+        "elapsed_seconds": 69.28933388390578,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-3.EECS.Berkeley.EDU",
+        "kind": "consumer",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-ai/cells/rai-bc-sb-3/job/phases/consumer-9663b07e83c0",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.011647257953882217,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261203T130815Z-serv_hierarchy-serv_insn_sb-consumer-b04d5c948e2e",
+        "seconds": 69.28933388390578,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      }
+    ],
+    "count": 1,
+    "note": "server wall stamps are used only to check that native runs did not overlap; budget times use the local monotonic clock",
+    "overlapping_runs": [],
+    "serial_checked_calls": 1,
+    "summed_seconds_including_queue": 69.28933388390578
+  },
+  "native_index_complete": true,
+  "outcome": "finished",
+  "policy_as_declared": true,
+  "session_id": "b5426222-2411-485b-8b1c-3d34599c712c",
+  "stage": "unattended",
+  "targets": {
+    "note": "a proof counts only if the frozen revalidate_consumer re-derives verdict proved from an attributable (usable) consumer; its time is the guard's monotonic end of the step whose report first lists that consumer (an upper bound: a step may also run its replay)",
+    "pc": {
+      "censored_at_seconds": 1300.0,
+      "proved": false,
+      "status": "censored_unsolved"
+    },
+    "rd": {
+      "consumer_phase": "<site-root>/artifacts/boundary-rfram-20261201/stage-ai/cells/rai-bc-sb-3/job/phases/consumer-9663b07e83c0",
+      "offset_seconds": 70.05221220850945,
+      "proved": true,
+      "status": "proved_before_deadline",
+      "validated": true
+    }
+  },
+  "timing": {
+    "budget_seconds": 1300.0,
+    "censored": false,
+    "clock": "time.monotonic (one machine clock, shared by the guard in the coordinator process and the launcher); offsets are seconds after t0",
+    "clock_suspect": false,
+    "crossed_deadline": [],
+    "cutoff": null,
+    "deadline_offset": 1300.0,
+    "elapsed_seconds": 70.05221220850945,
+    "end_definition": "the last guard step_end or turn_end (last required step); the coordinator's final read-only status, its summary and this launcher's audit are not counted",
+    "end_offset": 70.05221220850945,
+    "launch_offset": -2.269479125738144,
+    "observed_model_turns": [],
+    "observed_ssh_calls": [
+      {
+        "end_seen_offset": -1.4837714992463589,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "fingerprint",
+        "seq": "001",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-001-fingerprint",
+          "op": "fingerprint",
+          "returncode": 0,
+          "seconds": 0.49228704534471035,
+          "timed_out": false
+        },
+        "start_before_offset": -2.2653790824115276,
+        "start_seen_offset": -2.005334625020623
+      },
+      {
+        "end_seen_offset": -0.9770709574222565,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "loop",
+        "seq": "002",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-002-loop",
+          "op": "loop",
+          "returncode": 0,
+          "seconds": 0.4802075009793043,
+          "timed_out": false
+        },
+        "start_before_offset": -1.7444222904741764,
+        "start_seen_offset": -1.4837714992463589
+      },
+      {
+        "end_seen_offset": -0.46055249869823456,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "claim",
+        "seq": "003",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-003-claim",
+          "op": "claim",
+          "returncode": 0,
+          "seconds": 0.5321455840021372,
+          "timed_out": false
+        },
+        "start_before_offset": -1.2320107910782099,
+        "start_seen_offset": -0.9770709574222565
+      },
+      {
+        "end_seen_offset": 0.05908358283340931,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "status",
+        "seq": "004",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-004-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 0.5548893343657255,
+          "timed_out": false
+        },
+        "start_before_offset": -0.7165547907352448,
+        "start_seen_offset": -0.46055249869823456
+      },
+      {
+        "end_seen_offset": 70.27972866594791,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "step",
+        "seq": "005",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-005-step",
+          "op": "step",
+          "returncode": 0,
+          "seconds": 70.04686562344432,
+          "timed_out": false
+        },
+        "start_before_offset": -0.2013714574277401,
+        "start_seen_offset": 0.05908358283340931
+      },
+      {
+        "end_seen_offset": 70.79392687417567,
+        "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh",
+        "op": "status",
+        "seq": "006",
+        "span": {
+          "journal": "<workspace>/boundary-rfram-2026-12-01/stage-ai/runs/rai-bc-sb-3/case/segments/001-6d63b1e5/ssh/ssh-006-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 0.5971559174358845,
+          "timed_out": false
+        },
+        "start_before_offset": 70.02242425084114,
+        "start_seen_offset": 70.27972866594791
+      }
+    ],
+    "overrun_note": "only a step or turn dispatched before the cutoff can end after it (a native step drains, a model wait is capped at the remaining time)",
+    "overrun_seconds": 0.0,
+    "process_exit_offset": 70.79525429010391,
+    "t0": "guard: monotonic entry of the first controller step (first native solve)",
+    "t0_monotonic": 10263454.22681675,
+    "wall_minus_monotonic_drift_seconds": -0.0035385191440582275,
+    "within_budget": true
+  },
+  "unattended_outcome": "finished:unresolved_no_usable_cex",
+  "unattended_stop": null
+}

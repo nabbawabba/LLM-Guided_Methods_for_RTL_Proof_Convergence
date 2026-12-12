@@ -1,0 +1,201 @@
+{
+  "admission": {
+    "admitted_for_gate": [
+      "h_pc_serial_update_tracks_debug_pc"
+    ],
+    "candidates": [
+      {
+        "expression": "wrapper.uut.cpu.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (wrapper.uut.cpu.ctrl_pc_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.ctrl.o_ibus_adr == wrapper.uut.cpu.gen_debug.debug.pc)) && (!wrapper.uut.cpu.ctrl_pc_en || wrapper.uut.cpu.jump || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || ((wrapper.uut.cpu.ctrl.o_ibus_adr == (((wrapper.uut.cpu.gen_debug.debug.pc + 4) << (32 - (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3:3] ? 3 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2:2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1:1] ? 1 : 0)))))) | (wrapper.uut.cpu.gen_debug.debug.pc >> (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3:3] ? 3 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2:2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1:1] ? 1 : 0))))))) && (wrapper.uut.cpu.ctrl.pc_plus_4_cy_r == ((((wrapper.uut.cpu.gen_debug.debug.pc + 4) ^ wrapper.uut.cpu.gen_debug.debug.pc ^ 4) >> (wrapper.uut.cpu.state.o_cnt * 4 + (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[3:3] ? 3 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[2:2] ? 2 : (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb[1:1] ? 1 : 0))))) & 1)))))",
+        "id": "h_pc_serial_update_tracks_debug_pc",
+        "referenced": [
+          "wrapper.uut.cpu.ctrl.o_ibus_adr",
+          "wrapper.uut.cpu.ctrl.pc_plus_4_cy_r",
+          "wrapper.uut.cpu.ctrl_pc_en",
+          "wrapper.uut.cpu.gen_debug.debug.pc",
+          "wrapper.uut.cpu.gen_debug.debug.rvfi_valid",
+          "wrapper.uut.cpu.i_rst",
+          "wrapper.uut.cpu.jump",
+          "wrapper.uut.cpu.mret",
+          "wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb",
+          "wrapper.uut.cpu.state.o_cnt",
+          "wrapper.uut.cpu.trap"
+        ],
+        "signals": [
+          "wrapper.uut.cpu.i_rst",
+          "wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb",
+          "wrapper.uut.cpu.ctrl_pc_en",
+          "wrapper.uut.cpu.gen_debug.debug.rvfi_valid",
+          "wrapper.uut.cpu.ctrl.o_ibus_adr",
+          "wrapper.uut.cpu.gen_debug.debug.pc",
+          "wrapper.uut.cpu.jump",
+          "wrapper.uut.cpu.trap",
+          "wrapper.uut.cpu.mret",
+          "wrapper.uut.cpu.state.o_cnt",
+          "wrapper.uut.cpu.ctrl.pc_plus_4_cy_r"
+        ],
+        "verdict": "admitted_for_gate"
+      },
+      {
+        "expression": "wrapper.uut.cpu.i_rst || ((!wrapper.uut.cpu.gen_csr.csr.o_new_irq) && (!wrapper.uut.cpu.jump || wrapper.uut.cpu.decode.opcode[4:4]) && (!wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r || wrapper.uut.cpu.decode.opcode[4:4] || !wrapper.uut.cpu.decode.opcode[2:2]) && (((wrapper.uut.cpu.gen_debug.debug.rvfi_order == 0) && wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]))))",
+        "id": "h_rvfi_insn_matches_decode_and_no_spurious_jump_trap",
+        "reason": "candidate id (52 characters) does not match the native helper id h_[A-Za-z0-9_]{1,40}",
+        "signals": [
+          "wrapper.uut.cpu.i_rst",
+          "wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+          "wrapper.uut.cpu.jump",
+          "wrapper.uut.cpu.decode.opcode",
+          "wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r",
+          "wrapper.uut.cpu.gen_debug.debug.rvfi_order",
+          "wrapper.uut.cpu.state.ibus_cyc",
+          "wrapper.uut.cpu.gen_debug.debug.rvfi_valid",
+          "wrapper.uut.cpu.gen_debug.debug.rvfi_insn",
+          "wrapper.uut.cpu.decode.funct3",
+          "wrapper.uut.cpu.decode.op20",
+          "wrapper.uut.cpu.decode.op21",
+          "wrapper.uut.cpu.decode.op22",
+          "wrapper.uut.cpu.decode.op26",
+          "wrapper.uut.cpu.decode.imm30"
+        ],
+        "verdict": "inadmissible_grammar"
+      }
+    ],
+    "context_sha256": "51830c98e90e98e3897bbeef69ba644ce19d41cd09148aeb91c456846b369106",
+    "layer": "serv_helper_request",
+    "meaning": "textual admission only: admitted_for_gate may be sent to the witness gate; nothing here is a gate result or a proof",
+    "outcome": "admitted",
+    "request_sha256": "8b75f574a669a6e2f378a4dfe4301f1b17914dc8d33bf59329055f0e4e4d2c4d",
+    "response_sha256": "950d979f85807f9418b688472226972bfa4f17d26e0bfd116dab036b80c91cdb",
+    "scope": "global",
+    "version": 1
+  },
+  "baseline": "covered",
+  "gate_record": {
+    "baseline": "CIV_BLK_GH_BASE",
+    "context_pins": {
+      "request_sha256": "8b75f574a669a6e2f378a4dfe4301f1b17914dc8d33bf59329055f0e4e4d2c4d"
+    },
+    "context_sha256": "f54bf496d555ffe3686af80de13925b5e4e7be6c69f371a8506fa2bdf26e70ef",
+    "kind": "global_gate",
+    "note": "blocked means the candidate excludes this finite witness in this context; it is eligibility for an independent proof, never validity or a P verdict",
+    "prefix_frames": 1,
+    "queries": {
+      "CIV_BLK_GH_BASE": {
+        "candidates": [],
+        "check_key": "f9a5d1b258cff67f10ba66a6fc5515dcc38de85ee85cfe004d153a0cd6c70122",
+        "sequence_sha256": "39d3dede0e5d34f07aa9921ff3af1e720f60c9ea2499db141ef3cd9090986eb6",
+        "status": "covered",
+        "verdict": "baseline_covered"
+      },
+      "CIV_BLK_GH_H1": {
+        "candidates": [
+          "H1"
+        ],
+        "check_key": "75845f71e38c04fad4f02e762eb56b6154c7d23e7a3bb58bbffc07a9db2d7583",
+        "sequence_sha256": "bbe206c8cb752661b06f44d261f5d610e06dfe829ccdaed445d80553b145e3ea",
+        "status": "unreachable",
+        "verdict": "blocked"
+      }
+    },
+    "scope": "uninitialized_cti",
+    "source": {
+      "export_sha256": "4713aa04a8f876e11577233f4753af23e398c710d34c32a85529a3810f75dd17",
+      "request_sha256": "8b75f574a669a6e2f378a4dfe4301f1b17914dc8d33bf59329055f0e4e4d2c4d",
+      "sst_run_id": "20261208T111412Z-serv_hierarchy-serv_insn_slt-global_sst-c67917b88781",
+      "trace_id": "1",
+      "unknown": []
+    },
+    "window": 2,
+    "witness_sha256": "e0631f794e9fb72295090835d31f6780f1fcfed682469f4f785c2f8496b4ecc2"
+  },
+  "init": {
+    "added_after_properties": [],
+    "constant_registers": "reset wrapper._assume_0 wrapper._assume_0_precondition1 wrapper._assume_0_2 wrapper._assume_0_2_precondition1",
+    "effective_state_bits": 3026,
+    "final_state_bits": 3026,
+    "loaded_initialized_bits": 138,
+    "note": "readbacks may not enumerate all property-monitor state; reported, not interpreted",
+    "other_state_names": []
+  },
+  "problems": [],
+  "provider": {
+    "artifact_sha256": {
+      "completion.json": "551c98204acd6daa500a6359b47b2f39014e7f1055791b55495dc1b0b85f2880",
+      "invocation.json": "f305d895a4bd23a373dbad0e8042dda52389a95315ec855d36c5e2faf6bce98f",
+      "last-message.json": "8cdeb1429b493094b026d2f26fa95aef83f23e7816b05bf18b131a68e1b41eb8",
+      "launch.json": "6a546b3c73be7157836dac66b8f4087063ff90f019f13ccb5abbfface6ab74bc",
+      "normalized-response.json": "950d979f85807f9418b688472226972bfa4f17d26e0bfd116dab036b80c91cdb",
+      "request.json": "8b75f574a669a6e2f378a4dfe4301f1b17914dc8d33bf59329055f0e4e4d2c4d"
+    },
+    "artifacts": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-24/a8-g-slt-24/model",
+    "declared": {
+      "effort": "high",
+      "model": "claude-opus-5-5",
+      "session_id": "dd6bd113-ea41-412c-a3f0-6def809c9973"
+    },
+    "model": {
+      "adapter_recorded_effort": "high",
+      "adapter_recorded_model": "claude-opus-5-5",
+      "answer_note": "last-message.json is the model's candidates-only answer; normalized-response.json is the exact response the adapter returned. They are different bytes and are hashed separately.",
+      "answer_source": "verified_result_text",
+      "backend_id": "claude-cli",
+      "contract_dialect": null,
+      "native_answer_sha256": "8cdeb1429b493094b026d2f26fa95aef83f23e7816b05bf18b131a68e1b41eb8",
+      "normalized_response_sha256": "950d979f85807f9418b688472226972bfa4f17d26e0bfd116dab036b80c91cdb",
+      "request_sha256": "8b75f574a669a6e2f378a4dfe4301f1b17914dc8d33bf59329055f0e4e4d2c4d",
+      "requested_effort": "high",
+      "requested_model": "claude-opus-5-5",
+      "session_id": "dd6bd113-ea41-412c-a3f0-6def809c9973",
+      "session_mode": "new",
+      "structured_output_shape": "structured_output_object",
+      "task": "helper_candidates",
+      "usage": {
+        "input_tokens": 164536,
+        "output_tokens": 19226
+      },
+      "usage_detail": {
+        "cache_creation_input_tokens": 162335,
+        "cache_read_input_tokens": 2199,
+        "definitions": {
+          "cache_creation_input_tokens": "usage.cache_creation_input_tokens for this turn, raw.",
+          "cache_read_input_tokens": "usage.cache_read_input_tokens for this turn, raw.",
+          "envelope_input_tokens": "The normalized response reports total_input_tokens as input_tokens so it is comparable to a single-call input count from another backend. It is omitted when the total is unknown.",
+          "num_turns": "A CLI-internal turn counter for one invocation; a schema-delivering invocation was observed to report 2. It is not a command launch attempt count and not a per-turn billing unit.",
+          "output_tokens": "usage.output_tokens for this turn, raw.",
+          "per_turn_cost_usd": "Unknown. The CLI reports only session-cumulative cost; no price is inferred from token counts and no predecessor delta is computed here.",
+          "session_cumulative": "modelUsage and total_cost_usd are cumulative over the whole CLI session, verified on resumed turns. They must never be charged or summed per turn.",
+          "source": "All current-turn counts come from the result's top-level usage object.",
+          "total_input_tokens": "Total input processed this turn: uncached + cache creation + cache read. Null when any component is absent; an absent component is never assumed to be zero.",
+          "uncached_input_tokens": "usage.input_tokens: current-turn input that was neither cached nor written to cache."
+        },
+        "missing_input_components": [],
+        "output_tokens": 19226,
+        "total_input_tokens": 164536,
+        "uncached_input_tokens": 2
+      },
+      "usage_known": true
+    }
+  },
+  "rows": {
+    "h_pc_serial_update_tracks_debug_pc": {
+      "eligible": true,
+      "feedback": null,
+      "gate_verdict": "blocked",
+      "query": "H1"
+    }
+  },
+  "run_id": "20261208T111713Z-serv_hierarchy-serv_insn_slt-global_gate-a47ac82f147b",
+  "verdicts": {
+    "CIV_BLK_GH_BASE": {
+      "candidates": [],
+      "status": "covered",
+      "verdict": "baseline_covered"
+    },
+    "CIV_BLK_GH_H1": {
+      "candidates": [
+        "H1"
+      ],
+      "status": "unreachable",
+      "verdict": "blocked"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "cells": {
+  "slt-26": {
+   "case": "slt",
+   "cell": "a8-g-slt-26",
+   "config": "roots/slt-26/config.json",
+   "outputs": "roots/slt-26/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-26"
+  },
+  "slt-27": {
+   "case": "slt",
+   "cell": "a8-g-slt-27",
+   "config": "roots/slt-27/config.json",
+   "outputs": "roots/slt-27/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-27"
+  },
+  "slt-28": {
+   "case": "slt",
+   "cell": "a8-g-slt-28",
+   "config": "roots/slt-28/config.json",
+   "outputs": "roots/slt-28/client",
+   "server_area": "artifacts/all8-rerun-20261207/stage-1/global/slt-28"
+  }
+ },
+ "label": "All-8 rerun stage 1, BH-only SLT draws 26, 27 and 28 (28 = registered repeat of slt-25): the a8-g global cell with the SLT driving rule, core e2aa201 (--drive-past-p0-proved)",
+ "protocol": "all8-rerun-2026-12-07/stage-1/PROTOCOL.md"
+}

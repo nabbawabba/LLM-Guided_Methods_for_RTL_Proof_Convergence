@@ -1,0 +1,98 @@
+{
+ "call_sh_sha256": "b87b2c934f4fc7c4408238493c0d5b404ca7592d7cd047d4d0d704df8589d0ce",
+ "civ_tcl_sha256": "8773f23a1f72cdcd57c36f0273b7a58ba02edd155f6add4b8d781092f13ae59d",
+ "engine_jobs": 8,
+ "final_limit_s": 300,
+ "group": "A",
+ "helper_limit_s": 60,
+ "helpers": [
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "certificate_sha256": "a69e9e83cb1dbbbcc0910bb6e3ce94f6a541e258ccb82e8db97d9c729f2911ec",
+   "sha256": "e37f762af04cd9378191955da7f3412d4e3f7d73dcec88cc3494d21b49354f04",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[0]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_rcnt_tracks_bit_counter",
+   "certificate_sha256": "6d9db87054e201a38b8657782bf9ba1d43a4eacb95b59d61b03a8a095866c208",
+   "sha256": "44495a42b90a30bd8768e0c8555d55bf3b483f347d36151de40b20ea040962b6",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[1]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_no_fetch_while_counting",
+   "certificate_sha256": "cd08861da161338d2351876d4d7de413b16d33bab4e9c2beab32b90ec0c245a1",
+   "sha256": "3d779a0042d224386386f576a0932cd9febca9c395f28ccccd7a58454ea66d79",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[2]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "batch3",
+   "candidate_id": "h_no_spurious_irq",
+   "certificate_sha256": "1b2e3a71c774b614ec6b9ddb163f5bca7b5a520d6e03e32f1ce6cee1e216f84b",
+   "sha256": "ab4197dd03bf23af38da03738c86f844d2bc06a3d675b971fcd4d7380faeccd3",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[3]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_5",
+   "batch": "batch3",
+   "candidate_id": "h_rvfi_valid_core_idle",
+   "certificate_sha256": "fff023e7434eb3a1b24779f29ed184996584a2da231d8f6f6ee33510e05fe2e3",
+   "sha256": "f0e88ce909df666b83e9e0db57d57efc4c569e425173d410ed4c4950b8565203",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[4]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_6",
+   "batch": "batch4",
+   "candidate_id": "h_branch_misalign_trap_implies_imm_bit1",
+   "certificate_sha256": "de20b9ae7521cc7e56b33722b641276285b643ad3b91029855975419aeebde5d",
+   "sha256": "47096603b59857e015d3e8d900085cc6c9a5bd00a9185d5cfea76c0327a6f939",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[5]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_7",
+   "batch": "batch4",
+   "candidate_id": "h_branch_misalign_trap_implies_jump",
+   "certificate_sha256": "3f7d8739e86929e9b947200292d5c44d809baa0e23a8b8e89cf3cd3ed9e4a9e4",
+   "sha256": "52a404f8b83f2343b0863492e89578d81406d4c4eb4625b772a31231c9368f47",
+   "source": "stage-3/tools-global/q/roots/bge-31/client/cells/a8q-g-bge-31/final-shared.json#original.certificates[6]",
+   "unit": "bge-31"
+  },
+  {
+   "assume": "civ_gh_cert_6",
+   "batch": "batch3",
+   "candidate_id": "h_pc_word_aligned",
+   "certificate_sha256": "b8789f009a25604cca998d9005f693f2040ec0bc91f5cc694c6b2cf84cc5ce90",
+   "sha256": "d34c83aa41b761abce70201722c12504cbe0e9a54963a382755e1197834e29a8",
+   "source": "stage-3/tools-global/q/roots/bge-35/client/cells/a8q-g-bge-35/final-shared.json#original.certificates[5]",
+   "unit": "bge-35"
+  }
+ ],
+ "id": "A-31-align",
+ "left_out": null,
+ "load_tcl": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-31/a8q-g-bge-31/job/prepared/load.tcl",
+ "queue_timeout_s": 1800,
+ "schema": "stage5-run-1",
+ "script": "<site-root>/artifacts/all8-rerun-20261207/stage-5/runs/A-31-align/script.tcl",
+ "script_sha256": "fc5ab2ef4f234da65699ee25880dd5a92d8a45373a5e3f39d2b062e4a8685008",
+ "set": "own (7) + h_pc_word_aligned of bge-35",
+ "tag": "s5-A-31-align",
+ "template": "<site-root>/artifacts/all8-rerun-20261207/stage-3/global/bge-35/a8q-g-bge-35/final-shared/solve/script.tcl",
+ "template_sha256": "320c1a11211dcd137e350e569aae3ac613e2a03e40663ead6fa3123a8b9417f0",
+ "tool_sha256": "dcc6d8cab98c4a6817e596b7c7ea4296407e9a2451d2a3d59ff16c18a57c1d32",
+ "unit": "bge-31",
+ "watchdog_s": 1080,
+ "worktree": "<site-root>/worktrees/all8-rerun-20261207",
+ "worktree_head": "b5c24768abec192d45da6302544593adfd7031ba"
+}

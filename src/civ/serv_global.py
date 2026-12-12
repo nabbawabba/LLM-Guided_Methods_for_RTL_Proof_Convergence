@@ -42,6 +42,19 @@ anomaly, candidate cap serv_helper_request.ANOMALY_CANDIDATES = 4). A run so pin
 that many helpers per batch (max_helpers); a later batch must state the same setting as its parent. Without the
 flag, flow.json, the bundle, the request bytes and every limit are unchanged.
 
+Optional seed helpers (opt-in, `init --seed-helpers FILE`): FILE is JSON {"helpers": [{"expression", "source"}, ...],
+"recertification": {...}}, helpers proved and assumed in one earlier session on this job's design (the caller's
+evidence, bound by sha256, not re-derived here). They are pinned in flow.json and assumed, in order, as
+civ_gh_seed_<i> in every native stage of the run: P0, SST, gate, each direct H proof and the retry (and so in the
+retry basis of every later batch). They are never certificates, never part of a bundle, request or prior attempt,
+and a later batch must state the same seed file content as its parent. Without the flag nothing changes.
+
+Optional consumer width (opt-in, `init --consumer-jobs N`, N in CONSUMER_DECLARED): pinned in flow.json as
+`consumer_jobs`; every consumer-budget stage of the run (P0, SST, gate and retry, and so the retry basis a later batch
+reads) launches at N engine jobs and is re-derived against N by manifest and native readback, as `--h-proof-jobs` does
+for the direct H proofs (which keep their own setting). A later batch must state its parent's setting. Without the
+flag flow.json, every script, launch and record are unchanged.
+
 Optional SST depth: `init --sst-depth k` (k in serv_cti.SST_DEPTHS, default 2) pins a non-default depth in
 flow.json. The SST stage then runs `-sst k`, the bundle declares k - 1 prefix frames and carries `sst_depth`,
 and the gate constrains each helper (and the target hypothesis) on exactly those prefix frames, with the
@@ -94,6 +107,15 @@ POLICY = {"prove_seconds": cti.LIMIT, "engine_jobs": cti.BUDGET["engine_jobs"],
 H_PROOF_JOBS = (2, 4, 8)          # the supported direct-screen widths; 2 is the default and is never declared
 H_PROOF_DECLARED = tuple(j for j in H_PROOF_JOBS if j != cti.BUDGET["engine_jobs"])
 H_PROOF_JOBS_KEY = "h_proof_jobs"
+# Opt-in consumer-stage width (`init --consumer-jobs N`): the engine jobs of this run's P0, SST, gate and retry, pinned
+# in flow.json and bound to each stage's run by manifest and native readback (absent: the default 2, records unchanged).
+CONSUMER_JOBS = (2, 4, 8)
+CONSUMER_DECLARED = tuple(j for j in CONSUMER_JOBS if j != cti.BUDGET["engine_jobs"])
+CONSUMER_JOBS_KEY = "consumer_jobs"
+# opt-in, a child batch only (init --parent ... --drive-past-p0-proved): the child's driving target skips every original
+# target the ROOT's own P0 proved (re-derived from the retained P0 run). A stock child (key absent) is unchanged: its
+# driving target is the first pending target of the parent retry in the job's driving order.
+DRIVE_PAST_P0_KEY = "drive_past_p0_proved"
 # Opt-in development trigger control for the direct H proof only (never an evaluation result).
 SHORT_H_ROUTE = native.SHORT_H_ROUTE
 PROVE_LIMIT = re.compile(r"set_prove_time_limit ([0-9]+)s")
@@ -135,6 +157,59 @@ def guard_pin(job):
 def max_helpers(record):
     """Helpers one batch of this run may admit, gate and certify: the request's candidate cap."""
     return ANOMALY_MAX_HELPERS if ANOMALY_KEY in record else MAX_HELPERS
+
+
+# Opt-in seed helpers (`init --seed-helpers FILE`); absent: every script, roster, identity and record unchanged.
+SEED_KEY = "seed_helpers"
+SEED_ASSUME = "civ_gh_seed_"
+SEED_MAX = 64
+
+
+def seed_spec(path):
+    """The validated seed file: (record value, bytes). Expressions are plain, brace-free, non-empty, distinct."""
+    data = Path(path).read_bytes()
+    try:
+        spec = json.loads(data)
+    except ValueError as exc:
+        raise GlobalRefused(f"The seed file is not JSON: {exc}") from exc
+    helpers = spec.get("helpers") if isinstance(spec, dict) else None
+    if not isinstance(helpers, list) or not 1 <= len(helpers) <= SEED_MAX:
+        raise GlobalRefused(f"A seed file lists 1..{SEED_MAX} helpers under 'helpers'")
+    exprs = []
+    for x in helpers:
+        e = x.get("expression") if isinstance(x, dict) else None
+        if not isinstance(e, str) or not e.strip() or any(c in e for c in "{}\n\r;$\\"):
+            raise GlobalRefused(f"A seed expression must be a non-empty single-line expression without braces, "
+                                f"';', '$' or a backslash: {e!r}")
+        if not isinstance(x.get("source"), str):
+            raise GlobalRefused("Every seed helper names its source")
+        exprs.append(e)
+    if len(set(exprs)) != len(exprs):
+        raise GlobalRefused("A seed expression appears twice")
+    value = {"file": str(Path(path).resolve()), "sha256": digest(data),
+             "helpers": [{"expression": x["expression"], "source": x["source"]} for x in helpers],
+             "recertification": spec.get("recertification")}
+    return value, data
+
+
+def seeds_of(record):
+    """The run's seed helpers in assume form ({assume, expression, kind: seed}); () without the flag."""
+    seed = record.get(SEED_KEY)
+    if not seed:
+        return ()
+    return tuple({"assume": f"{SEED_ASSUME}{i}", "expression": x["expression"], "kind": "seed",
+                  "helper_key": None, "source": x["source"]} for i, x in enumerate(seed["helpers"], 1))
+
+
+def run_seeds(out):
+    """seeds_of the run at `out` (a run directory without flow.json, as in offline record tests, has none)."""
+    path = Path(out) / "flow.json"
+    return seeds_of(flow_record(out)) if path.is_file() else ()
+
+
+def learned(helpers):
+    """The non-seed (certified) helpers of a helper list."""
+    return [x for x in helpers if x.get("kind") != "seed"]
 
 
 def label(job, stage):
@@ -220,9 +295,11 @@ def helper_roster_problems(events, helpers):
                                list(h.ASSUMPTIONS) + [cti.embedded(x["assume"]) for x in helpers])
 
 
-def proof_script(job, helper, seconds=cti.LIMIT):
+def proof_script(job, helper, seconds=cti.LIMIT, seeds=()):
+    """`seeds` (opt-in seed helpers only): assumed after the assert; without them the bytes are unchanged."""
     name = helper["assert"]
-    lines = (connected_context(job) + [f"assert -name {name} {{{helper['expression']}}}", cti.ROSTER,
+    lines = (connected_context(job) + [f"assert -name {name} {{{helper['expression']}}}", *assume_lines(seeds),
+                                       cti.ROSTER,
                                        *native.policy_line("consumer", seconds), f"civ::prove {name} {PROOF_KIND}"]
              + cti.trace_export_lines(name, "gh-cex.vcd", "gh_trace") + [f"report -json -file {native.REPORT_FILE}"])
     return ("\n".join(lines) + "\n").encode()
@@ -246,6 +323,28 @@ def h_jobs(record):
     if type(jobs) is not int or jobs not in H_PROOF_DECLARED:   # no bool, float (8.0) or written default
         raise GlobalRefused(f"{H_PROOF_JOBS_KEY} must be an int in {H_PROOF_DECLARED} when present, not {jobs!r}")
     return jobs
+
+
+def c_jobs(record):
+    """The run's declared consumer-stage width (P0, SST, gate, retry), or None (legacy / default run: 2, unchanged)."""
+    if CONSUMER_JOBS_KEY not in record:
+        return None
+    jobs = record[CONSUMER_JOBS_KEY]
+    if type(jobs) is not int or jobs not in CONSUMER_DECLARED:   # no bool, float (8.0) or written default
+        raise GlobalRefused(f"{CONSUMER_JOBS_KEY} must be an int in {CONSUMER_DECLARED} when present, not {jobs!r}")
+    return jobs
+
+
+def run_c_jobs(out):
+    """c_jobs of the run at `out` (a run directory without flow.json, as in offline record tests, has none)."""
+    path = Path(out) / "flow.json"
+    return c_jobs(flow_record(out)) if path.is_file() else None
+
+
+def c_width(record):
+    """cti.launch keywords of a consumer stage: {} for a default run (the historical call exactly)."""
+    jobs = c_jobs(record)
+    return {} if jobs is None else {"jobs": jobs}
 
 
 def connected_checks(result, manifest, script_path, run_label, seconds=None, jobs=None):
@@ -306,8 +405,9 @@ def checked(out, api):
         raise GlobalRefused("The RVFI address guard differs from the one pinned at init")
     if native.job_record(job).get(h.DRIVING_PROPERTY) != record.get(h.DRIVING_PROPERTY):
         raise GlobalRefused("The job's driving property differs from the one recorded at init")
+    c_jobs(record)   # a declared consumer width must be valid (absent: nothing checked, unchanged)
     if "parent" in record:   # a child batch: its root must still re-derive to the same binding
-        basis = parent_basis(record["parent"]["global_run_dir"], api, chain_of(record))
+        basis = parent_basis(record["parent"]["global_run_dir"], api, chain_of(record), past_p0_of(record))
         if (basis["binding"] != record["parent"] or basis["job"].resolve() != job.resolve()
                 or basis["record"]["workspace"] != record["workspace"]):
             raise GlobalRefused("The parent batch no longer re-derives to the binding this child was initialized on")
@@ -320,12 +420,27 @@ def assume_lines(helpers):
     return [f"assume -name {x['assume']} {{{x['expression']}}}" for x in helpers]
 
 
-def parent_basis(parent_dir, api, chain=None):
+def past_p0_of(record):
+    """True iff this child batch was initialized with the opt-in --drive-past-p0-proved (exact True)."""
+    return record.get(DRIVE_PAST_P0_KEY) is True
+
+
+def p0_proved(root, job):
+    """The original targets the root's own P0 proved, re-derived from its retained run (clean P0 only)."""
+    state = p0_state(root, job)
+    if state["problems"]:
+        raise GlobalRefused(f"The root P0 does not re-derive cleanly: {state['problems']}")
+    return sorted(t for t, row in state["targets"].items() if row["outcome"] == "proved")
+
+
+def parent_basis(parent_dir, api, chain=None, past_p0=False):
     """The completed ROOT retry re-derived from its script, native run, rosters and verified certificates.
 
     `chain` (opt-in batch cap only, {cap, batch}): the basis of capped batch `batch` (chain_basis)."""
     out = Path(parent_dir).resolve()
     if chain is not None:
+        if past_p0:
+            raise GlobalRefused("--drive-past-p0-proved is a stock child batch option; it does not take a batch cap")
         return chain_basis(out, api, chain)
     if "parent" in flow_record(out):   # read raw, before checked(): a grandchild or a cycle stops here, bounded
         raise GlobalRefused("The parent is itself a child batch (a grandchild or a cycle): at most two batches")
@@ -350,13 +465,13 @@ def parent_basis(parent_dir, api, chain=None):
         if "parent" in origin:
             raise GlobalRefused("A parent certificate comes from a child batch; a child's parent helpers must "
                                 "originate in root runs (no cycle through a certificate)")
-    return retry_basis(out, record, job, api, certificates)
+    return retry_basis(out, record, job, api, certificates, past_p0)
 
 
-def retry_basis(out, record, job, api, certificates):
+def retry_basis(out, record, job, api, certificates, past_p0=False):
     """A parent's retry re-derived under its verified certificates (the shared tail of every retry basis)."""
     stage = out / "retry"
-    helpers, assumed = [], []
+    helpers, assumed = list(seeds_of(record)), []
     for i, cert in enumerate(certificates, 1):
         identity = verify_certificate(job, record["workspace"], cert, api)     # re-derived, never trusted
         helpers.append({"assume": f"civ_gh_cert_{i}", "expression": identity["expression"],
@@ -367,7 +482,8 @@ def retry_basis(out, record, job, api, certificates):
     if cti.sha(stage / "script.tcl") != digest(p_script(job, helpers)):
         raise GlobalRefused("The parent retry script is not the one re-derived from its verified certificates")
     result, manifest = cti.reread(stage)
-    problems, version = connected_checks(result, manifest, stage / "script.tcl", label(job, "retry"))
+    problems, version = connected_checks(result, manifest, stage / "script.tcl", label(job, "retry"),
+                                         jobs=c_jobs(record))
     events = result.get("events") or []
     problems += cti.roster_problems(events, list(h.TARGETS.values()),
                                     list(h.ASSUMPTIONS) + [cti.embedded(x["assume"]) for x in helpers])
@@ -377,13 +493,17 @@ def retry_basis(out, record, job, api, certificates):
     outcomes = {t: row["outcome"] for t, row in targets.items()}
     if "original_violation" in outcomes.values() or "error" in outcomes.values():
         raise GlobalRefused(f"A parent retry target is a violation or an error: {outcomes}")
-    driving = driving_of(job, outcomes)
+    skipped = p0_proved(out, job) if past_p0 else []
+    driving = driving_of(job, {t: o for t, o in outcomes.items() if t not in skipped})
     if driving is None:
         raise GlobalRefused(f"No driving original target {native.driving_order_of(job)} is strictly pending after "
-                            f"the parent retry: {outcomes}")
+                            f"the parent retry: {outcomes}" + (f" (skipping {skipped}, proved in the root P0)"
+                                                              if past_p0 else ""))
     binding = {"global_run_dir": str(out), "retry_run_id": result["run_id"],
                "retry_script_sha256": manifest["script_sha256"], "target": driving,
                "certificates": certificates, "assumed_helpers": assumed}
+    if past_p0:   # opt-in only; a stock child's binding is unchanged
+        binding[DRIVE_PAST_P0_KEY] = skipped
     predecessor = {"run_id": result["run_id"], "script_sha256": manifest["script_sha256"], "jasper_version": version,
                    "problems": [], "targets": targets, "driving": driving, "helpers": helpers}
     return {"record": record, "job": job, "binding": binding, "predecessor": predecessor}
@@ -495,7 +615,8 @@ def assumes_parent(record):
 def predecessor(out, job, record, api):
     """A root's own P0; a child's parent retry (re-derived), never a second P0."""
     if "parent" in record:
-        return parent_basis(record["parent"]["global_run_dir"], api, chain_of(record))["predecessor"]
+        return parent_basis(record["parent"]["global_run_dir"], api, chain_of(record),
+                            past_p0_of(record))["predecessor"]
     return p0_state(out, job)
 
 
@@ -508,14 +629,20 @@ def refinement_of(record):
 
 def p0_state(out, job):
     stage_dir = Path(out) / "p0"
-    if cti.sha(stage_dir / "script.tcl") != digest(p_script(job)):
+    seeds = run_seeds(out)
+    if cti.sha(stage_dir / "script.tcl") != digest(p_script(job, seeds)):
         raise GlobalRefused("The P0 script differs from the one re-derived now")
     result, manifest = cti.reread(stage_dir)
-    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "p0"))
+    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "p0"),
+                                         jobs=run_c_jobs(out))
+    if seeds:   # opt-in seed helpers only: the exact assumed roster; a default P0 record is unchanged
+        problems += helper_roster_problems(result.get("events") or [], seeds)
     targets = target_outcomes(result.get("events") or [], problems, "proved")
     driving = driving_of(job, {t: row["outcome"] for t, row in targets.items()})
     state = {"run_id": result["run_id"], "script_sha256": manifest["script_sha256"], "jasper_version": version,
              "problems": problems, "targets": targets, "driving": driving}
+    if seeds:   # the SST and gate of this run (and of a P0-basis batch) assume them
+        state["helpers"] = list(seeds)
     pin = native.job_record(job).get(h.DRIVING_PROPERTY)
     if pin is not None:   # evidence of a pinned job only; a default P0 record is unchanged
         state[h.DRIVING_PROPERTY] = pin
@@ -529,7 +656,8 @@ def sst_state(out, job, p0, retain=False, depth=cti.SST_DEPTH):
     if target is None or cti.sha(stage_dir / "script.tcl") != digest(sst_script(job, target, helpers, depth)):
         raise GlobalRefused("The SST script does not belong to the P0 driving target")
     result, manifest = cti.reread(stage_dir)
-    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "sst"))
+    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "sst"),
+                                         jobs=run_c_jobs(out))
     if helpers:
         problems += helper_roster_problems(result.get("events") or [], helpers)
     verdict, reason, trace = cti.sst_verdict(result.get("events") or [], h.TARGETS[target], depth)
@@ -560,10 +688,10 @@ def parent_feedback(record, p0, api):
     if not callable(feedback):
         raise GlobalRefused(f"{REQUEST_API} lacks feedback(); a child bundle cannot state its prior helpers")
     pending = [t for t, row in p0["targets"].items() if row["outcome"] == "pending"]
-    rows = []
-    if len(p0["helpers"]) != len(record["parent"]["assumed_helpers"]):
+    rows, certified = [], learned(p0["helpers"])     # seed helpers are never prior attempts
+    if len(certified) != len(record["parent"]["assumed_helpers"]):
         raise GlobalRefused("The re-derived parent helpers differ from this child's binding")
-    for helper, assumed in zip(p0["helpers"], record["parent"]["assumed_helpers"]):
+    for helper, assumed in zip(certified, record["parent"]["assumed_helpers"]):
         if helper["helper_key"] != assumed["helper_key"] or helper["expression"] != assumed["expression"]:
             raise GlobalRefused("The re-derived parent helpers differ from this child's binding")
         rows.append(feedback(assumed["candidate_id"], assumed["expression"], "proved_retry_open", stage="parent_retry",
@@ -650,7 +778,8 @@ def gate_state(out, job, record, api):
     if cti.sha(stage_dir / "script.tcl") != digest(gate["script"]):
         raise GlobalRefused("The gate script differs from the one re-derived now")
     result, manifest = cti.reread(stage_dir)
-    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "gate"))
+    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "gate"),
+                                         jobs=c_jobs(record))
     events = result.get("events") or []
     init_problems, init = cti.init_check(events)
     problems += init_problems + cti.width_check(events, gate["witness"].signals)
@@ -683,6 +812,9 @@ def identity_of(record, job, gate, helper):
         extra["refinement"] = {"batch": batch_of(record), "parent_global_run_dir": p["global_run_dir"],
                                "parent_retry_run_id": p.get("retry_run_id"),
                                "assumed_helper_keys": [x["helper_key"] for x in p["assumed_helpers"]]}
+    if record.get(SEED_KEY):   # opt-in seed helpers only; a default identity (and its key) is unchanged
+        extra["seed_helpers"] = {"sha256": record[SEED_KEY]["sha256"],
+                                 "expressions": [x["expression"] for x in record[SEED_KEY]["helpers"]]}
     return {**extra, "scope": SCOPE, "candidate_id": helper["id"], "expression": helper["expression"],
             "expression_sha256": helper["expression_sha256"], "referenced": helper["referenced"],
             "request_sha256": digest(gate["request_bytes"]), "response_sha256": digest(gate["response_bytes"]),
@@ -707,7 +839,8 @@ def proof_state(out, job, helper):
         return None
     limits = PROVE_LIMIT.findall((stage_dir / "script.tcl").read_text())
     seconds = h_seconds(int(limits[0])) if len(limits) == 1 else cti.LIMIT
-    if cti.sha(stage_dir / "script.tcl") != digest(proof_script(job, helper, seconds)):
+    seeds = run_seeds(out)
+    if cti.sha(stage_dir / "script.tcl") != digest(proof_script(job, helper, seconds, seeds)):
         raise GlobalRefused("The helper proof script differs from the one re-derived now")
     result, manifest = cti.reread(stage_dir)
     jobs = h_jobs(flow_record(out))
@@ -717,7 +850,7 @@ def proof_state(out, job, helper):
                                          None if jobs == cti.BUDGET["engine_jobs"] else jobs)
     events = result.get("events") or []
     problems += cti.roster_problems(events, list(h.TARGETS.values()) + [cti.embedded(helper["assert"])],
-                                    list(h.ASSUMPTIONS))
+                                    list(h.ASSUMPTIONS) + [cti.embedded(x["assume"]) for x in seeds])
     rows = cti.property_rows(events, PROOF_KIND, (helper["assert"], cti.embedded(helper["assert"])))
     status, reason = cti.native_status(rows)
     verdict = "error" if problems else {"proven": "proved_global", "refuted": "refuted_global",
@@ -791,14 +924,21 @@ def verify_certificate(job, workspace, cert, api=None):
 # --- verbs ---------------------------------------------------------------------------
 
 def init(job, workspace, out, api=None, parent=None, helper_objective="default", sst_depth=cti.SST_DEPTH,
-         h_proof_jobs=None, h_batch_cap=None, batch=None, anomaly_listing=None):
+         h_proof_jobs=None, h_batch_cap=None, batch=None, anomaly_listing=None, seed_helpers=None,
+         consumer_jobs=None, drive_past_p0=False):
     """A root run, or (`parent`) the one child batch of a completed root run, in its own fresh directory.
 
     `helper_objective` other than "default" and `sst_depth` other than 2 are pinned in flow.json and
     carried by this run's SST, bundle and gate. `h_batch_cap` with `batch` (opt-in, both or neither, with
     `parent`): batch `batch` of at most `h_batch_cap`, pinned in flow.json (chain_basis). `anomaly_listing`
-    (opt-in, one of ANOMALY_LISTINGS) is pinned in flow.json; a later batch must state its parent's setting."""
+    (opt-in, one of ANOMALY_LISTINGS) is pinned in flow.json; a later batch must state its parent's setting.
+    `seed_helpers` (opt-in, a seed file path) is pinned in flow.json; a later batch must state the same content.
+    `consumer_jobs` (opt-in, one of CONSUMER_JOBS; 2 is the default and writes nothing) is pinned in flow.json; a later
+    batch must state its parent's setting. `drive_past_p0` (opt-in, with `parent` only): the child's driving target
+    skips the targets the root's P0 proved (DRIVE_PAST_P0_KEY, pinned in flow.json)."""
     api = request_api(api)
+    if drive_past_p0 is not False and (drive_past_p0 is not True or parent is None):
+        raise GlobalRefused("--drive-past-p0-proved starts a child batch: it needs --parent")
     chain = None
     if h_batch_cap is not None or batch is not None:
         if parent is None:
@@ -814,15 +954,19 @@ def init(job, workspace, out, api=None, parent=None, helper_objective="default",
     # exact type before coalescing: an int 2 is the default (no key written below); 2.0, 8.0 and bools refuse
     if h_proof_jobs is not None and (type(h_proof_jobs) is not int or h_proof_jobs not in H_PROOF_JOBS):
         raise GlobalRefused(f"h_proof_jobs must be an int in {H_PROOF_JOBS}, not {h_proof_jobs!r}")
+    if consumer_jobs is not None and (type(consumer_jobs) is not int or consumer_jobs not in CONSUMER_JOBS):
+        raise GlobalRefused(f"consumer_jobs must be an int in {CONSUMER_JOBS}, not {consumer_jobs!r}")
+    declared_jobs = None if consumer_jobs in (None, cti.BUDGET["engine_jobs"]) else consumer_jobs
     if anomaly_listing is not None and anomaly_listing not in ANOMALY_LISTINGS:
         raise GlobalRefused(f"anomaly_listing must be one of {ANOMALY_LISTINGS} when given, not {anomaly_listing!r}")
+    seed = seed_spec(seed_helpers)[0] if seed_helpers is not None else None
     job, out = Path(job).resolve(), Path(out).resolve()
     native.load_case(job)
     if out.exists() or out.is_relative_to(job):
         raise GlobalRefused(f"Use a fresh global run directory outside the job, not {out}")
     basis = None
     if parent is not None:
-        basis = parent_basis(parent, api, chain)          # every refusal before any write
+        basis = parent_basis(parent, api, chain, drive_past_p0)   # every refusal before any write
         parent_dir = Path(basis["binding"]["global_run_dir"])
         if (basis["job"].resolve() != job or basis["record"]["workspace"] != str(Path(workspace).resolve())
                 or out.is_relative_to(parent_dir) or parent_dir.is_relative_to(out)):
@@ -830,6 +974,12 @@ def init(job, workspace, out, api=None, parent=None, helper_objective="default",
         if basis["record"].get(ANOMALY_KEY) != anomaly_listing:
             raise GlobalRefused(f"A later batch states the parent's anomaly listing "
                                 f"({basis['record'].get(ANOMALY_KEY)!r}), not {anomaly_listing!r}")
+        if basis["record"].get(CONSUMER_JOBS_KEY) != declared_jobs:
+            raise GlobalRefused(f"A later batch states the parent's consumer width "
+                                f"({basis['record'].get(CONSUMER_JOBS_KEY)!r}), not {declared_jobs!r}")
+        theirs = basis["record"].get(SEED_KEY)
+        if (theirs or {}).get("sha256") != (seed or {}).get("sha256"):
+            raise GlobalRefused("A later batch states the parent's seed helpers (the same seed file content)")
     guard = guard_pin(job)
     out.mkdir(parents=True)
     record = {"probe": PROBE, "version": VERSION, "scope": SCOPE, "out": str(out), "job": str(job),
@@ -846,8 +996,14 @@ def init(job, workspace, out, api=None, parent=None, helper_objective="default",
         record["sst_depth"] = sst_depth
     if h_proof_jobs not in (None, cti.BUDGET["engine_jobs"]):   # opt-in only; a default flow.json is unchanged
         record[H_PROOF_JOBS_KEY] = h_proof_jobs
+    if declared_jobs is not None:     # opt-in only; a default flow.json is unchanged
+        record[CONSUMER_JOBS_KEY] = declared_jobs
     if anomaly_listing is not None:   # opt-in only; a default flow.json is unchanged
         record[ANOMALY_KEY] = anomaly_listing
+    if seed is not None:              # opt-in only; a default flow.json is unchanged
+        record[SEED_KEY] = seed
+    if drive_past_p0:                 # opt-in only; a stock child's flow.json is unchanged
+        record[DRIVE_PAST_P0_KEY] = True
     pin = native.job_record(job).get(h.DRIVING_PROPERTY)
     if pin is not None:   # the job's pin, recorded as evidence and re-checked by checked(); default unchanged
         h.driving_order({h.DRIVING_PROPERTY: pin})
@@ -867,7 +1023,7 @@ def p0(out, api=None):
     if "parent" in record:
         raise GlobalRefused("A child batch uses its parent's retry as predecessor; it runs no P0")
     stage_dir = cti.stage_path(out, "p0")
-    cti.launch(stage_dir, p_script(job), label(job, "p0"), record["workspace"])
+    cti.launch(stage_dir, p_script(job, seeds_of(record)), label(job, "p0"), record["workspace"], **c_width(record))
     return _finish(stage_dir, p0_state(out, job))
 
 
@@ -881,7 +1037,7 @@ def sst(out, api=None):
                             f"{state['problems']}")
     depth = depth_of(record)
     cti.launch(stage_dir, sst_script(job, state["driving"], state.get("helpers", ()), depth), label(job, "sst"),
-               record["workspace"])
+               record["workspace"], **c_width(record))
     return _finish(stage_dir, sst_state(out, job, state, retain=True, depth=depth))
 
 
@@ -907,7 +1063,7 @@ def gate(out, request, response, artifacts, declared, api=None):
     prepared = admitted_gate(out, job, record, api, binding)
     if not prepared["helpers"]:
         raise GlobalRefused("No admitted helper: nothing to gate")
-    cti.launch(stage_dir, prepared["script"], label(job, "gate"), record["workspace"])
+    cti.launch(stage_dir, prepared["script"], label(job, "gate"), record["workspace"], **c_width(record))
     native.write_new(stage_dir / "binding.json", json_bytes(binding))
     state = gate_state(out, job, record, api)
     return _finish(stage_dir, {k: state[k] for k in ("run_id", "problems", "init", "baseline", "verdicts", "rows",
@@ -924,7 +1080,7 @@ def h_proof(out, candidate_id, api=None, proof_seconds=None):
     helper = next((x for x in state["helpers"] if x["id"] == candidate_id), None)
     if helper is None or not state["rows"][candidate_id]["eligible"]:
         raise GlobalRefused(f"{candidate_id} is not a gate-blocked helper; it is not proved")
-    script = proof_script(job, helper, seconds)
+    script = proof_script(job, helper, seconds, seeds_of(record))
     jobs = h_jobs(record)
     width = {} if jobs == cti.BUDGET["engine_jobs"] else {"jobs": jobs}   # default: the historical call exactly
     if seconds == cti.LIMIT:
@@ -964,7 +1120,7 @@ def retry(out, certificates=(), api=None):
         keys = [c.get("helper_key") for c in certificates]
         if len(set(keys)) != len(keys):
             raise GlobalRefused("A helper identity appears twice in the parent-plus-child certificate union")
-    helpers, routes = [], set()
+    helpers, routes = list(seeds_of(record)), set()   # opt-in seed helpers first; none by default
     for i, cert in enumerate(certificates, 1):
         identity = verify_certificate(job, record["workspace"], cert, api)
         helpers.append({"assume": f"civ_gh_cert_{i}", "expression": identity["expression"],
@@ -975,12 +1131,13 @@ def retry(out, certificates=(), api=None):
             direct = revalidate_helper(job, record["workspace"], binding["global_run_dir"],
                                        binding["candidate_id"], api)["direct"]
             routes.add(direct.get("route"))
-    if not helpers:
+    if not learned(helpers):
         raise GlobalRefused("No certified helper: the retry is not launched")
     script = p_script(job, helpers)
-    cti.launch(stage_dir, script, label(job, "retry"), record["workspace"])
+    cti.launch(stage_dir, script, label(job, "retry"), record["workspace"], **c_width(record))
     result, manifest = cti.reread(stage_dir)
-    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "retry"))
+    problems, version = connected_checks(result, manifest, stage_dir / "script.tcl", label(job, "retry"),
+                                         jobs=c_jobs(record))
     events = result.get("events") or []
     problems += cti.roster_problems(events, list(h.TARGETS.values()),
                                     list(h.ASSUMPTIONS) + [cti.embedded(x["assume"]) for x in helpers])
@@ -1019,12 +1176,18 @@ def main(argv=None, api=None):
                                help="SST depth k pinned for this run: `-sst k`, k - 1 prefix frames (default 2)")
     verbs["init"].add_argument("--h-proof-jobs", type=int, choices=H_PROOF_JOBS,
                                help="engine jobs of this run's direct H proofs only (default 2, unchanged)")
+    verbs["init"].add_argument("--consumer-jobs", type=int, choices=CONSUMER_JOBS,
+                               help="opt-in: engine jobs of this run's P0, SST, gate and retry (default 2, unchanged)")
+    verbs["init"].add_argument("--drive-past-p0-proved", action="store_true",
+                               help="opt-in, with --parent: the child's driving target skips targets the root P0 proved")
     verbs["init"].add_argument("--h-batch-cap", type=int, choices=H_BATCH_CAPS,
                                help="opt-in: batches in total (root included); with --parent and --batch")
     verbs["init"].add_argument("--batch", type=int, help="opt-in: this later batch's 1-based index (2..cap)")
     verbs["init"].add_argument("--anomaly-listing", choices=ANOMALY_LISTINGS,
                                help="opt-in: anomaly-listing helper requests (one candidate per anomaly, cap "
                                     f"{ANOMALY_MAX_HELPERS}); a later batch states its parent's setting")
+    verbs["init"].add_argument("--seed-helpers", help="opt-in: a seed file of helpers assumed in every native stage "
+                                                      "(see the module text); a later batch states the same file")
     for flag in ("request", "response", "artifacts", "model", "effort", "session-id"):
         verbs["gate"].add_argument(f"--{flag}", required=True)
     verbs["h-proof"].add_argument("--candidate", required=True)
@@ -1042,7 +1205,10 @@ def main(argv=None, api=None):
                                              if args.h_proof_jobs is not None else {}),
                           **({"h_batch_cap": args.h_batch_cap, "batch": args.batch}
                              if args.h_batch_cap is not None or args.batch is not None else {}),
-                          **({"anomaly_listing": args.anomaly_listing} if args.anomaly_listing is not None else {}))
+                          **({"anomaly_listing": args.anomaly_listing} if args.anomaly_listing is not None else {}),
+                          **({"seed_helpers": args.seed_helpers} if args.seed_helpers is not None else {}),
+                          **({"consumer_jobs": args.consumer_jobs} if args.consumer_jobs is not None else {}),
+                          **({"drive_past_p0": True} if args.drive_past_p0_proved else {}))
         elif args.command == "gate":
             output = gate(args.out, args.request, args.response, args.artifacts,
                           {"model": args.model, "effort": args.effort, "session_id": args.session_id}, api)

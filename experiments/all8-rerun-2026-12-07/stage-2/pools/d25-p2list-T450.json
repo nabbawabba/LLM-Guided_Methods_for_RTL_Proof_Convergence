@@ -1,0 +1,134 @@
+{
+ "bh_alone": {
+  "add": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1508.998,
+   "rd": 477.21,
+   "technically_valid": true
+  },
+  "andi": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1185.36,
+   "rd": 607.131,
+   "technically_valid": true
+  },
+  "bge": {
+   "how": {},
+   "pc": null,
+   "rd": null,
+   "technically_valid": true
+  },
+  "jalr": {
+   "how": {
+    "pc": "retry"
+   },
+   "pc": 258.969,
+   "rd": null,
+   "technically_valid": true
+  },
+  "sb": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 410.823,
+   "rd": 68.806,
+   "technically_valid": true
+  },
+  "slt": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 399.889,
+   "rd": 66.855,
+   "technically_valid": true
+  },
+  "srai": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1462.353,
+   "rd": 595.735,
+   "technically_valid": true
+  },
+  "sw": {
+   "how": {
+    "pc": "retry",
+    "rd": "p0"
+   },
+   "pc": 424.318,
+   "rd": 68.798,
+   "technically_valid": true
+  },
+  "xori": {
+   "how": {
+    "pc": "final-shared (determination stamp)",
+    "rd": "final-shared (determination stamp)"
+   },
+   "pc": 1452.444,
+   "rd": 457.253,
+   "technically_valid": true
+  }
+ },
+ "draw": 25,
+ "dropped": [],
+ "list": [
+  "add",
+  "xori",
+  "srai",
+  "jalr",
+  "bge",
+  "andi"
+ ],
+ "pool_key": "d25-T450",
+ "pool_size": 23,
+ "reasons": {
+  "add": {
+   "pc": "1509.0 s > 450",
+   "rd": "477.2 s > 450"
+  },
+  "andi": {
+   "pc": "1185.4 s > 450",
+   "rd": "607.1 s > 450"
+  },
+  "bge": {
+   "pc": "not proved in 1,800 s",
+   "rd": "not proved in 1,800 s"
+  },
+  "jalr": {
+   "rd": "not proved in 1,800 s"
+  },
+  "srai": {
+   "pc": "1462.4 s > 450",
+   "rd": "595.7 s > 450"
+  },
+  "xori": {
+   "pc": "1452.4 s > 450",
+   "rd": "457.3 s > 450"
+  }
+ },
+ "rule": "listed = RD or PC of the instruction not determined at case clock <= 450 in its own phase-1 cell (the bh_alone times of d25-p2list.json)",
+ "source": "d25-helpers.json, d25-p2list.json",
+ "substitutions": [
+  {
+   "case": "slt",
+   "cell": "a8-g-slt-28",
+   "cell_dir": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/slt-28/client/cells/a8-g-slt-28",
+   "draw": 25,
+   "registration": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/registration-slt-28.json",
+   "registration_sha256": "4f3516e6d48ce1acceda6a8a965a84bfe00fe957796cd11bc885e24d626e2fc3",
+   "replaces": "slt-25",
+   "rule": "registered technical repeat (stage-1 a8_gs.py); the replaced cell's record is never read",
+   "technically_valid": true,
+   "used_root": "slt-28"
+  }
+ ]
+}

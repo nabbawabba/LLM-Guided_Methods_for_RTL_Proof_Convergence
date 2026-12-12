@@ -1,0 +1,40 @@
+{
+  "jasper_version": "2024.12p002 64 bits",
+  "meaning": "refuted_global: the helper is false in the original design, never an original bug",
+  "native_events": [
+    {
+      "engine": "Hp",
+      "event": "property",
+      "helper": "0",
+      "max_length": "8",
+      "min_length": "8",
+      "num_traces": "1",
+      "property": "civ_gh_2",
+      "query_kind": "global_helper",
+      "raw_reason": "cex",
+      "sst": "0",
+      "status": "cex",
+      "target_bound": "0",
+      "time": "0.29728007316589355",
+      "trace_id": "1",
+      "trace_length": "8",
+      "validity_status": "cex"
+    }
+  ],
+  "native_problem": null,
+  "policy": {
+    "engine_jobs": 8,
+    "prove_seconds": 60,
+    "watchdog_seconds": 150
+  },
+  "problems": [],
+  "run_id": "20261208T100954Z-serv_hierarchy-serv_insn_bge-global_h_proof_H2-dc60d0d09e91",
+  "script_sha256": "a08d749112cbab811b48ed9d1c1e015bab89825253942ed7ea88a1880e692cdd",
+  "trace": {
+    "event": "gh_trace",
+    "property": "civ_gh_2",
+    "trace_id": "1",
+    "waveform": "gh-cex.vcd"
+  },
+  "verdict": "refuted_global"
+}

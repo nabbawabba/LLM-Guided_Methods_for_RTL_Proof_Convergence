@@ -1,0 +1,14 @@
+--- <workspace>/boundary-rfram-2026-12-01/stage-ag/tools/server/bgcl8g.py	2026-12-03 00:15:04
++++ <workspace>/all8-rerun-2026-12-07/stage-3/m/boundary-rfram-2026-12-01/stage-ag/tools/server/bgcl8g.py	2026-12-07 23:24:47
+@@ -130,6 +130,11 @@
+     import ucase
+     rest, LEVELS[:] = split_argv(sys.argv[1:])
+     ucase.apply()                                # lcpc chain first (area and pin), as bgcl8u.py
++    import a8w                                   # all-8 (stage-3): as stage-1's bgcl8a8u.py, longh.check bound to
++    import lcpc                                  # fixed_retry.FINAL_JOBS so a long continuation proved at 8 re-derives
++    a8w.patch_longh(lcpc.longc.longh)
++    import a8o                                   # all-8 (stage-3): stage-1's a8o.bind, as its bgcl8a8v.py: the root
++    a8o.bind(lcpc.longc.fr)                      # P0 / retry re-read inside the final at the root's declared width
+     install(LEVELS)
+     path = _DIR / "bgcl8.py"
+     sys.argv[:] = [str(path)] + rest

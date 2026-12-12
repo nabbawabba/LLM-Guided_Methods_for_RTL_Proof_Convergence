@@ -1,0 +1,407 @@
+{
+  "accounting_dir": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/accounting",
+  "cell": "a8-c-add-22",
+  "child_pid": 91960,
+  "child_returncode": 0,
+  "cutoff": null,
+  "drain": {
+    "drained": true,
+    "inflight_marker_retained": false,
+    "live_processes": [],
+    "local_child_exited": true,
+    "native_runs": 5,
+    "note": "drained = the local coordinator exited, no server process names this cell or one of its unfinished native runs, and every native run of this cell has a result. A retained inflight marker additionally needs the parent's `civ.unattended reconcile`.",
+    "phases_without_record": [],
+    "retained_slots": [],
+    "unfinished_runs": [],
+    "utc": "2026-12-08T08:05:25.352564+00:00"
+  },
+  "finished_utc": "2026-12-08T08:05:25.352807+00:00",
+  "guard_events": 8,
+  "lane_released": true,
+  "launcher_ssh_calls": [
+    {
+      "op": "mkdir",
+      "returncode": 0,
+      "seconds": 0.4261311683803797,
+      "started_utc": "2026-12-08T08:01:44.005188+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "start",
+      "returncode": 0,
+      "seconds": 0.793011961504817,
+      "started_utc": "2026-12-08T08:01:44.433627+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "init",
+      "returncode": 0,
+      "seconds": 0.5123729985207319,
+      "started_utc": "2026-12-08T08:01:45.228815+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "audit",
+      "returncode": 0,
+      "seconds": 0.8881899602711201,
+      "started_utc": "2026-12-08T08:05:12.956595+00:00",
+      "timed_out": false
+    },
+    {
+      "op": "drain",
+      "returncode": 0,
+      "seconds": 11.502354834228754,
+      "started_utc": "2026-12-08T08:05:13.846331+00:00",
+      "timed_out": false
+    }
+  ],
+  "loop_m1": null,
+  "loop_outcome": "unresolved_no_usable_cex",
+  "loop_policy": {
+    "max_c_rounds": 2,
+    "max_candidates": 3,
+    "shapes": [
+      "hold_v1",
+      "capture_v1",
+      "prev_v1"
+    ]
+  },
+  "model_pause_seconds": [
+    21.530786
+  ],
+  "native_calls": {
+    "all_engine_jobs_2": true,
+    "calls": [
+      {
+        "created_utc": "2026-12-08T08:01:48.499938+00:00",
+        "drain_seconds": 2.9300106689333916e-05,
+        "elapsed_seconds": 69.4842193198856,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-4.EECS.Berkeley.EDU",
+        "kind": "consumer",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-add-22/job/phases/consumer-1ffa7ce81e19",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.018441465916112065,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261208T080148Z-serv_hierarchy-serv_insn_add-consumer-68796ae8e19f",
+        "seconds": 69.4842193198856,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-08T08:02:58.201616+00:00",
+        "drain_seconds": 3.6220066249370575e-05,
+        "elapsed_seconds": 7.250258209882304,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-4.EECS.Berkeley.EDU",
+        "kind": "replay",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-add-22/job/phases/replay-825688598a0f",
+        "prove_limits_seconds": {
+          "replay": 60
+        },
+        "queue_seconds": 0.011362613877281547,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261208T080258Z-serv_hierarchy-serv_insn_add-replay-3eaa6269c739",
+        "seconds": 7.250258209882304,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      },
+      {
+        "created_utc": "2026-12-08T08:03:27.332706+00:00",
+        "drain_seconds": 3.8560014218091965e-05,
+        "elapsed_seconds": 15.178310088114813,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-4.EECS.Berkeley.EDU",
+        "kind": "blocking",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-add-22/job/phases/blocking-728cfaa0316c",
+        "prove_limits_seconds": {
+          "blocking": 60
+        },
+        "queue_seconds": 0.018225935054942966,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261208T080327Z-serv_hierarchy-serv_insn_add-blocking-6644299e8abe",
+        "seconds": 15.178310088114813,
+        "sources_changed": false,
+        "watchdog_seconds": 600
+      },
+      {
+        "created_utc": "2026-12-08T08:03:42.922561+00:00",
+        "drain_seconds": 3.3239834010601044e-05,
+        "elapsed_seconds": 18.3836012550164,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-4.EECS.Berkeley.EDU",
+        "kind": "provider",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-add-22/job/phases/provider-02202fe35705",
+        "prove_limits_seconds": {
+          "contract": 30,
+          "smoke": 10
+        },
+        "queue_seconds": 0.012230976950377226,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261208T080342Z-serv_hierarchy-serv_insn_add-provider-31446602fec4",
+        "seconds": 18.3836012550164,
+        "sources_changed": false,
+        "watchdog_seconds": 180
+      },
+      {
+        "created_utc": "2026-12-08T08:04:01.709281+00:00",
+        "drain_seconds": 3.1670089811086655e-05,
+        "elapsed_seconds": 69.2227072599344,
+        "engine_jobs": 8,
+        "engine_jobs_ok": true,
+        "hostname": "eda-4.EECS.Berkeley.EDU",
+        "kind": "consumer",
+        "outcome": "completed",
+        "phase": "<site-root>/artifacts/all8-rerun-20261207/stage-1/con/cells/a8-c-add-22/job/phases/consumer-b191732b07ed",
+        "prove_limits_seconds": {
+          "consumer": 60
+        },
+        "queue_seconds": 0.01115058409050107,
+        "retained_slot": null,
+        "returncode": 0,
+        "run_id": "20261208T080401Z-serv_hierarchy-serv_insn_add-consumer-021ac89d65e8",
+        "seconds": 69.2227072599344,
+        "sources_changed": false,
+        "watchdog_seconds": 150
+      }
+    ],
+    "count": 5,
+    "note": "server wall stamps are used only to check that native runs did not overlap; budget times use the local monotonic clock",
+    "overlapping_runs": [],
+    "serial_checked_calls": 5,
+    "summed_seconds_including_queue": 179.5190961328335
+  },
+  "native_index_complete": true,
+  "outcome": "finished",
+  "policy_as_declared": true,
+  "session_id": "1ea4ad7a-0c3c-46ed-bb9d-628256e2fa8c",
+  "stage": "unattended",
+  "targets": {
+    "note": "a proof counts only if the frozen revalidate_consumer re-derives verdict proved from an attributable (usable) consumer; its time is the guard's monotonic end of the step whose report first lists that consumer (an upper bound: a step may also run its replay)",
+    "pc": {
+      "censored_at_seconds": 1300.0,
+      "proved": false,
+      "status": "censored_unsolved"
+    },
+    "rd": {
+      "censored_at_seconds": 1300.0,
+      "proved": false,
+      "status": "censored_unsolved"
+    }
+  },
+  "timing": {
+    "budget_seconds": 1300.0,
+    "censored": false,
+    "clock": "time.monotonic (one machine clock, shared by the guard in the coordinator process and the launcher); offsets are seconds after t0",
+    "clock_suspect": false,
+    "crossed_deadline": [],
+    "cutoff": null,
+    "deadline_offset": 1300.0,
+    "elapsed_seconds": 203.46074370853603,
+    "end_definition": "the last guard step_end or turn_end (last required step); the coordinator's final read-only status, its summary and this launcher's audit are not counted",
+    "end_offset": 203.46074370853603,
+    "launch_offset": -2.204939207062125,
+    "observed_model_turns": [
+      {
+        "end_seen_offset": 97.68617695942521,
+        "launch": "exited",
+        "provider_process_seconds": 18.584790039807558,
+        "returncode": 0,
+        "start_before_offset": 78.79549954459071,
+        "timed_out": false,
+        "turn": "round-1-911d423ff0b9e055"
+      }
+    ],
+    "observed_ssh_calls": [
+      {
+        "end_seen_offset": -1.4394304994493723,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "fingerprint",
+        "seq": "001",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-001-fingerprint",
+          "op": "fingerprint",
+          "returncode": 0,
+          "seconds": 0.4603717904537916,
+          "timed_out": false
+        },
+        "start_before_offset": -2.202550832182169,
+        "start_seen_offset": -1.9478769563138485
+      },
+      {
+        "end_seen_offset": -0.9285260811448097,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "loop",
+        "seq": "002",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-002-loop",
+          "op": "loop",
+          "returncode": 0,
+          "seconds": 0.5091922916471958,
+          "timed_out": false
+        },
+        "start_before_offset": -1.6928567085415125,
+        "start_seen_offset": -1.4394304994493723
+      },
+      {
+        "end_seen_offset": -0.4177677072584629,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "claim",
+        "seq": "003",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-003-claim",
+          "op": "claim",
+          "returncode": 0,
+          "seconds": 0.5109023749828339,
+          "timed_out": false
+        },
+        "start_before_offset": -1.1835744995623827,
+        "start_seen_offset": -0.9285260811448097
+      },
+      {
+        "end_seen_offset": 0.09348762594163418,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "status",
+        "seq": "004",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-004-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 0.5105195846408606,
+          "timed_out": false
+        },
+        "start_before_offset": -0.6731573734432459,
+        "start_seen_offset": -0.4177677072584629
+      },
+      {
+        "end_seen_offset": 77.77768175117671,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "step",
+        "seq": "005",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-005-step",
+          "op": "step",
+          "returncode": 0,
+          "seconds": 77.67716045677662,
+          "timed_out": false
+        },
+        "start_before_offset": -0.1622863318771124,
+        "start_seen_offset": 0.09348762594163418
+      },
+      {
+        "end_seen_offset": 78.53952291794121,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "status",
+        "seq": "006",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-006-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 0.6627087909728289,
+          "timed_out": false
+        },
+        "start_before_offset": 77.52352904342115,
+        "start_seen_offset": 77.77768175117671
+      },
+      {
+        "end_seen_offset": 79.05230283364654,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "request",
+        "seq": "007",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-007-request",
+          "op": "request",
+          "returncode": 0,
+          "seconds": 0.5644274577498436,
+          "timed_out": false
+        },
+        "start_before_offset": 78.28315958380699,
+        "start_seen_offset": 78.53952291794121
+      },
+      {
+        "end_seen_offset": 98.19694279134274,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "stage",
+        "seq": "008",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-008-stage",
+          "op": "stage",
+          "returncode": 0,
+          "seconds": 0.5625617913901806,
+          "timed_out": false
+        },
+        "start_before_offset": 97.43226020783186,
+        "start_seen_offset": 97.68617695942521
+      },
+      {
+        "end_seen_offset": 98.70426887646317,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "digests",
+        "seq": "009",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-009-digests",
+          "op": "digests",
+          "returncode": 0,
+          "seconds": 0.49913020990788937,
+          "timed_out": false
+        },
+        "start_before_offset": 97.9451687913388,
+        "start_seen_offset": 98.19694279134274
+      },
+      {
+        "end_seen_offset": 203.47383754327893,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "step",
+        "seq": "010",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-010-step",
+          "op": "step",
+          "returncode": 0,
+          "seconds": 104.87299874797463,
+          "timed_out": false
+        },
+        "start_before_offset": 98.45294641889632,
+        "start_seen_offset": 98.70426887646317
+      },
+      {
+        "end_seen_offset": 205.00015945918858,
+        "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh",
+        "op": "status",
+        "seq": "011",
+        "span": {
+          "journal": "<workspace>/all8-rerun-2026-12-07/stage-1/con/runs/a8-c-add-22/case/segments/001-b1e19876/ssh/ssh-011-status",
+          "op": "status",
+          "returncode": 0,
+          "seconds": 1.3099821247160435,
+          "timed_out": false
+        },
+        "start_before_offset": 203.21670591831207,
+        "start_seen_offset": 203.47383754327893
+      }
+    ],
+    "overrun_note": "only a step or turn dispatched before the cutoff can end after it (a native step drains, a model wait is capped at the remaining time)",
+    "overrun_seconds": 0.0,
+    "process_exit_offset": 205.00112179294229,
+    "t0": "guard: monotonic entry of the first controller step (first native solve)",
+    "t0_monotonic": 10586476.538405832,
+    "wall_minus_monotonic_drift_seconds": -0.00699579156935215,
+    "within_budget": true
+  },
+  "unattended_outcome": "finished:unresolved_no_usable_cex",
+  "unattended_stop": null
+}

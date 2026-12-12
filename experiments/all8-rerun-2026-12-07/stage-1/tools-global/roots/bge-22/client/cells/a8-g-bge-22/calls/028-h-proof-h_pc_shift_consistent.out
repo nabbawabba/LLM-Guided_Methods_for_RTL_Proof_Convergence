@@ -1,0 +1,35 @@
+{
+  "jasper_version": "2024.12p002 64 bits",
+  "meaning": "refuted_global: the helper is false in the original design, never an original bug",
+  "native_events": [
+    {
+      "engine": "Ht",
+      "event": "property",
+      "helper": "0",
+      "max_length": "infinite",
+      "min_length": "65",
+      "num_traces": "0",
+      "property": "civ_gh_2",
+      "query_kind": "global_helper",
+      "raw_reason": "time_limit",
+      "sst": "0",
+      "status": "undetermined",
+      "target_bound": "0",
+      "time": "59.451984882354736",
+      "trace_id": "",
+      "trace_length": "0",
+      "validity_status": "undetermined"
+    }
+  ],
+  "native_problem": null,
+  "policy": {
+    "engine_jobs": 8,
+    "prove_seconds": 60,
+    "watchdog_seconds": 150
+  },
+  "problems": [],
+  "run_id": "20261208T080551Z-serv_hierarchy-serv_insn_bge-global_h_proof_H2-8f56db836908",
+  "script_sha256": "106f3042d3a21c6cc433fa24f4aaa4ce700f71d181f62c62a11dcd6ef6be1aa3",
+  "trace": null,
+  "verdict": "pending_global"
+}

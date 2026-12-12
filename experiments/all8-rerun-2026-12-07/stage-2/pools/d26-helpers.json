@@ -1,0 +1,477 @@
+{
+ "cells": {
+  "26/add": {
+   "cell": "a8-g-add-26",
+   "certificates": 2,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/add-26/a8-g-add-26",
+   "server_check": "final-shared: 2 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/add-26/client/cells/a8-g-add-26/telemetry.jsonl"
+  },
+  "26/andi": {
+   "cell": "a8-g-andi-26",
+   "certificates": 4,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/andi-26/a8-g-andi-26",
+   "server_check": "final-shared: 4 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/andi-26/client/cells/a8-g-andi-26/telemetry.jsonl"
+  },
+  "26/bge": {
+   "cell": "a8-g-bge-26",
+   "certificates": 4,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/bge-26/a8-g-bge-26",
+   "server_check": "final-shared: 4 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/bge-26/client/cells/a8-g-bge-26/telemetry.jsonl"
+  },
+  "26/jalr": {
+   "cell": "a8-g-jalr-26",
+   "certificates": 2,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/jalr-26/a8-g-jalr-26",
+   "server_check": "final-shared: 2 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/jalr-26/client/cells/a8-g-jalr-26/telemetry.jsonl"
+  },
+  "26/sb": {
+   "cell": "a8-g-sb-26",
+   "certificates": 4,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sb-26/a8-g-sb-26",
+   "server_check": "final-shared: 4 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/sb-26/client/cells/a8-g-sb-26/telemetry.jsonl"
+  },
+  "26/slt": {
+   "cell": "a8-g-slt-26",
+   "certificates": 2,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/slt-26/a8-g-slt-26",
+   "server_check": "final-shared: 2 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/slt-26/client/cells/a8-g-slt-26/telemetry.jsonl"
+  },
+  "26/srai": {
+   "cell": "a8-g-srai-26",
+   "certificates": 4,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/srai-26/a8-g-srai-26",
+   "server_check": "final-shared: 4 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/srai-26/client/cells/a8-g-srai-26/telemetry.jsonl"
+  },
+  "26/sw": {
+   "cell": "a8-g-sw-26",
+   "certificates": 0,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/sw-26/a8-g-sw-26",
+   "server_check": "final-shared: 0 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/sw-26/client/cells/a8-g-sw-26/telemetry.jsonl"
+  },
+  "26/xori": {
+   "cell": "a8-g-xori-26",
+   "certificates": 4,
+   "classification": "identical_downstream",
+   "outcome": "pair_identical_downstream",
+   "server": "<site-root>/artifacts/all8-rerun-20261207/stage-1/global/xori-26/a8-g-xori-26",
+   "server_check": "final-shared: 4 certificates equal to the local record, script lines byte for byte",
+   "telemetry": "<workspace>/all8-rerun-2026-12-07/stage-1/tools-global/roots/xori-26/client/cells/a8-g-xori-26/telemetry.jsonl"
+  }
+ },
+ "helpers": [
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_no_new_irq",
+   "case": "add",
+   "cell": "a8-g-add-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_no_new_irq t_rel",
+   "t_cert": 256.12
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_cnt_ring_ctrl",
+   "case": "add",
+   "cell": "a8-g-add-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'd0 || wrapper.uut.cpu.state.o_cnt == 3'd0) && (!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.cpu.state.init_done)) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 && wrapper.uut.cpu.state.o_cnt == 3'd0 && wrapper.uut.cpu.state.ibus_cyc)))",
+   "line": "assume -name civ_gh_cert_2 {wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'd0 || wrapper.uut.cpu.state.o_cnt == 3'd0) && (!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.cpu.state.init_done)) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0 && wrapper.uut.cpu.state.o_cnt == 3'd0 && wrapper.uut.cpu.state.ibus_cyc)))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_cnt_ring_ctrl t_rel",
+   "t_cert": 263.57
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "case": "xori",
+   "cell": "a8-g-xori-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || (wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid && (wrapper.uut.cpu.gen_debug.debug.rvfi_order == 0)) || ((wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 31)) && (wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 7)) && (wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 1)) && (wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1)) && (wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 1)) && (wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 1)) && (wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 1)) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 1)) && (((wrapper.uut.cpu.immdec_en & 1) != 0) || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 7) & 31))) && ((((wrapper.uut.cpu.immdec_en >> 1) & 1) != 0) || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20 == ((((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 255) << 1) | ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1)))))",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.i_rst || (wrapper.uut.cpu.state.ibus_cyc && !wrapper.uut.cpu.gen_debug.debug.rvfi_valid && (wrapper.uut.cpu.gen_debug.debug.rvfi_order == 0)) || ((wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 31)) && (wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 7)) && (wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 1)) && (wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1)) && (wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 1)) && (wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 1)) && (wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 1)) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 1)) && (((wrapper.uut.cpu.immdec_en & 1) != 0) || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 7) & 31))) && ((((wrapper.uut.cpu.immdec_en >> 1) & 1) != 0) || (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20 == ((((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 255) << 1) | ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1)))))}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_decode_matches_rvfi_insn t_rel",
+   "t_cert": 238.05
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_update_rd_after_cnt_wrap",
+   "case": "xori",
+   "cell": "a8-g-xori-26",
+   "draw": 26,
+   "expression": "!wrapper.uut.cpu.gen_debug.debug.update_rd || (wrapper.uut.cpu.state.o_cnt == 0)",
+   "line": "assume -name civ_gh_cert_2 {!wrapper.uut.cpu.gen_debug.debug.update_rd || (wrapper.uut.cpu.state.o_cnt == 0)}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_update_rd_after_cnt_wrap t_rel",
+   "t_cert": 245.53
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_ibus_idle_counter_onehot",
+   "case": "xori",
+   "cell": "a8-g-xori-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || (((!wrapper.uut.cpu.state.ibus_cyc) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0)) && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8)))",
+   "line": "assume -name civ_gh_cert_3 {wrapper.uut.i_rst || (((!wrapper.uut.cpu.state.ibus_cyc) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0)) && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8)))}\n",
+   "n": 3,
+   "stamp": "telemetry ssh child-h-proof-h_ibus_idle_counter_onehot t_rel",
+   "t_cert": 458.07
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_no_timer_irq",
+   "case": "xori",
+   "cell": "a8-g-xori-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+   "line": "assume -name civ_gh_cert_4 {wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq}\n",
+   "n": 4,
+   "stamp": "telemetry ssh child-h-proof-h_no_timer_irq t_rel",
+   "t_cert": 466.58
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "case": "srai",
+   "cell": "a8-g-srai-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31:31]))",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.cpu.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31:31]))}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_decode_matches_rvfi_insn t_rel",
+   "t_cert": 215.8
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_opimm_regaddr_stable",
+   "case": "srai",
+   "cell": "a8-g-srai-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2] != 4) || ((wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[11:7]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[8:1] == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[19:12]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[0:0] == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]))",
+   "line": "assume -name civ_gh_cert_2 {wrapper.uut.cpu.i_rst || wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2] != 4) || ((wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm11_7 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[11:7]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[8:1] == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[19:12]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm19_12_20[0:0] == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_opimm_regaddr_stable t_rel",
+   "t_cert": 223.72
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_ibus_wait_core_idle",
+   "case": "srai",
+   "cell": "a8-g-srai-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || !wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && (wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)",
+   "line": "assume -name civ_gh_cert_3 {wrapper.uut.cpu.i_rst || !wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && (wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)}\n",
+   "n": 3,
+   "stamp": "telemetry ssh child-h-proof-h_ibus_wait_core_idle t_rel",
+   "t_cert": 430.25
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_ibus_wait_idle_and_cnt_onehot",
+   "case": "srai",
+   "cell": "a8-g-srai-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || ((((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0)) && (!wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && (wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))",
+   "line": "assume -name civ_gh_cert_4 {wrapper.uut.cpu.i_rst || ((((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0)) && (!wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && (wrapper.uut.cpu.state.o_cnt == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))}\n",
+   "n": 4,
+   "stamp": "telemetry ssh child-h-proof-h_ibus_wait_idle_and_cnt_onehot t_rel",
+   "t_cert": 438.74
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_rvfi_valid_post_done_ctrl",
+   "case": "jalr",
+   "cell": "a8-g-jalr-26",
+   "draw": 26,
+   "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.cpu.state.o_ctrl_jump && wrapper.uut.cpu.state.ibus_cyc)",
+   "line": "assume -name civ_gh_cert_1 {!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.cpu.state.o_ctrl_jump && wrapper.uut.cpu.state.ibus_cyc)}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_rvfi_valid_post_done_ctrl t_rel",
+   "t_cert": 170.45
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_rvfi_valid_cnt_zero_noinit",
+   "case": "jalr",
+   "cell": "a8-g-jalr-26",
+   "draw": 26,
+   "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0 && !wrapper.uut.cpu.state.init_done)",
+   "line": "assume -name civ_gh_cert_2 {!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.state.o_cnt == 3'd0 && !wrapper.uut.cpu.state.init_done)}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_rvfi_valid_cnt_zero_noinit t_rel",
+   "t_cert": 177.48
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_insn_pc_track",
+   "case": "bge",
+   "cell": "a8-g-bge-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || ((wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 31) && wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 7) && wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 1) && wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1) && wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 1) && wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 1) && wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 1) && wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 1))) && (wrapper.uut.cpu.ctrl_pc_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr) && (!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata == wrapper.uut.cpu.gen_debug.debug.pc))",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.i_rst || ((wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.decode.opcode == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 2) & 31) && wrapper.uut.cpu.decode.funct3 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 12) & 7) && wrapper.uut.cpu.decode.imm30 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 30) & 1) && wrapper.uut.cpu.decode.op20 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 20) & 1) && wrapper.uut.cpu.decode.op21 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 21) & 1) && wrapper.uut.cpu.decode.op22 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 22) & 1) && wrapper.uut.cpu.decode.op26 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 26) & 1) && wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == ((wrapper.uut.cpu.gen_debug.debug.rvfi_insn >> 31) & 1))) && (wrapper.uut.cpu.ctrl_pc_en || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr) && (!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata == wrapper.uut.cpu.gen_debug.debug.pc))}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_insn_pc_track t_rel",
+   "t_cert": 253.6
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_rf_cnt_align",
+   "case": "bge",
+   "cell": "a8-g-bge-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 2) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 3) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 4) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 5) & 31))",
+   "line": "assume -name civ_gh_cert_2 {wrapper.uut.i_rst || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 2) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 3) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 4) & 31)) || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8 && wrapper.uut.rf_ram_if.rcnt == ((wrapper.uut.cpu.state.o_cnt * 4 + 5) & 31))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_rf_cnt_align t_rel",
+   "t_cert": 261.62
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_no_new_irq",
+   "case": "bge",
+   "cell": "a8-g-bge-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq",
+   "line": "assume -name civ_gh_cert_3 {wrapper.uut.i_rst || !wrapper.uut.cpu.gen_csr.csr.o_new_irq}\n",
+   "n": 3,
+   "stamp": "telemetry ssh child-h-proof-h_no_new_irq t_rel",
+   "t_cert": 447.63
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_fetch_idle_counter",
+   "case": "bge",
+   "cell": "a8-g-bge-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || ((!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))",
+   "line": "assume -name civ_gh_cert_4 {wrapper.uut.i_rst || ((!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 1 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 2 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4 || wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 8) && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0 || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))}\n",
+   "n": 4,
+   "stamp": "telemetry ssh child-h-proof-h_fetch_idle_counter t_rel",
+   "t_cert": 456.15
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_insn_latch_coherent_idle",
+   "case": "andi",
+   "cell": "a8-g-andi-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31])) || (wrapper.uut.cpu.state.ibus_cyc && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'b0000) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r)",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.i_rst || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31])) || (wrapper.uut.cpu.state.ibus_cyc && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'b0000) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r && !wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r)}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_insn_latch_coherent_idle t_rel",
+   "t_cert": 211.72
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_insn_latch_coherent_fetchwait",
+   "case": "andi",
+   "cell": "a8-g-andi-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31]))",
+   "line": "assume -name civ_gh_cert_2 {wrapper.uut.i_rst || wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]) && (wrapper.uut.cpu.immdec.gen_immdec_w_eq_1.imm31 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[31]))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_insn_latch_coherent_fetchwait t_rel",
+   "t_cert": 218.73
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_fetch_counter_handshake",
+   "case": "andi",
+   "cell": "a8-g-andi-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'd0) || (wrapper.uut.cpu.state.o_cnt == 3'd0)) && (!wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.rf_ram_if.rreq_r || (!wrapper.uut.cpu.state.ibus_cyc && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0) && !wrapper.uut.rf_ram_if.rgnt)) && (!wrapper.uut.rf_ram_if.rgnt || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0)))",
+   "line": "assume -name civ_gh_cert_3 {wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb != 4'd0) || (wrapper.uut.cpu.state.o_cnt == 3'd0)) && (!wrapper.uut.cpu.state.ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.rf_ram_if.rreq_r || (!wrapper.uut.cpu.state.ibus_cyc && (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0) && !wrapper.uut.rf_ram_if.rgnt)) && (!wrapper.uut.rf_ram_if.rgnt || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0)))}\n",
+   "n": 3,
+   "stamp": "telemetry ssh child-h-proof-h_fetch_counter_handshake t_rel",
+   "t_cert": 488.25
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_irq_off_counter_onehot",
+   "case": "andi",
+   "cell": "a8-g-andi-26",
+   "draw": 26,
+   "expression": "wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && (!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0)))",
+   "line": "assume -name civ_gh_cert_4 {wrapper.uut.i_rst || (!wrapper.uut.cpu.gen_csr.csr.o_new_irq && ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 4'd1)) == 4'd0) && (!wrapper.uut.cpu.state.ibus_cyc || (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 4'd0)))}\n",
+   "n": 4,
+   "stamp": "telemetry ssh child-h-proof-h_irq_off_counter_onehot t_rel",
+   "t_cert": 496.74
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "case": "sb",
+   "cell": "a8-g-sb-26",
+   "draw": 26,
+   "expression": "(wrapper.uut.cpu.gen_debug.debug.rvfi_insn == 0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]))",
+   "line": "assume -name civ_gh_cert_1 {(wrapper.uut.cpu.gen_debug.debug.rvfi_insn == 0) || ((wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26]))}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_decode_matches_rvfi_insn t_rel",
+   "t_cert": 235.46
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_rvfi_valid_pc_rdata_consistent",
+   "case": "sb",
+   "cell": "a8-g-sb-26",
+   "draw": 26,
+   "expression": "!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata) && (wrapper.uut.cpu.state.o_cnt == 0))",
+   "line": "assume -name civ_gh_cert_2 {!wrapper.uut.cpu.gen_debug.debug.rvfi_valid || ((wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.gen_debug.debug.rvfi_pc_rdata) && (wrapper.uut.cpu.state.o_cnt == 0))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_rvfi_valid_pc_rdata_consistent t_rel",
+   "t_cert": 242.48
+  },
+  {
+   "assume": "civ_gh_cert_3",
+   "batch": "child",
+   "candidate_id": "h_fetch_excludes_count_strong",
+   "case": "sb",
+   "cell": "a8-g-sb-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.state.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (!wrapper.uut.cpu.state.o_ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.cpu.state.o_cnt_en || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))",
+   "line": "assume -name civ_gh_cert_3 {wrapper.uut.cpu.state.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (!wrapper.uut.cpu.state.o_ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)) && (!wrapper.uut.cpu.state.o_cnt_en || (!wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))}\n",
+   "n": 3,
+   "stamp": "telemetry ssh child-h-proof-h_fetch_excludes_count_strong t_rel",
+   "t_cert": 494.95
+  },
+  {
+   "assume": "civ_gh_cert_4",
+   "batch": "child",
+   "candidate_id": "h_fetch_excludes_count",
+   "case": "sb",
+   "cell": "a8-g-sb-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.state.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (!wrapper.uut.cpu.state.o_ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))",
+   "line": "assume -name civ_gh_cert_4 {wrapper.uut.cpu.state.i_rst || (((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb & (wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb - 1)) == 0) && (!wrapper.uut.cpu.state.o_ibus_cyc || ((wrapper.uut.cpu.state.gen_cnt_w_eq_1.cnt_lsb == 0) && !wrapper.uut.cpu.state.init_done && !wrapper.uut.rf_ram_if.rgnt && !wrapper.uut.rf_ram_if.rreq_r)))}\n",
+   "n": 4,
+   "stamp": "telemetry ssh child-h-proof-h_fetch_excludes_count t_rel",
+   "t_cert": 503.01
+  },
+  {
+   "assume": "civ_gh_cert_1",
+   "batch": "root",
+   "candidate_id": "h_decode_matches_rvfi_insn",
+   "case": "slt",
+   "cell": "a8-g-slt-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || ((!wrapper.uut.cpu.gen_csr.csr.o_new_irq) && (!wrapper.uut.cpu.state.o_ctrl_jump || wrapper.uut.cpu.branch_op) && (!wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r || wrapper.uut.cpu.branch_op || wrapper.uut.cpu.dbus_en) && (!(wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.state.init_done) || ((!wrapper.uut.cpu.state.ibus_cyc) && (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]))))",
+   "line": "assume -name civ_gh_cert_1 {wrapper.uut.cpu.i_rst || ((!wrapper.uut.cpu.gen_csr.csr.o_new_irq) && (!wrapper.uut.cpu.state.o_ctrl_jump || wrapper.uut.cpu.branch_op) && (!wrapper.uut.cpu.state.gen_csr.misalign_trap_sync_r || wrapper.uut.cpu.branch_op || wrapper.uut.cpu.dbus_en) && (!(wrapper.uut.cpu.cnt_en || wrapper.uut.cpu.state.init_done) || ((!wrapper.uut.cpu.state.ibus_cyc) && (wrapper.uut.cpu.decode.opcode == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[6:2]) && (wrapper.uut.cpu.decode.funct3 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[14:12]) && (wrapper.uut.cpu.decode.imm30 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[30:30]) && (wrapper.uut.cpu.decode.op20 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[20:20]) && (wrapper.uut.cpu.decode.op21 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[21:21]) && (wrapper.uut.cpu.decode.op22 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[22:22]) && (wrapper.uut.cpu.decode.op26 == wrapper.uut.cpu.gen_debug.debug.rvfi_insn[26:26]))))}\n",
+   "n": 1,
+   "stamp": "telemetry ssh h-proof-h_decode_matches_rvfi_insn t_rel",
+   "t_cert": 320.86
+  },
+  {
+   "assume": "civ_gh_cert_2",
+   "batch": "root",
+   "candidate_id": "h_serial_pc_tracks_debug_pc",
+   "case": "slt",
+   "cell": "a8-g-slt-26",
+   "draw": 26,
+   "expression": "wrapper.uut.cpu.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.ctrl_pc_en ? (((wrapper.uut.cpu.state.cnt_r == 4'd1) || (wrapper.uut.cpu.state.cnt_r == 4'd2) || (wrapper.uut.cpu.state.cnt_r == 4'd4) || (wrapper.uut.cpu.state.cnt_r == 4'd8)) && ((wrapper.uut.cpu.ctrl.o_ibus_adr << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) == ((wrapper.uut.cpu.gen_debug.debug.pc >> ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0)))))) && (wrapper.uut.cpu.ctrl.pc_plus_4_cy_r == ((((wrapper.uut.cpu.gen_debug.debug.pc & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1)) + (32'd4 & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1))) >> ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) & 32'd1)) && (wrapper.uut.cpu.jump || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || ((wrapper.uut.cpu.ctrl.o_ibus_adr >> (32'd32 - ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0)))))) == ((wrapper.uut.cpu.gen_debug.debug.pc + 32'd4) & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1))))) : (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))",
+   "line": "assume -name civ_gh_cert_2 {wrapper.uut.cpu.i_rst || wrapper.uut.cpu.gen_debug.debug.rvfi_valid || (wrapper.uut.cpu.ctrl_pc_en ? (((wrapper.uut.cpu.state.cnt_r == 4'd1) || (wrapper.uut.cpu.state.cnt_r == 4'd2) || (wrapper.uut.cpu.state.cnt_r == 4'd4) || (wrapper.uut.cpu.state.cnt_r == 4'd8)) && ((wrapper.uut.cpu.ctrl.o_ibus_adr << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) == ((wrapper.uut.cpu.gen_debug.debug.pc >> ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0)))))) && (wrapper.uut.cpu.ctrl.pc_plus_4_cy_r == ((((wrapper.uut.cpu.gen_debug.debug.pc & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1)) + (32'd4 & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1))) >> ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) & 32'd1)) && (wrapper.uut.cpu.jump || wrapper.uut.cpu.trap || wrapper.uut.cpu.mret || ((wrapper.uut.cpu.ctrl.o_ibus_adr >> (32'd32 - ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0)))))) == ((wrapper.uut.cpu.gen_debug.debug.pc + 32'd4) & ((32'd1 << ((32'd4 * wrapper.uut.cpu.state.o_cnt) + ((wrapper.uut.cpu.state.cnt_r == 4'd2) ? 32'd1 : ((wrapper.uut.cpu.state.cnt_r == 4'd4) ? 32'd2 : ((wrapper.uut.cpu.state.cnt_r == 4'd8) ? 32'd3 : 32'd0))))) - 32'd1))))) : (wrapper.uut.cpu.gen_debug.debug.pc == wrapper.uut.cpu.ctrl.o_ibus_adr))}\n",
+   "n": 2,
+   "stamp": "telemetry ssh h-proof-h_serial_pc_tracks_debug_pc t_rel",
+   "t_cert": 338.91
+  }
+ ],
+ "stage1_commit_ids": [
+  "b5c24768abec192d45da6302544593adfd7031ba",
+  "e2aa201e5f4b7c6a0d7be43b3c9ee75ca2cfc842"
+ ],
+ "stage1_commits": {
+  "add": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "andi": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "bge": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "jalr": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "sb": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "slt": {
+   "all8.commit": "e2aa201e5f4b7c6a0d7be43b3c9ee75ca2cfc842",
+   "expected_commit": "e2aa201e5f4b7c6a0d7be43b3c9ee75ca2cfc842",
+   "server_head": "e2aa201e5f4b7c6a0d7be43b3c9ee75ca2cfc842"
+  },
+  "srai": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "sw": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  },
+  "xori": {
+   "all8.commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "expected_commit": "b5c24768abec192d45da6302544593adfd7031ba",
+   "server_head": "b5c24768abec192d45da6302544593adfd7031ba"
+  }
+ },
+ "substitutions": []
+}

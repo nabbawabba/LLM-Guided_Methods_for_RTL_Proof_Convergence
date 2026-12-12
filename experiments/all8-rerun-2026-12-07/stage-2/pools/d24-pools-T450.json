@@ -1,0 +1,27 @@
+{
+ "d24-T450": {
+  "dropped": [],
+  "pool": [
+   "add/h_decode_matches_rvfi_insn@199.2",
+   "add/h_decode_and_rd_addr_match_rvfi_insn@206.6",
+   "add/h_fetch_only_when_idle_counter_onehot@425.7",
+   "add/h_retire_implies_idle_fetch@435.1",
+   "xori/h_update_rd_cnt_wrap@244.8",
+   "xori/h_decode_matches_rvfi_insn@252.2",
+   "xori/h_fetch_excludes_execute@447.7",
+   "srai/h_decode_matches_rvfi_insn@222.8",
+   "srai/h_decode_and_regaddr_match_rvfi_insn@230.3",
+   "jalr/h_decode_matches_rvfi_insn@214.5",
+   "jalr/h_decode_and_regaddr_match_rvfi_insn@222.0",
+   "sw/h_rvfi_valid_retire_ctx@202.6",
+   "sw/h_rvfi_valid_fetch_phase@210.0",
+   "sw/h_fetch_counter_exclusive@442.6",
+   "bge/h_decode_matches_rvfi_insn@299.4",
+   "andi/h_decode_matches_rvfi_insn@251.3",
+   "andi/h_decode_and_regaddr_match_rvfi_insn@258.8",
+   "sb/h_cnt_ctrl_consistency@353.2",
+   "sb/h_pc_datapath_contract@369.6",
+   "slt/h_pc_serial_update_tracks_debug_pc@295.4"
+  ]
+ }
+}

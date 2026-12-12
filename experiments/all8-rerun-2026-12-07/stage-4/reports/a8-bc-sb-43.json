@@ -1,0 +1,254 @@
+{
+ "cell": "a8-bc-sb-43",
+ "host": "eda-4",
+ "outcome": "completed",
+ "lane_released": true,
+ "learning": {
+  "outcome": "finished",
+  "unattended_outcome": "finished:unresolved_no_usable_cex",
+  "loop_outcome": "unresolved_no_usable_cex",
+  "route_complete": true,
+  "route_note": null,
+  "end_offset": 70.02578691579401,
+  "cutoff": null
+ },
+ "credit": {
+  "full_case_credited": true,
+  "pc": {
+   "credited": true,
+   "note": "dispatch offset + server-side seconds from the final tool's start (ssh start-up before the tool starts is not added: a lower bound by that latency)",
+   "offset_seconds": 498.1536778330654,
+   "stage": "final_cut",
+   "time_source": "on_determined"
+  },
+  "rd": {
+   "credited": true,
+   "offset_seconds": 70.02578691579401,
+   "stage": "learning"
+  }
+ },
+ "credited_within_900": {
+  "rd": true,
+  "pc": true
+ },
+ "credited_within_1800": {
+  "rd": true,
+  "pc": true
+ },
+ "model_turns": [],
+ "model_seconds_total": 0,
+ "native_calls_learning": [
+  {
+   "kind": "consumer",
+   "run_id": "20261208T194239Z-serv_hierarchy-serv_insn_sb-consumer-eabd06eba648",
+   "engine_jobs": 8,
+   "queue_seconds": 0.011284666135907173,
+   "elapsed_seconds": 69.3680244651623
+  }
+ ],
+ "final": {
+  "launched": true,
+  "label": "final_completed",
+  "reason": null,
+  "final": "cut",
+  "limit_seconds": 1692,
+  "dispatch_offset": 82.61267783306539,
+  "end_offset": 502.952654292807,
+  "status": "completed",
+  "refusal": null,
+  "problems": [],
+  "targets": {
+   "pc": {
+    "first": {
+     "part": "cut",
+     "proved": true,
+     "seconds_from_tool_start": 415.541,
+     "time_source": "on_determined",
+     "verdict": "proved"
+    },
+    "parts": [
+     {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 415.541,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     }
+    ],
+    "proved": true
+   },
+   "rd": {
+    "first": {
+     "part": "cut",
+     "proved": true,
+     "seconds_from_tool_start": 7.574,
+     "time_source": "on_determined",
+     "verdict": "proved"
+    },
+    "parts": [
+     {
+      "part": "cut",
+      "proved": true,
+      "seconds_from_tool_start": 7.574,
+      "time_source": "on_determined",
+      "verdict": "proved"
+     }
+    ],
+    "proved": true
+   }
+  },
+  "cut_targets": {
+   "pc": {
+    "credited_kind": "proved_on_cut_under_certified_assumptions",
+    "determined_seconds_from_prove_start": 409.97,
+    "determined_time_source": "on_determined",
+    "engine": "Mpcustom2",
+    "engine_local_seconds": "409.348757982254",
+    "seconds_from_tool_start": 415.541,
+    "session_brackets": [
+     {
+      "console_line": 13321,
+      "engine": "Mpcustom2",
+      "engine_local_seconds": 409.35,
+      "property": "testbench.checker_inst.o_pc_wdata_match",
+      "session_lower_s": 196.76,
+      "session_upper_s": 409.64
+     }
+    ],
+    "verdict": "proved"
+   },
+   "rd": {
+    "credited_kind": "proved_on_cut_under_certified_assumptions",
+    "determined_seconds_from_prove_start": 2.003,
+    "determined_time_source": "on_determined",
+    "engine": "Mpcustom2",
+    "engine_local_seconds": "1.3826711177825928",
+    "seconds_from_tool_start": 7.574,
+    "session_brackets": [
+     {
+      "console_line": 12191,
+      "engine": "Mpcustom2",
+      "engine_local_seconds": 1.38,
+      "property": "testbench.checker_inst.o_rd_wdata_match",
+      "session_lower_s": 0.28,
+      "session_upper_s": 196.76
+     }
+    ],
+    "verdict": "proved"
+   }
+  },
+  "cut_call": {
+   "clean": true,
+   "elapsed_seconds_including_queue": 419.47362032392994,
+   "engine_jobs": 8,
+   "label": "serv_hierarchy-serv_insn_sb-cut_final",
+   "outcome": "completed",
+   "prove_limits_seconds": {
+    "consumer": 1692
+   },
+   "purpose": "cut_final_original_targets",
+   "queue_seconds": 0.019160286989063025,
+   "returncode": 0,
+   "run_dir": "<site-root>/artifacts/runs/20261208T194401Z-serv_hierarchy-serv_insn_sb-cut_final-ba080d52c0fd",
+   "run_id": "20261208T194401Z-serv_hierarchy-serv_insn_sb-cut_final-ba080d52c0fd",
+   "script_sha256": "3548699999035c571bf347e34e973039f6d96f2aeaa4383b2604edd9a9631911",
+   "watchdog_seconds": 1812
+  },
+  "cut_evidence": {
+   "budget": {
+    "engine_jobs": 8,
+    "limits": {
+     "consumer": 1692
+    },
+    "watchdog_seconds": 1812
+   },
+   "cut_valid": true,
+   "problems": [],
+   "run_clean": true,
+   "stamps": {
+    "prove_end_epoch_ms": 1796759459330,
+    "prove_start_epoch_ms": 1796759047284,
+    "targets": {
+     "pc": {
+      "determined_epoch_ms": 1796759457254,
+      "determined_seconds_from_prove_start": 409.97,
+      "determined_time_source": "on_determined",
+      "engine": "Mpcustom2",
+      "engine_local_seconds": "409.348757982254",
+      "on_determined": {
+       "arguments": "determined <embedded>::testbench.checker_inst.o_pc_wdata_match 2",
+       "engine": "Mpcustom2",
+       "epoch_ms": "1796759457254",
+       "event": "cf_determined",
+       "property": "<embedded>::testbench.checker_inst.o_pc_wdata_match",
+       "status": "proven",
+       "time": "409.348757982254",
+       "trace_length": "0",
+       "validity_status": "proven"
+      },
+      "verdict": "proved"
+     },
+     "rd": {
+      "determined_epoch_ms": 1796759049287,
+      "determined_seconds_from_prove_start": 2.003,
+      "determined_time_source": "on_determined",
+      "engine": "Mpcustom2",
+      "engine_local_seconds": "1.3826711177825928",
+      "on_determined": {
+       "arguments": "determined <embedded>::testbench.checker_inst.o_rd_wdata_match 2",
+       "engine": "Mpcustom2",
+       "epoch_ms": "1796759049287",
+       "event": "cf_determined",
+       "property": "<embedded>::testbench.checker_inst.o_rd_wdata_match",
+       "status": "proven",
+       "time": "1.3826711177825928",
+       "trace_length": "0",
+       "validity_status": "proven"
+      },
+      "verdict": "proved"
+     }
+    }
+   },
+   "transfer": null,
+   "usable": true
+  },
+  "assumed": {
+   "contracts": [],
+   "local_helpers": []
+  },
+  "width_problems": []
+ },
+ "server": {
+  "cell": "a8-bc-sb-43",
+  "driving_property": "pc",
+  "policy": {
+   "max_c_rounds": 2,
+   "max_candidates": 3,
+   "shapes": [
+    "hold_v1",
+    "capture_v1",
+    "prev_v1"
+   ]
+  },
+  "m1": null,
+  "rounds": [
+   {
+    "round": 1,
+    "outcome": null,
+    "consumer_targets": {
+     "pc": "pending",
+     "rd": "proved"
+    },
+    "replays": {}
+   }
+  ],
+  "phases": [
+   "consumer-eea4a7f08863"
+  ]
+ },
+ "attribution": {
+  "exit": 0,
+  "attributed": true,
+  "problems": []
+ }
+}

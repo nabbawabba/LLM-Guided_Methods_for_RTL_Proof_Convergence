@@ -1,0 +1,61 @@
+{
+ "copied_from": {
+  "(bhs table in s2_show.py)": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/bhs/tools/bhs_table.py",
+   "sha256": "02436e3dd8e10ab114a5b099e28fbe5b434339e129f34191481a8507e1df5021"
+  },
+  "(t450 in s2_gather.py)": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_gather.py",
+   "sha256": "d1e4235a61a8dfb30167171349d34ead2b3be19c03ac266dfa19787724a15e88"
+  },
+  "(table in s2_show.py)": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_pair.py",
+   "sha256": "2ce7dc3ee722e12564d7b300c6a098ae3d0c37999fd92ec2e96f701b6500a27e"
+  },
+  "s2_at_server.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/at_server.py",
+   "sha256": "98157a48552a0cf26121e2c8695c82fb951045f6f99abc98c2632d215876a2fe"
+  },
+  "s2_base.py": {
+   "original": "boundary-rfram-2026-12-01/stage-at/tools/at_cell.py",
+   "sha256": "49f6451fb19b57501ea4bb043a14b85039fb4bdbd41b6892f2e900a6d5141874"
+  },
+  "s2_bhs_prep.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/bhs/tools/bhs_prep.py",
+   "sha256": "8919b409e324d09d82cb595ecf930838b2c0c16824e9423941797c0532fc0e5f"
+  },
+  "s2_bhs_server.py": {
+   "original": "boundary-rfram-2026-12-01/stage-av/tools/av_server.py",
+   "sha256": "623a9524fddef9619a250af5f9e508684bd5d1e42d6c8db3cfea3d3831e8e6ef"
+  },
+  "s2_bhscall.sh": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/bhs/tools/bhscall.sh",
+   "sha256": "51b680282806e8b556ba8fe273fe5d9a2a0c451823d696a5c0ca19366a8d6110"
+  },
+  "s2_cell.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_cell.py",
+   "sha256": "5c97b9935503a2d1005173ee25cee15325f44c06ea909a114b64cbe9e49e92bc"
+  },
+  "s2_gather.py": {
+   "original": "boundary-rfram-2026-12-01/stage-au/tools/au_gather.py",
+   "sha256": "e7896d357c07ce96d501fc03c9687159e3c400ffae7051be3e123fba38fe1c72"
+  },
+  "s2_launch.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_launch.py",
+   "sha256": "ac76f176f82b2e07ed5189a63c01b869c6fa696088e8e1aa30732321856ffc98"
+  },
+  "s2_server.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_server.py",
+   "sha256": "f7a96a0835afb388cf07b3227db11eca727739c38cc5fc2bed865651f95e53f3"
+  },
+  "s2_show.py": {
+   "original": "boundary-rfram-2026-12-01/stage-aw/tools/aw_show.py",
+   "sha256": "4b30feb367efcae87b939773599fe65357abd2fd50f7a65fbf7de292316f15d6"
+  },
+  "t4watch.py": {
+   "original": "boundary-rfram-2026-12-01/stage-t/tools/t4watch.py",
+   "sha256": "964632302661cc73e57a71b804d9663ebc9be1cac3d1915deddc56195c3abb85"
+  }
+ },
+ "note": "sha256 of the stored originals each stage-2 file was copied from (read as text, never imported or run). t4watch.py is a byte copy and must keep this sha256."
+}
